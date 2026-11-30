@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T04:44:14",
+ "generated_at": "2026-11-30T04:44:29",
  "enso": {
   "phase": "El Niño",
   "band": "very strong",
@@ -101,18 +101,13 @@
    "signals": [],
    "alerts": [
     {
-     "event": "Coastal Flood Advisory",
-     "severity": "Minor",
-     "headline": "Coastal Flood Advisory issued November 28 at 10:45PM PST until November 29 at 12:00PM PST by NWS Seattle WA"
-    },
-    {
-     "event": "Coastal Flood Watch",
-     "severity": "Moderate",
-     "headline": "Coastal Flood Watch issued November 28 at 10:45PM PST until November 30 at 1:00PM PST by NWS Seattle WA"
+     "event": "Coastal Flood Warning",
+     "severity": "Severe",
+     "headline": "Coastal Flood Warning issued November 29 at 10:12PM PST until November 30 at 1:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
-   "high_count": 2,
+   "high_count": 1,
    "vendors": [
     "Swan House Farm",
     "Local Roots Farm",
@@ -139,14 +134,14 @@
    "signals": [],
    "alerts": [
     {
-     "event": "Coastal Flood Advisory",
-     "severity": "Minor",
-     "headline": "Coastal Flood Advisory issued November 28 at 10:45PM PST until November 29 at 12:00PM PST by NWS Seattle WA"
+     "event": "Wind Advisory",
+     "severity": "Moderate",
+     "headline": "Wind Advisory issued November 30 at 2:54AM PST until November 30 at 10:00PM PST by NWS Seattle WA"
     },
     {
-     "event": "Coastal Flood Watch",
-     "severity": "Moderate",
-     "headline": "Coastal Flood Watch issued November 28 at 10:45PM PST until November 30 at 1:00PM PST by NWS Seattle WA"
+     "event": "Coastal Flood Warning",
+     "severity": "Severe",
+     "headline": "Coastal Flood Warning issued November 29 at 10:12PM PST until November 30 at 1:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -174,14 +169,14 @@
    "signals": [],
    "alerts": [
     {
-     "event": "Coastal Flood Advisory",
-     "severity": "Minor",
-     "headline": "Coastal Flood Advisory issued November 28 at 10:45PM PST until November 29 at 12:00PM PST by NWS Seattle WA"
+     "event": "Wind Advisory",
+     "severity": "Moderate",
+     "headline": "Wind Advisory issued November 30 at 2:54AM PST until November 30 at 10:00PM PST by NWS Seattle WA"
     },
     {
-     "event": "Coastal Flood Watch",
-     "severity": "Moderate",
-     "headline": "Coastal Flood Watch issued November 28 at 10:45PM PST until November 30 at 1:00PM PST by NWS Seattle WA"
+     "event": "Coastal Flood Warning",
+     "severity": "Severe",
+     "headline": "Coastal Flood Warning issued November 29 at 10:12PM PST until November 30 at 1:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -215,13 +210,18 @@
    ],
    "alerts": [
     {
+     "event": "Coastal Flood Warning",
+     "severity": "Severe",
+     "headline": "Coastal Flood Warning issued November 29 at 10:12PM PST until November 30 at 1:00PM PST by NWS Seattle WA"
+    },
+    {
      "event": "Flood Watch",
      "severity": "Severe",
-     "headline": "Flood Watch issued November 28 at 9:00PM PST until December 1 at 4:00PM PST by NWS Seattle WA"
+     "headline": "Flood Watch issued November 29 at 9:40PM PST until December 1 at 4:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
-   "high_count": 1,
+   "high_count": 2,
    "vendors": [
     "Key City Fish Co"
    ],
@@ -254,7 +254,7 @@
     {
      "event": "Small Craft Advisory",
      "severity": "Minor",
-     "headline": "Small Craft Advisory issued November 29 at 1:26AM PST until November 30 at 4:00AM PST by NWS Seattle WA"
+     "headline": "Small Craft Advisory issued November 30 at 1:24AM PST until December 1 at 10:00AM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -271,33 +271,40 @@
    "seasonal_relevance": "Seasonal fishing windows; ocean conditions critical"
   },
   {
-   "id": "northern_ca_coast_forests",
-   "name": "Northern California Coast/Forests",
-   "category": "foraging",
-   "group": "Forage Belt",
+   "id": "port_townsend_puget_sound",
+   "name": "Port Townsend / Puget Sound",
+   "category": "marine",
+   "group": "Coast & Marine",
    "home": false,
-   "high_f": 63,
-   "low_f": 41,
-   "avg_f": 50.0,
-   "forecast": "Mostly Cloudy",
-   "signals": [],
+   "high_f": 52,
+   "low_f": 42,
+   "avg_f": 47.0,
+   "forecast": "Partly Sunny",
+   "signals": [
+    {
+     "level": "info",
+     "text": "Marine conditions: high 52F, low 42F. Check NOAA marine forecasts for sea state and fishing viability."
+    }
+   ],
    "alerts": [
     {
-     "event": "Wind Advisory",
-     "severity": "Moderate",
-     "headline": "Wind Advisory issued November 29 at 5:32AM PST until November 30 at 6:00AM PST by NWS Eureka CA"
+     "event": "Coastal Flood Advisory",
+     "severity": "Minor",
+     "headline": "Coastal Flood Advisory issued November 29 at 10:12PM PST until November 30 at 1:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
    "high_count": 1,
    "vendors": [
-    "Foraged & Found Edibles"
+    "Key City Fish Co"
    ],
    "key_products": [
-    "mushrooms_wild",
-    "winter_foraged"
+    "halibut",
+    "black_cod",
+    "sole",
+    "rockfish"
    ],
-   "seasonal_relevance": "Winter (November-February); takes advantage of CA winter rainfall"
+   "seasonal_relevance": "Year-round; best access in calmer conditions"
   },
   {
    "id": "western_montana",
@@ -495,36 +502,6 @@
    "seasonal_relevance": "Year-round pasture-raised; peak grass quality spring-fall"
   },
   {
-   "id": "port_townsend_puget_sound",
-   "name": "Port Townsend / Puget Sound",
-   "category": "marine",
-   "group": "Coast & Marine",
-   "home": false,
-   "high_f": 52,
-   "low_f": 42,
-   "avg_f": 47.0,
-   "forecast": "Partly Sunny",
-   "signals": [
-    {
-     "level": "info",
-     "text": "Marine conditions: high 52F, low 42F. Check NOAA marine forecasts for sea state and fishing viability."
-    }
-   ],
-   "alerts": [],
-   "fire": false,
-   "high_count": 0,
-   "vendors": [
-    "Key City Fish Co"
-   ],
-   "key_products": [
-    "halibut",
-    "black_cod",
-    "sole",
-    "rockfish"
-   ],
-   "seasonal_relevance": "Year-round; best access in calmer conditions"
-  },
-  {
    "id": "cascade_range_forests",
    "name": "Cascade Range / Western WA Forests",
    "category": "foraging",
@@ -595,6 +572,29 @@
     "grass_fed"
    ],
    "seasonal_relevance": "Year-round; peak grass growth spring-fall"
+  },
+  {
+   "id": "northern_ca_coast_forests",
+   "name": "Northern California Coast/Forests",
+   "category": "foraging",
+   "group": "Forage Belt",
+   "home": false,
+   "high_f": 63,
+   "low_f": 41,
+   "avg_f": 50.0,
+   "forecast": "Mostly Cloudy",
+   "signals": [],
+   "alerts": [],
+   "fire": false,
+   "high_count": 0,
+   "vendors": [
+    "Foraged & Found Edibles"
+   ],
+   "key_products": [
+    "mushrooms_wild",
+    "winter_foraged"
+   ],
+   "seasonal_relevance": "Winter (November-February); takes advantage of CA winter rainfall"
   },
   {
    "id": "northern_ca_interior",
