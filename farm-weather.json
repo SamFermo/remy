@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T04:44:29",
+ "generated_at": "2026-12-01T04:45:58",
  "enso": {
   "phase": "El Niño",
   "band": "very strong",
@@ -94,16 +94,16 @@
    "category": "agricultural",
    "group": "Home",
    "home": true,
-   "high_f": 53,
-   "low_f": 36,
-   "avg_f": 46.0,
-   "forecast": "Areas Of Fog then Partly Sunny",
+   "high_f": 49,
+   "low_f": 37,
+   "avg_f": 44.0,
+   "forecast": "Light Rain",
    "signals": [],
    "alerts": [
     {
-     "event": "Coastal Flood Warning",
-     "severity": "Severe",
-     "headline": "Coastal Flood Warning issued November 29 at 10:12PM PST until November 30 at 1:00PM PST by NWS Seattle WA"
+     "event": "Coastal Flood Advisory",
+     "severity": "Minor",
+     "headline": "Coastal Flood Advisory issued December 1 at 2:53AM PST until December 1 at 2:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -127,25 +127,20 @@
    "category": "agricultural",
    "group": "Puget & Valleys",
    "home": false,
-   "high_f": 51,
+   "high_f": 48,
    "low_f": 38,
-   "avg_f": 46.0,
-   "forecast": "Patchy Fog then Partly Sunny",
+   "avg_f": 44.0,
+   "forecast": "Light Rain Likely",
    "signals": [],
    "alerts": [
     {
-     "event": "Wind Advisory",
-     "severity": "Moderate",
-     "headline": "Wind Advisory issued November 30 at 2:54AM PST until November 30 at 10:00PM PST by NWS Seattle WA"
-    },
-    {
-     "event": "Coastal Flood Warning",
-     "severity": "Severe",
-     "headline": "Coastal Flood Warning issued November 29 at 10:12PM PST until November 30 at 1:00PM PST by NWS Seattle WA"
+     "event": "Coastal Flood Advisory",
+     "severity": "Minor",
+     "headline": "Coastal Flood Advisory issued December 1 at 2:53AM PST until December 1 at 2:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
-   "high_count": 2,
+   "high_count": 1,
    "vendors": [
     "Farmstand Local Foods"
    ],
@@ -162,25 +157,20 @@
    "category": "agricultural",
    "group": "Puget & Valleys",
    "home": false,
-   "high_f": 52,
+   "high_f": 51,
    "low_f": 41,
-   "avg_f": 47.0,
-   "forecast": "Partly Sunny",
+   "avg_f": 45.0,
+   "forecast": "Chance Light Rain",
    "signals": [],
    "alerts": [
     {
-     "event": "Wind Advisory",
-     "severity": "Moderate",
-     "headline": "Wind Advisory issued November 30 at 2:54AM PST until November 30 at 10:00PM PST by NWS Seattle WA"
-    },
-    {
-     "event": "Coastal Flood Warning",
-     "severity": "Severe",
-     "headline": "Coastal Flood Warning issued November 29 at 10:12PM PST until November 30 at 1:00PM PST by NWS Seattle WA"
+     "event": "Coastal Flood Advisory",
+     "severity": "Minor",
+     "headline": "Coastal Flood Advisory issued December 1 at 2:53AM PST until December 1 at 2:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
-   "high_count": 2,
+   "high_count": 1,
    "vendors": [
     "Franks Produce",
     "EC Wilson"
@@ -199,29 +189,24 @@
    "group": "Coast & Marine",
    "home": false,
    "high_f": 50,
-   "low_f": 43,
-   "avg_f": 47.0,
-   "forecast": "Partly Sunny",
+   "low_f": 39,
+   "avg_f": 45.0,
+   "forecast": "Slight Chance Light Rain then Partly Sunny",
    "signals": [
     {
      "level": "info",
-     "text": "Marine conditions: high 50F, low 43F. Check NOAA marine forecasts for sea state and fishing viability."
+     "text": "Marine conditions: high 50F, low 39F. Check NOAA marine forecasts for sea state and fishing viability."
     }
    ],
    "alerts": [
     {
-     "event": "Coastal Flood Warning",
-     "severity": "Severe",
-     "headline": "Coastal Flood Warning issued November 29 at 10:12PM PST until November 30 at 1:00PM PST by NWS Seattle WA"
-    },
-    {
-     "event": "Flood Watch",
-     "severity": "Severe",
-     "headline": "Flood Watch issued November 29 at 9:40PM PST until December 1 at 4:00PM PST by NWS Seattle WA"
+     "event": "Coastal Flood Advisory",
+     "severity": "Minor",
+     "headline": "Coastal Flood Advisory issued December 1 at 2:53AM PST until December 1 at 2:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
-   "high_count": 2,
+   "high_count": 1,
    "vendors": [
     "Key City Fish Co"
    ],
@@ -240,21 +225,21 @@
    "category": "marine",
    "group": "Coast & Marine",
    "home": false,
-   "high_f": 51,
-   "low_f": 44,
+   "high_f": 50,
+   "low_f": 43,
    "avg_f": 47.0,
-   "forecast": "Mostly Cloudy",
+   "forecast": "Chance Light Rain then Partly Sunny",
    "signals": [
     {
      "level": "info",
-     "text": "Marine conditions: high 51F, low 44F. Check NOAA marine forecasts for sea state and fishing viability."
+     "text": "Marine conditions: high 50F, low 43F. Check NOAA marine forecasts for sea state and fishing viability."
     }
    ],
    "alerts": [
     {
      "event": "Small Craft Advisory",
      "severity": "Minor",
-     "headline": "Small Craft Advisory issued November 30 at 1:24AM PST until December 1 at 10:00AM PST by NWS Seattle WA"
+     "headline": "Small Craft Advisory issued December 1 at 1:54AM PST until December 1 at 4:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -271,40 +256,89 @@
    "seasonal_relevance": "Seasonal fishing windows; ocean conditions critical"
   },
   {
-   "id": "port_townsend_puget_sound",
-   "name": "Port Townsend / Puget Sound",
-   "category": "marine",
-   "group": "Coast & Marine",
+   "id": "cascade_range_forests",
+   "name": "Cascade Range / Western WA Forests",
+   "category": "foraging",
+   "group": "Forage Belt",
    "home": false,
-   "high_f": 52,
-   "low_f": 42,
-   "avg_f": 47.0,
-   "forecast": "Partly Sunny",
+   "high_f": 37,
+   "low_f": 31,
+   "avg_f": 34.0,
+   "forecast": "Rain And Snow",
    "signals": [
     {
-     "level": "info",
-     "text": "Marine conditions: high 52F, low 42F. Check NOAA marine forecasts for sea state and fishing viability."
+     "level": "high",
+     "text": "Freezing temps (31F low). Frost after rain may increase mushroom fruiting in 7-10 days."
     }
    ],
-   "alerts": [
-    {
-     "event": "Coastal Flood Advisory",
-     "severity": "Minor",
-     "headline": "Coastal Flood Advisory issued November 29 at 10:12PM PST until November 30 at 1:00PM PST by NWS Seattle WA"
-    }
-   ],
+   "alerts": [],
    "fire": false,
    "high_count": 1,
    "vendors": [
-    "Key City Fish Co"
+    "Foraged & Found Edibles"
    ],
    "key_products": [
-    "halibut",
-    "black_cod",
-    "sole",
-    "rockfish"
+    "mushrooms_wild",
+    "wild_greens",
+    "fiddleheads"
    ],
-   "seasonal_relevance": "Year-round; best access in calmer conditions"
+   "seasonal_relevance": "Spring (morels, fiddleheads), summer-fall (chanterelles, hedgehogs)"
+  },
+  {
+   "id": "oregon_cascades",
+   "name": "Oregon Cascades",
+   "category": "foraging",
+   "group": "Forage Belt",
+   "home": false,
+   "high_f": 40,
+   "low_f": 25,
+   "avg_f": 33.0,
+   "forecast": "Chance Light Snow then Partly Sunny",
+   "signals": [
+    {
+     "level": "high",
+     "text": "Freezing temps (25F low). Frost after rain may increase mushroom fruiting in 7-10 days."
+    }
+   ],
+   "alerts": [],
+   "fire": false,
+   "high_count": 1,
+   "vendors": [
+    "Foraged & Found Edibles"
+   ],
+   "key_products": [
+    "mushrooms_wild",
+    "wild_edibles"
+   ],
+   "seasonal_relevance": "Spring (morels), fall (chanterelles, porcini)"
+  },
+  {
+   "id": "southern_bc",
+   "name": "Southern British Columbia",
+   "category": "foraging",
+   "group": "Forage Belt",
+   "home": false,
+   "high_f": 38,
+   "low_f": 31,
+   "avg_f": 35.0,
+   "forecast": "Rain And Snow",
+   "signals": [
+    {
+     "level": "high",
+     "text": "Freezing temps (31F low). Frost after rain may increase mushroom fruiting in 7-10 days."
+    }
+   ],
+   "alerts": [],
+   "fire": false,
+   "high_count": 1,
+   "vendors": [
+    "Foraged & Found Edibles"
+   ],
+   "key_products": [
+    "spring_foraged",
+    "mushrooms_wild"
+   ],
+   "seasonal_relevance": "Spring (April-May); morels, spring greens"
   },
   {
    "id": "western_montana",
@@ -312,14 +346,14 @@
    "category": "foraging",
    "group": "Forage Belt",
    "home": false,
-   "high_f": 37,
-   "low_f": 24,
+   "high_f": 38,
+   "low_f": 28,
    "avg_f": 33.0,
-   "forecast": "Partly Sunny",
+   "forecast": "Mostly Cloudy",
    "signals": [
     {
      "level": "high",
-     "text": "Freezing temps (24F low). Frost after rain may increase mushroom fruiting in 7-10 days."
+     "text": "Freezing temps (28F low). Frost after rain may increase mushroom fruiting in 7-10 days."
     }
    ],
    "alerts": [],
@@ -336,43 +370,15 @@
    "seasonal_relevance": "Spring (April-May); morels peak late April-early May"
   },
   {
-   "id": "northern_idaho",
-   "name": "Northern Idaho",
-   "category": "foraging",
-   "group": "Forage Belt",
-   "home": false,
-   "high_f": 42,
-   "low_f": 30,
-   "avg_f": 36.0,
-   "forecast": "Patchy Fog",
-   "signals": [
-    {
-     "level": "high",
-     "text": "Freezing temps (30F low). Frost after rain may increase mushroom fruiting in 7-10 days."
-    }
-   ],
-   "alerts": [],
-   "fire": false,
-   "high_count": 1,
-   "vendors": [
-    "Foraged & Found Edibles"
-   ],
-   "key_products": [
-    "spring_foraged",
-    "mushrooms_wild"
-   ],
-   "seasonal_relevance": "Spring (April-May); morels and spring mushrooms"
-  },
-  {
    "id": "snoqualmie_valley_wa",
    "name": "Snoqualmie Valley, WA",
    "category": "agricultural",
    "group": "Puget & Valleys",
    "home": false,
-   "high_f": 51,
-   "low_f": 38,
-   "avg_f": 46.0,
-   "forecast": "Areas Of Fog then Partly Sunny",
+   "high_f": 48,
+   "low_f": 37,
+   "avg_f": 43.0,
+   "forecast": "Light Rain",
    "signals": [],
    "alerts": [],
    "fire": false,
@@ -394,14 +400,14 @@
    "category": "agricultural",
    "group": "Eastern WA",
    "home": false,
-   "high_f": 49,
-   "low_f": 31,
-   "avg_f": 41.0,
+   "high_f": 50,
+   "low_f": 30,
+   "avg_f": 39.0,
    "forecast": "Patchy Fog then Sunny",
    "signals": [
     {
      "level": "info",
-     "text": "Freezing temps expected (31F low). Early spring greens and flowers at risk; protected crops advised."
+     "text": "Freezing temps expected (30F low). Early spring greens and flowers at risk; protected crops advised."
     }
    ],
    "alerts": [],
@@ -425,10 +431,10 @@
    "category": "agricultural",
    "group": "Eastern WA",
    "home": false,
-   "high_f": 45,
+   "high_f": 48,
    "low_f": 31,
-   "avg_f": 39.0,
-   "forecast": "Patchy Fog",
+   "avg_f": 37.0,
+   "forecast": "Mostly Sunny",
    "signals": [
     {
      "level": "info",
@@ -456,8 +462,8 @@
    "home": false,
    "high_f": 44,
    "low_f": 30,
-   "avg_f": 38.0,
-   "forecast": "Mostly Sunny",
+   "avg_f": 37.0,
+   "forecast": "Slight Chance Light Rain then Partly Sunny",
    "signals": [
     {
      "level": "info",
@@ -483,10 +489,10 @@
    "category": "rangeland",
    "group": "Eastern WA",
    "home": false,
-   "high_f": 50,
-   "low_f": 34,
-   "avg_f": 42.0,
-   "forecast": "Patchy Fog",
+   "high_f": 49,
+   "low_f": 32,
+   "avg_f": 39.0,
+   "forecast": "Mostly Sunny",
    "signals": [],
    "alerts": [],
    "fire": false,
@@ -502,51 +508,34 @@
    "seasonal_relevance": "Year-round pasture-raised; peak grass quality spring-fall"
   },
   {
-   "id": "cascade_range_forests",
-   "name": "Cascade Range / Western WA Forests",
-   "category": "foraging",
-   "group": "Forage Belt",
+   "id": "port_townsend_puget_sound",
+   "name": "Port Townsend / Puget Sound",
+   "category": "marine",
+   "group": "Coast & Marine",
    "home": false,
-   "high_f": 41,
-   "low_f": 34,
-   "avg_f": 37.0,
-   "forecast": "Mostly Sunny",
-   "signals": [],
+   "high_f": 50,
+   "low_f": 42,
+   "avg_f": 46.0,
+   "forecast": "Light Rain Likely",
+   "signals": [
+    {
+     "level": "info",
+     "text": "Marine conditions: high 50F, low 42F. Check NOAA marine forecasts for sea state and fishing viability."
+    }
+   ],
    "alerts": [],
    "fire": false,
    "high_count": 0,
    "vendors": [
-    "Foraged & Found Edibles"
+    "Key City Fish Co"
    ],
    "key_products": [
-    "mushrooms_wild",
-    "wild_greens",
-    "fiddleheads"
+    "halibut",
+    "black_cod",
+    "sole",
+    "rockfish"
    ],
-   "seasonal_relevance": "Spring (morels, fiddleheads), summer-fall (chanterelles, hedgehogs)"
-  },
-  {
-   "id": "oregon_cascades",
-   "name": "Oregon Cascades",
-   "category": "foraging",
-   "group": "Forage Belt",
-   "home": false,
-   "high_f": 47,
-   "low_f": 32,
-   "avg_f": 40.0,
-   "forecast": "Partly Sunny",
-   "signals": [],
-   "alerts": [],
-   "fire": false,
-   "high_count": 0,
-   "vendors": [
-    "Foraged & Found Edibles"
-   ],
-   "key_products": [
-    "mushrooms_wild",
-    "wild_edibles"
-   ],
-   "seasonal_relevance": "Spring (morels), fall (chanterelles, porcini)"
+   "seasonal_relevance": "Year-round; best access in calmer conditions"
   },
   {
    "id": "eastern_oregon_rangeland",
@@ -554,10 +543,10 @@
    "category": "rangeland",
    "group": "Forage Belt",
    "home": false,
-   "high_f": 48,
-   "low_f": 32,
-   "avg_f": 41.0,
-   "forecast": "Mostly Sunny",
+   "high_f": 42,
+   "low_f": 29,
+   "avg_f": 36.0,
+   "forecast": "Partly Sunny",
    "signals": [],
    "alerts": [],
    "fire": false,
@@ -579,10 +568,10 @@
    "category": "foraging",
    "group": "Forage Belt",
    "home": false,
-   "high_f": 63,
-   "low_f": 41,
-   "avg_f": 50.0,
-   "forecast": "Mostly Cloudy",
+   "high_f": 51,
+   "low_f": 34,
+   "avg_f": 44.0,
+   "forecast": "Sunny",
    "signals": [],
    "alerts": [],
    "fire": false,
@@ -602,10 +591,10 @@
    "category": "foraging",
    "group": "Forage Belt",
    "home": false,
-   "high_f": 68,
-   "low_f": 46,
-   "avg_f": 55.0,
-   "forecast": "Mostly Cloudy",
+   "high_f": 64,
+   "low_f": 43,
+   "avg_f": 53.0,
+   "forecast": "Mostly Sunny",
    "signals": [],
    "alerts": [],
    "fire": false,
@@ -620,15 +609,15 @@
    "seasonal_relevance": "Winter months; mushroom flushes after rain"
   },
   {
-   "id": "southern_bc",
-   "name": "Southern British Columbia",
+   "id": "northern_idaho",
+   "name": "Northern Idaho",
    "category": "foraging",
    "group": "Forage Belt",
    "home": false,
-   "high_f": 41,
-   "low_f": 33,
-   "avg_f": 38.0,
-   "forecast": "Mostly Sunny",
+   "high_f": 42,
+   "low_f": 32,
+   "avg_f": 36.0,
+   "forecast": "Slight Chance Light Rain",
    "signals": [],
    "alerts": [],
    "fire": false,
@@ -640,7 +629,7 @@
     "spring_foraged",
     "mushrooms_wild"
    ],
-   "seasonal_relevance": "Spring (April-May); morels, spring greens"
+   "seasonal_relevance": "Spring (April-May); morels and spring mushrooms"
   }
  ],
  "groups": [
@@ -650,5 +639,5 @@
   "Coast & Marine",
   "Forage Belt"
  ],
- "high_regions": 8
+ "high_regions": 9
 }
