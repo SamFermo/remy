@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30T06:44:25-08:00",
- "month": "November",
+ "generated": "2026-12-01T06:45:55-08:00",
+ "month": "December",
  "source": "Swan_House_2026_Weekly_Availability (live sheet, current-year tabs only; Archive excluded)",
  "sheet_modified": "2026-06-12T18:01:25.449Z",
  "kelly_last_touch": "2026-06-10",
@@ -692,5 +692,5 @@
    ]
   }
  ],
- "stale_warning": "WARN: weekly sheet last modified 2026-06-12T18:01:25.449Z (170d ago) — picker may be stale."
+ "stale_warning": "WARN: weekly sheet last modified 2026-06-12T18:01:25.449Z (171d ago) — picker may be stale."
 }
