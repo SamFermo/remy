@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T06:51:55",
+ "generated_at": "2026-12-06T09:52:02",
  "enso": {
   "phase": "El Niño",
   "band": "very strong",
@@ -116,75 +116,41 @@
    "seasonal_relevance": "Year-round; peak spring/early summer for greens and flowers"
   },
   {
-   "id": "northern_ca_coast_forests",
-   "name": "Northern California Coast/Forests",
-   "category": "foraging",
-   "group": "Forage Belt",
+   "id": "olympic_peninsula_hood_canal",
+   "name": "Olympic Peninsula / Hood Canal",
+   "category": "marine",
+   "group": "Coast & Marine",
    "home": false,
-   "high_f": 54,
-   "low_f": 34,
-   "avg_f": 45.0,
-   "forecast": "Widespread Frost then Partly Sunny",
-   "signals": [],
-   "alerts": [
-    {
-     "event": "Frost Advisory",
-     "severity": "Minor",
-     "headline": "Frost Advisory issued December 4 at 9:51PM PST until December 5 at 8:00AM PST by NWS Eureka CA"
-    },
-    {
-     "event": "Freeze Warning",
-     "severity": "Severe",
-     "headline": "Freeze Warning issued December 4 at 9:51PM PST until December 5 at 8:00AM PST by NWS Eureka CA"
-    }
-   ],
-   "fire": false,
-   "high_count": 2,
-   "vendors": [
-    "Foraged & Found Edibles"
-   ],
-   "key_products": [
-    "mushrooms_wild",
-    "winter_foraged"
-   ],
-   "seasonal_relevance": "Winter (November-February); takes advantage of CA winter rainfall"
-  },
-  {
-   "id": "yakima_valley_wa",
-   "name": "Yakima Valley, WA",
-   "category": "agricultural",
-   "group": "Eastern WA",
-   "home": false,
-   "high_f": 49,
-   "low_f": 28,
-   "avg_f": 38.0,
-   "forecast": "Patchy Freezing Fog then Sunny",
+   "high_f": 51,
+   "low_f": 40,
+   "avg_f": 46.0,
+   "forecast": "Mostly Cloudy",
    "signals": [
     {
      "level": "info",
-     "text": "Freezing temps expected (28F low). Early spring greens and flowers at risk; protected crops advised."
+     "text": "Marine conditions: high 51F, low 40F. Check NOAA marine forecasts for sea state and fishing viability."
     }
    ],
    "alerts": [
     {
-     "event": "Freezing Fog Advisory",
-     "severity": "Moderate",
-     "headline": "Freezing Fog Advisory issued December 5 at 4:32AM PST until December 5 at 11:00AM PST by NWS Pendleton OR"
+     "event": "Hydrologic Outlook",
+     "severity": "Unknown",
+     "headline": "Hydrologic Outlook issued December 5 at 12:57PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
    "high_count": 1,
    "vendors": [
-    "Farmstand Local Foods",
-    "Franks Produce"
+    "Key City Fish Co"
    ],
    "key_products": [
-    "stone_fruit",
-    "apples",
-    "asparagus",
-    "berries"
+    "shellfish",
+    "oysters",
+    "clams",
+    "mussels",
+    "tideland_farmed"
    ],
-   "seasonal_relevance": "Spring (asparagus), summer (stone fruit, berries), fall (apples)"
+   "seasonal_relevance": "Year-round; quality varies with water temperature and plankton blooms"
   },
   {
    "id": "cascade_range_forests",
@@ -375,6 +341,37 @@
    "seasonal_relevance": "Year-round; spring/fall peak seasons"
   },
   {
+   "id": "yakima_valley_wa",
+   "name": "Yakima Valley, WA",
+   "category": "agricultural",
+   "group": "Eastern WA",
+   "home": false,
+   "high_f": 49,
+   "low_f": 28,
+   "avg_f": 38.0,
+   "forecast": "Patchy Freezing Fog then Sunny",
+   "signals": [
+    {
+     "level": "info",
+     "text": "Freezing temps expected (28F low). Early spring greens and flowers at risk; protected crops advised."
+    }
+   ],
+   "alerts": [],
+   "fire": false,
+   "high_count": 0,
+   "vendors": [
+    "Farmstand Local Foods",
+    "Franks Produce"
+   ],
+   "key_products": [
+    "stone_fruit",
+    "apples",
+    "asparagus",
+    "berries"
+   ],
+   "seasonal_relevance": "Spring (asparagus), summer (stone fruit, berries), fall (apples)"
+  },
+  {
    "id": "columbia_basin_wa",
    "name": "Columbia Basin, WA",
    "category": "agricultural",
@@ -455,37 +452,6 @@
     "pasture_raised"
    ],
    "seasonal_relevance": "Year-round pasture-raised; peak grass quality spring-fall"
-  },
-  {
-   "id": "olympic_peninsula_hood_canal",
-   "name": "Olympic Peninsula / Hood Canal",
-   "category": "marine",
-   "group": "Coast & Marine",
-   "home": false,
-   "high_f": 51,
-   "low_f": 40,
-   "avg_f": 46.0,
-   "forecast": "Mostly Cloudy",
-   "signals": [
-    {
-     "level": "info",
-     "text": "Marine conditions: high 51F, low 40F. Check NOAA marine forecasts for sea state and fishing viability."
-    }
-   ],
-   "alerts": [],
-   "fire": false,
-   "high_count": 0,
-   "vendors": [
-    "Key City Fish Co"
-   ],
-   "key_products": [
-    "shellfish",
-    "oysters",
-    "clams",
-    "mussels",
-    "tideland_farmed"
-   ],
-   "seasonal_relevance": "Year-round; quality varies with water temperature and plankton blooms"
   },
   {
    "id": "neah_bay_strait_juan_de_fuca",
@@ -573,6 +539,29 @@
    "seasonal_relevance": "Year-round; peak grass growth spring-fall"
   },
   {
+   "id": "northern_ca_coast_forests",
+   "name": "Northern California Coast/Forests",
+   "category": "foraging",
+   "group": "Forage Belt",
+   "home": false,
+   "high_f": 54,
+   "low_f": 34,
+   "avg_f": 45.0,
+   "forecast": "Widespread Frost then Partly Sunny",
+   "signals": [],
+   "alerts": [],
+   "fire": false,
+   "high_count": 0,
+   "vendors": [
+    "Foraged & Found Edibles"
+   ],
+   "key_products": [
+    "mushrooms_wild",
+    "winter_foraged"
+   ],
+   "seasonal_relevance": "Winter (November-February); takes advantage of CA winter rainfall"
+  },
+  {
    "id": "northern_ca_interior",
    "name": "Northern California Interior",
    "category": "foraging",
@@ -626,5 +615,5 @@
   "Coast & Marine",
   "Forage Belt"
  ],
- "high_regions": 6
+ "high_regions": 5
 }
