@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T06:46:53",
+ "generated_at": "2026-12-08T06:50:13",
  "enso": {
   "phase": "El Niño",
   "band": "very strong",
@@ -103,7 +103,7 @@
     {
      "event": "Wind Advisory",
      "severity": "Moderate",
-     "headline": "Wind Advisory issued December 6 at 11:23PM PST until December 8 at 4:00AM PST by NWS Seattle WA"
+     "headline": "Wind Advisory issued December 8 at 1:41AM PST until December 8 at 4:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -139,13 +139,18 @@
    ],
    "alerts": [
     {
-     "event": "Hydrologic Outlook",
-     "severity": "Unknown",
-     "headline": "Hydrologic Outlook issued December 6 at 2:47PM PST by NWS Seattle WA"
+     "event": "Flood Watch",
+     "severity": "Severe",
+     "headline": "Flood Watch issued December 8 at 3:40AM PST until December 12 at 4:00PM PST by NWS Seattle WA"
+    },
+    {
+     "event": "Wind Advisory",
+     "severity": "Moderate",
+     "headline": "Wind Advisory issued December 8 at 1:41AM PST until December 8 at 4:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
-   "high_count": 1,
+   "high_count": 2,
    "vendors": [
     "Key City Fish Co"
    ],
@@ -157,6 +162,128 @@
     "tideland_farmed"
    ],
    "seasonal_relevance": "Year-round; quality varies with water temperature and plankton blooms"
+  },
+  {
+   "id": "snoqualmie_valley_wa",
+   "name": "Snoqualmie Valley, WA",
+   "category": "agricultural",
+   "group": "Puget & Valleys",
+   "home": false,
+   "high_f": 54,
+   "low_f": 43,
+   "avg_f": 49.0,
+   "forecast": "Patchy Fog then Chance Light Rain",
+   "signals": [],
+   "alerts": [
+    {
+     "event": "Wind Advisory",
+     "severity": "Moderate",
+     "headline": "Wind Advisory issued December 8 at 1:41AM PST until December 8 at 4:00PM PST by NWS Seattle WA"
+    }
+   ],
+   "fire": false,
+   "high_count": 1,
+   "vendors": [
+    "Local Roots Farm",
+    "Farmstand Local Foods"
+   ],
+   "key_products": [
+    "greens",
+    "brassicas",
+    "root_vegetables"
+   ],
+   "seasonal_relevance": "Spring through fall; berries in summer"
+  },
+  {
+   "id": "snohomish_sammamish_valleys_wa",
+   "name": "Snohomish/Sammamish Valleys, WA",
+   "category": "agricultural",
+   "group": "Puget & Valleys",
+   "home": false,
+   "high_f": 54,
+   "low_f": 44,
+   "avg_f": 50.0,
+   "forecast": "Mostly Cloudy then Chance Light Rain",
+   "signals": [],
+   "alerts": [
+    {
+     "event": "Wind Advisory",
+     "severity": "Moderate",
+     "headline": "Wind Advisory issued December 8 at 1:41AM PST until December 8 at 4:00PM PST by NWS Seattle WA"
+    }
+   ],
+   "fire": false,
+   "high_count": 1,
+   "vendors": [
+    "Farmstand Local Foods"
+   ],
+   "key_products": [
+    "greens",
+    "flowers",
+    "berries"
+   ],
+   "seasonal_relevance": "Spring through fall; berries peak June-August"
+  },
+  {
+   "id": "puget_lowlands_seattle_wa",
+   "name": "Puget Lowlands / Greater Seattle",
+   "category": "agricultural",
+   "group": "Puget & Valleys",
+   "home": false,
+   "high_f": 55,
+   "low_f": 46,
+   "avg_f": 51.0,
+   "forecast": "Mostly Cloudy then Chance Light Rain",
+   "signals": [],
+   "alerts": [
+    {
+     "event": "Wind Advisory",
+     "severity": "Moderate",
+     "headline": "Wind Advisory issued December 8 at 1:41AM PST until December 8 at 4:00PM PST by NWS Seattle WA"
+    }
+   ],
+   "fire": false,
+   "high_count": 1,
+   "vendors": [
+    "Franks Produce",
+    "EC Wilson"
+   ],
+   "key_products": [
+    "greens",
+    "seasonal_produce",
+    "local_farms"
+   ],
+   "seasonal_relevance": "Year-round; spring/fall peak seasons"
+  },
+  {
+   "id": "eastern_wa_rangeland",
+   "name": "Eastern WA Rangeland",
+   "category": "rangeland",
+   "group": "Eastern WA",
+   "home": false,
+   "high_f": 54,
+   "low_f": 31,
+   "avg_f": 43.0,
+   "forecast": "Patchy Freezing Fog then Patchy Fog",
+   "signals": [],
+   "alerts": [
+    {
+     "event": "Wind Advisory",
+     "severity": "Moderate",
+     "headline": "Wind Advisory issued December 7 at 11:02PM PST until December 8 at 8:00PM PST by NWS Spokane WA"
+    }
+   ],
+   "fire": false,
+   "high_count": 1,
+   "vendors": [
+    "Preservation Meat Collective"
+   ],
+   "key_products": [
+    "lamb",
+    "beef",
+    "pasture_raised"
+   ],
+   "seasonal_relevance": "Year-round pasture-raised; peak grass quality spring-fall"
   },
   {
    "id": "neah_bay_strait_juan_de_fuca",
@@ -176,9 +303,9 @@
    ],
    "alerts": [
     {
-     "event": "Small Craft Advisory",
-     "severity": "Minor",
-     "headline": "Small Craft Advisory issued December 7 at 12:53AM PST until December 8 at 2:00AM PST by NWS Seattle WA"
+     "event": "Gale Warning",
+     "severity": "Moderate",
+     "headline": "Gale Warning issued December 8 at 6:47AM PST until December 8 at 4:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -214,7 +341,7 @@
     {
      "event": "Wind Advisory",
      "severity": "Moderate",
-     "headline": "Wind Advisory issued December 6 at 11:23PM PST until December 8 at 4:00AM PST by NWS Seattle WA"
+     "headline": "Wind Advisory issued December 8 at 1:41AM PST until December 8 at 4:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -273,7 +400,7 @@
     {
      "event": "Frost Advisory",
      "severity": "Minor",
-     "headline": "Frost Advisory issued December 7 at 6:07AM PST until December 7 at 9:00AM PST by NWS Eureka CA"
+     "headline": "Frost Advisory issued December 7 at 6:52PM PST until December 8 at 9:00AM PST by NWS Eureka CA"
     }
    ],
    "fire": false,
@@ -302,7 +429,7 @@
     {
      "event": "Winter Weather Advisory",
      "severity": "Moderate",
-     "headline": "Winter Weather Advisory issued December 7 at 3:38AM PST until December 9 at 4:00AM PST by NWS Seattle WA"
+     "headline": "Winter Weather Advisory issued December 8 at 3:40AM PST until December 9 at 4:00AM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -346,78 +473,33 @@
    "seasonal_relevance": "Spring (April-May); morels peak late April-early May"
   },
   {
-   "id": "snoqualmie_valley_wa",
-   "name": "Snoqualmie Valley, WA",
-   "category": "agricultural",
-   "group": "Puget & Valleys",
+   "id": "northern_idaho",
+   "name": "Northern Idaho",
+   "category": "foraging",
+   "group": "Forage Belt",
    "home": false,
-   "high_f": 54,
-   "low_f": 43,
-   "avg_f": 49.0,
-   "forecast": "Patchy Fog then Chance Light Rain",
+   "high_f": 45,
+   "low_f": 32,
+   "avg_f": 38.0,
+   "forecast": "Chance Snow Showers",
    "signals": [],
-   "alerts": [],
+   "alerts": [
+    {
+     "event": "Wind Advisory",
+     "severity": "Moderate",
+     "headline": "Wind Advisory issued December 7 at 11:02PM PST until December 8 at 8:00PM PST by NWS Spokane WA"
+    }
+   ],
    "fire": false,
-   "high_count": 0,
+   "high_count": 1,
    "vendors": [
-    "Local Roots Farm",
-    "Farmstand Local Foods"
+    "Foraged & Found Edibles"
    ],
    "key_products": [
-    "greens",
-    "brassicas",
-    "root_vegetables"
+    "spring_foraged",
+    "mushrooms_wild"
    ],
-   "seasonal_relevance": "Spring through fall; berries in summer"
-  },
-  {
-   "id": "snohomish_sammamish_valleys_wa",
-   "name": "Snohomish/Sammamish Valleys, WA",
-   "category": "agricultural",
-   "group": "Puget & Valleys",
-   "home": false,
-   "high_f": 54,
-   "low_f": 44,
-   "avg_f": 50.0,
-   "forecast": "Mostly Cloudy then Chance Light Rain",
-   "signals": [],
-   "alerts": [],
-   "fire": false,
-   "high_count": 0,
-   "vendors": [
-    "Farmstand Local Foods"
-   ],
-   "key_products": [
-    "greens",
-    "flowers",
-    "berries"
-   ],
-   "seasonal_relevance": "Spring through fall; berries peak June-August"
-  },
-  {
-   "id": "puget_lowlands_seattle_wa",
-   "name": "Puget Lowlands / Greater Seattle",
-   "category": "agricultural",
-   "group": "Puget & Valleys",
-   "home": false,
-   "high_f": 55,
-   "low_f": 46,
-   "avg_f": 51.0,
-   "forecast": "Mostly Cloudy then Chance Light Rain",
-   "signals": [],
-   "alerts": [],
-   "fire": false,
-   "high_count": 0,
-   "vendors": [
-    "Franks Produce",
-    "EC Wilson"
-   ],
-   "key_products": [
-    "greens",
-    "seasonal_produce",
-    "local_farms"
-   ],
-   "seasonal_relevance": "Year-round; spring/fall peak seasons"
+   "seasonal_relevance": "Spring (April-May); morels and spring mushrooms"
   },
   {
    "id": "yakima_valley_wa",
@@ -509,30 +591,6 @@
    "seasonal_relevance": "Fall (apples), year-round (storage potatoes)"
   },
   {
-   "id": "eastern_wa_rangeland",
-   "name": "Eastern WA Rangeland",
-   "category": "rangeland",
-   "group": "Eastern WA",
-   "home": false,
-   "high_f": 54,
-   "low_f": 31,
-   "avg_f": 43.0,
-   "forecast": "Patchy Freezing Fog then Patchy Fog",
-   "signals": [],
-   "alerts": [],
-   "fire": false,
-   "high_count": 0,
-   "vendors": [
-    "Preservation Meat Collective"
-   ],
-   "key_products": [
-    "lamb",
-    "beef",
-    "pasture_raised"
-   ],
-   "seasonal_relevance": "Year-round pasture-raised; peak grass quality spring-fall"
-  },
-  {
    "id": "cascade_range_forests",
    "name": "Cascade Range / Western WA Forests",
    "category": "foraging",
@@ -603,29 +661,6 @@
     "wild_edibles"
    ],
    "seasonal_relevance": "Winter months; mushroom flushes after rain"
-  },
-  {
-   "id": "northern_idaho",
-   "name": "Northern Idaho",
-   "category": "foraging",
-   "group": "Forage Belt",
-   "home": false,
-   "high_f": 45,
-   "low_f": 32,
-   "avg_f": 38.0,
-   "forecast": "Chance Snow Showers",
-   "signals": [],
-   "alerts": [],
-   "fire": false,
-   "high_count": 0,
-   "vendors": [
-    "Foraged & Found Edibles"
-   ],
-   "key_products": [
-    "spring_foraged",
-    "mushrooms_wild"
-   ],
-   "seasonal_relevance": "Spring (April-May); morels and spring mushrooms"
   }
  ],
  "groups": [
@@ -635,5 +670,5 @@
   "Coast & Marine",
   "Forage Belt"
  ],
- "high_regions": 8
+ "high_regions": 13
 }
