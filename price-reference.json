@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "premium_pct": 20,
  "items": {
   "Apples": {
@@ -7,7 +7,7 @@
    "market": 1.99,
    "unit": "lb",
    "vendor": "Franks",
-   "date": "2026-11-30",
+   "date": "2026-12-10",
    "freshness": "FRESH",
    "source": "invoice",
    "needs_check": false,
@@ -19,7 +19,7 @@
     {
      "vendor": "Franks",
      "per_lb": 1.99,
-     "date": "2026-11-30",
+     "date": "2026-12-10",
      "freshness": "FRESH",
      "kind": "commodity",
      "basis": "invoice"
@@ -28,14 +28,6 @@
    "hist": {
     "unit": "lb",
     "pts": [
-     {
-      "d": "2026-01-09",
-      "p": 2.25
-     },
-     {
-      "d": "2026-01-12",
-      "p": 2.25
-     },
      {
       "d": "2026-01-24",
       "p": 2.25
@@ -59,6 +51,14 @@
      {
       "d": "2026-11-30",
       "p": 1.99
+     },
+     {
+      "d": "2026-12-04",
+      "p": 1.99
+     },
+     {
+      "d": "2026-12-10",
+      "p": 1.99
      }
     ],
     "t30": 0.0,
@@ -67,7 +67,7 @@
      "min": 1.5,
      "max": 2.25
     },
-    "n": 13
+    "n": 15
    },
    "offers": [
     {
@@ -76,8 +76,8 @@
      "per": 1.99,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "last_seen": "2026-12-10",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -170,7 +170,7 @@
      "per_unit": "1/2#",
      "source": "invoice",
      "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "freshness": "DATED(12)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -421,7 +421,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-11-21",
-     "freshness": "DATED(20)",
+     "freshness": "DATED(21)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -572,8 +572,8 @@
     },
     {
      "vendor": "Franks",
-     "per_lb": 60.0,
-     "date": "2026-11-30",
+     "per_lb": 56.0,
+     "date": "2026-12-07",
      "freshness": "FRESH",
      "kind": "commodity",
      "basis": "invoice"
@@ -582,10 +582,6 @@
    "hist": {
     "unit": "lb",
     "pts": [
-     {
-      "d": "2026-07-18",
-      "p": 24.0
-     },
      {
       "d": "2026-10-12",
       "p": 23.0
@@ -613,25 +609,29 @@
      {
       "d": "2026-11-30",
       "p": 60.0
+     },
+     {
+      "d": "2026-12-07",
+      "p": 56.0
      }
     ],
-    "t30": 160.9,
-    "tyoy": 81.8,
+    "t30": 143.5,
+    "tyoy": 60.9,
     "rng": {
      "min": 5.75,
      "max": 15.0
     },
-    "n": 47
+    "n": 48
    },
    "offers": [
     {
      "vendor": "Franks",
      "pack": null,
-     "per": 15.0,
+     "per": 14.0,
      "per_unit": "1/4#",
      "source": "invoice",
-     "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "last_seen": "2026-12-07",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -739,7 +739,7 @@
      "per_unit": "bn",
      "source": "invoice",
      "last_seen": "2026-11-21",
-     "freshness": "DATED(20)",
+     "freshness": "DATED(21)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -824,7 +824,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-12-01",
-     "freshness": "DATED(10)",
+     "freshness": "DATED(11)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -859,7 +859,7 @@
     {
      "vendor": "Franks",
      "per_lb": 11.71,
-     "date": "2026-12-01",
+     "date": "2026-12-04",
      "freshness": "FRESH",
      "kind": "commodity",
      "basis": "invoice"
@@ -868,10 +868,6 @@
    "hist": {
     "unit": "lb",
     "pts": [
-     {
-      "d": "2026-11-10",
-      "p": 11.71
-     },
      {
       "d": "2026-11-11",
       "p": 11.71
@@ -899,6 +895,10 @@
      {
       "d": "2026-12-01",
       "p": 11.71
+     },
+     {
+      "d": "2026-12-04",
+      "p": 11.71
      }
     ],
     "t30": 0.0,
@@ -907,7 +907,7 @@
      "min": 1.25,
      "max": 1.99
     },
-    "n": 93
+    "n": 94
    },
    "offers": [
     {
@@ -929,8 +929,8 @@
      "per": 1.99,
      "per_unit": "bn",
      "source": "invoice",
-     "last_seen": "2026-12-01",
-     "freshness": "DATED(10)",
+     "last_seen": "2026-12-04",
+     "freshness": "DATED(8)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -1042,7 +1042,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "freshness": "DATED(12)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -1181,23 +1181,23 @@
    "farm_set": true
   },
   "Kale": {
-   "swan_price": 70.8,
-   "market": 59.0,
+   "swan_price": 24.3,
+   "market": 20.25,
    "unit": "CS",
    "vendor": "Franks",
-   "date": "2026-11-30",
+   "date": "2026-12-10",
    "freshness": "FRESH",
    "source": "invoice",
    "needs_check": true,
    "comp_type": "commodity",
-   "climb": 33.6,
-   "swan_per_lb": 4.9167,
+   "climb": -53.7,
+   "swan_per_lb": 1.6875,
    "per_lb_basis": "estimate",
    "alts": [
     {
      "vendor": "Franks",
-     "per_lb": 4.1,
-     "date": "2026-11-30",
+     "per_lb": 1.41,
+     "date": "2026-12-10",
      "freshness": "FRESH",
      "kind": "commodity",
      "basis": "invoice"
@@ -1206,14 +1206,6 @@
    "hist": {
     "unit": "lb",
     "pts": [
-     {
-      "d": "2026-10-23",
-      "p": 2.95
-     },
-     {
-      "d": "2026-10-29",
-      "p": 3.3
-     },
      {
       "d": "2026-11-02",
       "p": 2.95
@@ -1237,25 +1229,33 @@
      {
       "d": "2026-11-30",
       "p": 4.1
+     },
+     {
+      "d": "2026-12-07",
+      "p": 3.65
+     },
+     {
+      "d": "2026-12-10",
+      "p": 1.41
      }
     ],
-    "t30": 33.6,
-    "tyoy": 193.8,
+    "t30": -53.7,
+    "tyoy": 0.6,
     "rng": {
      "min": 19.75,
      "max": 59.0
     },
-    "n": 40
+    "n": 42
    },
    "offers": [
     {
      "vendor": "Franks",
      "pack": null,
-     "per": 59.0,
+     "per": 20.25,
      "per_unit": "CS",
      "source": "invoice",
-     "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "last_seen": "2026-12-10",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -1438,7 +1438,7 @@
      "per_unit": "CS",
      "source": "invoice",
      "last_seen": "2026-11-16",
-     "freshness": "DATED(25)",
+     "freshness": "DATED(26)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -1625,7 +1625,7 @@
      "per_unit": "1/4#",
      "source": "invoice",
      "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "freshness": "DATED(12)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -1741,7 +1741,7 @@
      "per_unit": "1/4#",
      "source": "invoice",
      "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "freshness": "DATED(12)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -1776,7 +1776,7 @@
     {
      "vendor": "Franks",
      "per_lb": 7.35,
-     "date": "2026-11-28",
+     "date": "2026-12-09",
      "freshness": "FRESH",
      "kind": "commodity",
      "basis": "invoice"
@@ -1785,18 +1785,6 @@
    "hist": {
     "unit": "lb",
     "pts": [
-     {
-      "d": "2026-11-09",
-      "p": 7.35
-     },
-     {
-      "d": "2026-11-14",
-      "p": 7.35
-     },
-     {
-      "d": "2026-11-16",
-      "p": 7.35
-     },
      {
       "d": "2026-11-19",
       "p": 7.35
@@ -1816,15 +1804,27 @@
      {
       "d": "2026-11-28",
       "p": 7.35
+     },
+     {
+      "d": "2026-12-04",
+      "p": 7.35
+     },
+     {
+      "d": "2026-12-07",
+      "p": 7.35
+     },
+     {
+      "d": "2026-12-09",
+      "p": 7.35
      }
     ],
-    "t30": 0.3,
+    "t30": 5.5,
     "tyoy": 25.1,
     "rng": {
      "min": 0.99,
      "max": 1.5
     },
-    "n": 94
+    "n": 97
    },
    "offers": [
     {
@@ -1833,8 +1833,8 @@
      "per": 1.25,
      "per_unit": "bn",
      "source": "invoice",
-     "last_seen": "2026-11-28",
-     "freshness": "DATED(13)",
+     "last_seen": "2026-12-09",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -2110,7 +2110,7 @@
     {
      "vendor": "Franks",
      "per_lb": 12.5,
-     "date": "2026-12-01",
+     "date": "2026-12-09",
      "freshness": "FRESH",
      "kind": "commodity",
      "basis": "invoice"
@@ -2119,18 +2119,6 @@
    "hist": {
     "unit": "lb",
     "pts": [
-     {
-      "d": "2026-10-26",
-      "p": 12.5
-     },
-     {
-      "d": "2026-11-03",
-      "p": 12.5
-     },
-     {
-      "d": "2026-11-10",
-      "p": 12.5
-     },
      {
       "d": "2026-11-16",
       "p": 12.5
@@ -2150,15 +2138,27 @@
      {
       "d": "2026-12-01",
       "p": 12.5
+     },
+     {
+      "d": "2026-12-07",
+      "p": 12.5
+     },
+     {
+      "d": "2026-12-08",
+      "p": 6.5
+     },
+     {
+      "d": "2026-12-09",
+      "p": 12.5
      }
     ],
     "t30": 0.0,
     "tyoy": 0.0,
     "rng": {
-     "min": 7.5,
+     "min": 6.5,
      "max": 12.5
     },
-    "n": 56
+    "n": 59
    },
    "offers": [
     {
@@ -2193,8 +2193,8 @@
      "per": 12.5,
      "per_unit": "#",
      "source": "invoice",
-     "last_seen": "2026-12-01",
-     "freshness": "DATED(10)",
+     "last_seen": "2026-12-09",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -2430,7 +2430,7 @@
     {
      "vendor": "Franks",
      "per_lb": 34.0,
-     "date": "2026-11-30",
+     "date": "2026-12-09",
      "freshness": "FRESH",
      "kind": "commodity",
      "basis": "invoice"
@@ -2439,14 +2439,6 @@
    "hist": {
     "unit": "lb",
     "pts": [
-     {
-      "d": "2026-02-11",
-      "p": 34.0
-     },
-     {
-      "d": "2026-03-13",
-      "p": 34.0
-     },
      {
       "d": "2026-04-15",
       "p": 34.0
@@ -2470,15 +2462,23 @@
      {
       "d": "2026-11-30",
       "p": 34.0
+     },
+     {
+      "d": "2026-12-07",
+      "p": 34.0
+     },
+     {
+      "d": "2026-12-09",
+      "p": 34.0
      }
     ],
     "t30": 0.0,
-    "tyoy": 3.0,
+    "tyoy": 6.2,
     "rng": {
      "min": 7.0,
      "max": 12.0
     },
-    "n": 35
+    "n": 37
    },
    "offers": [
     {
@@ -2487,8 +2487,8 @@
      "per": 8.5,
      "per_unit": "1/4#",
      "source": "invoice",
-     "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "last_seen": "2026-12-09",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -2523,7 +2523,7 @@
     {
      "vendor": "Franks",
      "per_lb": 19.5,
-     "date": "2026-11-30",
+     "date": "2026-12-08",
      "freshness": "FRESH",
      "kind": "commodity",
      "basis": "invoice"
@@ -2532,10 +2532,6 @@
    "hist": {
     "unit": "lb",
     "pts": [
-     {
-      "d": "2026-08-29",
-      "p": 19.5
-     },
      {
       "d": "2026-09-14",
       "p": 19.5
@@ -2563,6 +2559,10 @@
      {
       "d": "2026-11-30",
       "p": 19.5
+     },
+     {
+      "d": "2026-12-08",
+      "p": 19.5
      }
     ],
     "t30": 0.0,
@@ -2571,7 +2571,7 @@
      "min": 9.75,
      "max": 9.75
     },
-    "n": 62
+    "n": 63
    },
    "offers": [
     {
@@ -2593,8 +2593,8 @@
      "per": 9.75,
      "per_unit": "1/2#",
      "source": "invoice",
-     "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "last_seen": "2026-12-08",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -2846,8 +2846,8 @@
      "per": 1.99,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "last_seen": "2026-12-10",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -2893,8 +2893,8 @@
      "per": 1.99,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "last_seen": "2026-12-10",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -2927,8 +2927,8 @@
      "per": 1.99,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "last_seen": "2026-12-10",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -2961,8 +2961,8 @@
      "per": 1.99,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "last_seen": "2026-12-10",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -2995,8 +2995,8 @@
      "per": 1.99,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "last_seen": "2026-12-10",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -3029,8 +3029,8 @@
      "per": 1.99,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "last_seen": "2026-12-10",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -3063,8 +3063,8 @@
      "per": 1.99,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "last_seen": "2026-12-10",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -3140,7 +3140,7 @@
      "per_unit": "CS",
      "source": "invoice",
      "last_seen": "2026-11-16",
-     "freshness": "DATED(25)",
+     "freshness": "DATED(26)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -3453,8 +3453,8 @@
      "per": 26.25,
      "per_unit": "jar",
      "source": "invoice",
-     "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "last_seen": "2026-12-07",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -3721,7 +3721,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-11-21",
-     "freshness": "DATED(20)",
+     "freshness": "DATED(21)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -3768,7 +3768,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-11-21",
-     "freshness": "DATED(20)",
+     "freshness": "DATED(21)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -3815,7 +3815,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-11-21",
-     "freshness": "DATED(20)",
+     "freshness": "DATED(21)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -3862,7 +3862,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-11-21",
-     "freshness": "DATED(20)",
+     "freshness": "DATED(21)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -4236,11 +4236,11 @@
     {
      "vendor": "Franks",
      "pack": null,
-     "per": 1.95,
+     "per": 2.25,
      "per_unit": "each",
      "source": "invoice",
-     "last_seen": "2026-10-05",
-     "freshness": "STALE",
+     "last_seen": "2026-12-10",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -4373,11 +4373,11 @@
     {
      "vendor": "Franks",
      "pack": null,
-     "per": 2.85,
+     "per": 5.99,
      "per_unit": "bag_12oz",
      "source": "invoice",
-     "last_seen": "2025-12-20",
-     "freshness": "STALE",
+     "last_seen": "2026-12-08",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -4700,7 +4700,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "freshness": "DATED(12)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -4833,8 +4833,8 @@
      "per": 1.75,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-10-02",
-     "freshness": "STALE",
+     "last_seen": "2026-12-07",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -4907,8 +4907,8 @@
      "per": 26.25,
      "per_unit": "jar",
      "source": "invoice",
-     "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "last_seen": "2026-12-07",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -5064,11 +5064,11 @@
     {
      "vendor": "Franks",
      "pack": null,
-     "per": 59.0,
+     "per": 20.25,
      "per_unit": "CS",
      "source": "invoice",
-     "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "last_seen": "2026-12-10",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -5118,11 +5118,11 @@
     {
      "vendor": "Franks",
      "pack": null,
-     "per": 59.0,
+     "per": 20.25,
      "per_unit": "CS",
      "source": "invoice",
-     "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "last_seen": "2026-12-10",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -5165,11 +5165,11 @@
     {
      "vendor": "Franks",
      "pack": null,
-     "per": 59.0,
+     "per": 20.25,
      "per_unit": "CS",
      "source": "invoice",
-     "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "last_seen": "2026-12-10",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -5199,11 +5199,11 @@
     {
      "vendor": "Franks",
      "pack": null,
-     "per": 59.0,
+     "per": 20.25,
      "per_unit": "CS",
      "source": "invoice",
-     "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "last_seen": "2026-12-10",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -5233,11 +5233,11 @@
     {
      "vendor": "Franks",
      "pack": null,
-     "per": 59.0,
+     "per": 20.25,
      "per_unit": "CS",
      "source": "invoice",
-     "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "last_seen": "2026-12-10",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -5267,11 +5267,11 @@
     {
      "vendor": "Franks",
      "pack": null,
-     "per": 59.0,
+     "per": 20.25,
      "per_unit": "CS",
      "source": "invoice",
-     "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "last_seen": "2026-12-10",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -5557,7 +5557,7 @@
      "per_unit": "CS",
      "source": "invoice",
      "last_seen": "2026-11-16",
-     "freshness": "DATED(25)",
+     "freshness": "DATED(26)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -5591,7 +5591,7 @@
      "per_unit": "CS",
      "source": "invoice",
      "last_seen": "2026-11-16",
-     "freshness": "DATED(25)",
+     "freshness": "DATED(26)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -6320,8 +6320,8 @@
      "per": 1.5,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-09-28",
-     "freshness": "STALE",
+     "last_seen": "2026-12-04",
+     "freshness": "DATED(8)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -6371,8 +6371,8 @@
      "per": 1.5,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-09-28",
-     "freshness": "STALE",
+     "last_seen": "2026-12-04",
+     "freshness": "DATED(8)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -6418,8 +6418,8 @@
      "per": 1.5,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-09-28",
-     "freshness": "STALE",
+     "last_seen": "2026-12-04",
+     "freshness": "DATED(8)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -6503,8 +6503,8 @@
      "per": 1.5,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-09-28",
-     "freshness": "STALE",
+     "last_seen": "2026-12-04",
+     "freshness": "DATED(8)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -6537,8 +6537,8 @@
      "per": 1.5,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-09-28",
-     "freshness": "STALE",
+     "last_seen": "2026-12-04",
+     "freshness": "DATED(8)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -6572,7 +6572,7 @@
      "per_unit": "1/4#",
      "source": "invoice",
      "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "freshness": "DATED(12)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -6605,8 +6605,8 @@
      "per": 1.25,
      "per_unit": "bn",
      "source": "invoice",
-     "last_seen": "2026-11-28",
-     "freshness": "DATED(13)",
+     "last_seen": "2026-12-09",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -8079,11 +8079,11 @@
     {
      "vendor": "Franks",
      "pack": null,
-     "per": 3.95,
+     "per": 4.99,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-11-04",
-     "freshness": "STALE",
+     "last_seen": "2026-12-10",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -8349,8 +8349,8 @@
      "per": 1.5,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-11-23",
-     "freshness": "DATED(18)",
+     "last_seen": "2026-12-07",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -8396,8 +8396,8 @@
      "per": 1.5,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-11-23",
-     "freshness": "DATED(18)",
+     "last_seen": "2026-12-07",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -8430,8 +8430,8 @@
      "per": 1.5,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-11-23",
-     "freshness": "DATED(18)",
+     "last_seen": "2026-12-07",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -8464,8 +8464,8 @@
      "per": 1.5,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-11-23",
-     "freshness": "DATED(18)",
+     "last_seen": "2026-12-07",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -8498,8 +8498,8 @@
      "per": 1.5,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-11-23",
-     "freshness": "DATED(18)",
+     "last_seen": "2026-12-07",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -8532,8 +8532,8 @@
      "per": 1.5,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-11-23",
-     "freshness": "DATED(18)",
+     "last_seen": "2026-12-07",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -8566,8 +8566,8 @@
      "per": 1.5,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-11-23",
-     "freshness": "DATED(18)",
+     "last_seen": "2026-12-07",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -8600,8 +8600,8 @@
      "per": 1.5,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-11-23",
-     "freshness": "DATED(18)",
+     "last_seen": "2026-12-07",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -8664,7 +8664,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-04",
-     "freshness": "LIVE",
+     "freshness": "DATED(8)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -8698,7 +8698,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-03",
-     "freshness": "DATED(8)",
+     "freshness": "DATED(9)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -8719,7 +8719,7 @@
      "per_unit": "cs",
      "source": "invoice",
      "last_seen": "2026-11-25",
-     "freshness": "DATED(16)",
+     "freshness": "DATED(17)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -8875,11 +8875,11 @@
     {
      "vendor": "Franks",
      "pack": null,
-     "per": 17.85,
+     "per": 21.0,
      "per_unit": "gal",
      "source": "invoice",
-     "last_seen": "2026-09-21",
-     "freshness": "STALE",
+     "last_seen": "2026-12-07",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -8896,11 +8896,11 @@
     {
      "vendor": "Franks",
      "pack": null,
-     "per": 7.5,
+     "per": 10.5,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2025-06-05",
-     "freshness": "STALE",
+     "last_seen": "2026-12-08",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -9088,8 +9088,8 @@
      "per": 28.5,
      "per_unit": "cs",
      "source": "invoice",
-     "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "last_seen": "2026-12-07",
+     "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -10758,7 +10758,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-12-03",
-     "freshness": "DATED(8)",
+     "freshness": "DATED(9)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -10842,7 +10842,7 @@
      "per_unit": "case",
      "source": "invoice",
      "last_seen": "2026-11-23",
-     "freshness": "DATED(18)",
+     "freshness": "DATED(19)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -10863,7 +10863,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-11-27",
-     "freshness": "DATED(14)",
+     "freshness": "DATED(15)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -10989,7 +10989,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-11-23",
-     "freshness": "DATED(18)",
+     "freshness": "DATED(19)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -11010,7 +11010,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-11-27",
-     "freshness": "DATED(14)",
+     "freshness": "DATED(15)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -11031,7 +11031,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-11-19",
-     "freshness": "DATED(22)",
+     "freshness": "DATED(23)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -11157,7 +11157,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-12-03",
-     "freshness": "DATED(8)",
+     "freshness": "DATED(9)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -11275,7 +11275,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-03",
-     "freshness": "DATED(8)",
+     "freshness": "DATED(9)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -11338,7 +11338,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-11-23",
-     "freshness": "DATED(18)",
+     "freshness": "DATED(19)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -11380,7 +11380,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-11-16",
-     "freshness": "DATED(25)",
+     "freshness": "DATED(26)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -11422,7 +11422,7 @@
      "per_unit": "case",
      "source": "invoice",
      "last_seen": "2026-11-12",
-     "freshness": "DATED(29)",
+     "freshness": "DATED(30)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -11532,7 +11532,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "freshness": "DATED(12)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -11574,7 +11574,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-12-03",
-     "freshness": "DATED(8)",
+     "freshness": "DATED(9)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -11637,7 +11637,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-11-23",
-     "freshness": "DATED(18)",
+     "freshness": "DATED(19)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -11763,7 +11763,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-11-23",
-     "freshness": "DATED(18)",
+     "freshness": "DATED(19)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -12036,7 +12036,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-11-19",
-     "freshness": "DATED(22)",
+     "freshness": "DATED(23)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -12267,7 +12267,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-11-19",
-     "freshness": "DATED(22)",
+     "freshness": "DATED(23)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -12364,7 +12364,7 @@
      "per_unit": "case",
      "source": "invoice",
      "last_seen": "2026-11-12",
-     "freshness": "DATED(29)",
+     "freshness": "DATED(30)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -12385,7 +12385,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-03",
-     "freshness": "DATED(8)",
+     "freshness": "DATED(9)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -12448,7 +12448,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "freshness": "DATED(12)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -12642,7 +12642,7 @@
      "per_unit": "case",
      "source": "invoice",
      "last_seen": "2026-11-30",
-     "freshness": "DATED(11)",
+     "freshness": "DATED(12)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -12789,7 +12789,7 @@
      "per_unit": "case",
      "source": "invoice",
      "last_seen": "2026-12-04",
-     "freshness": "LIVE",
+     "freshness": "DATED(8)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -12873,7 +12873,7 @@
      "per_unit": "case",
      "source": "invoice",
      "last_seen": "2026-11-26",
-     "freshness": "DATED(15)",
+     "freshness": "DATED(16)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -13275,7 +13275,7 @@
   "seed": "offers-seed-2026-12-06.json",
   "franks_catalog": "franks-catalog-canonical-2026-07-09.json",
   "seed_generated": "2026-12-06",
-  "computed": "2026-12-11",
+  "computed": "2026-12-12",
   "folded_onto_existing": 4,
   "new_picker_items": 189,
   "offer_records": 244,
@@ -13285,22 +13285,22 @@
   "appended": 71,
   "new_items": 35,
   "commodity_appended": 8,
-  "computed": "2026-12-11"
+  "computed": "2026-12-12"
  },
  "franks_catalog_folded": {
   "appended": 16,
   "new_items": 19,
-  "computed": "2026-12-11"
+  "computed": "2026-12-12"
  },
  "specialty_folded": {
   "appended": 5,
   "new_items": 30,
-  "computed": "2026-12-11"
+  "computed": "2026-12-12"
  },
  "distributor_folded": {
   "appended": 11,
   "new_items": 112,
-  "computed": "2026-12-11"
+  "computed": "2026-12-12"
  },
  "local_roots_folded": {
   "sheet": "10/17",
@@ -13343,10 +13343,10 @@
    "Austrian Crescent Fingerling Potato",
    "Pinto Fingerling Potato"
   ],
-  "computed": "2026-12-11"
+  "computed": "2026-12-12"
  },
  "order_prev": {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "windows": {
    "recent": 30,
    "year": 365,
@@ -13395,6 +13395,7 @@
    "balsamic",
    "banana",
    "basil herb",
+   "bay herb leaf",
    "bean",
    "bean c50c3 dry garb50 garbanzo nature",
    "bean calleri corona coronabean",
@@ -13403,6 +13404,7 @@
    "beet loose",
    "belgioioso bulk mascarpone mascarponeblkbel tub",
    "bell pepper",
+   "berrie cranberry",
    "bib coca coke cokebib cola",
    "blazer13 cairn cairnspring cm1010 mill spring t85 trail trailblazer",
    "blend canola canolive61 fiordicampo merlino",
@@ -13427,8 +13429,10 @@
    "cara orange",
    "carrot loose",
    "celery",
+   "chanterelle mushroom",
    "chervil herb",
    "chicken feet",
+   "chicory radicchio",
    "chive herb",
    "chs delice",
    "chs parm",
@@ -13481,7 +13485,10 @@
    "herb thyme",
    "hulled merlino pumpkin pumpkinseed seed",
    "iso merlino saffron spanish",
+   "italian onion",
    "jar onion peeled shallot",
+   "kale",
+   "kumquat",
    "mary turkey",
    "matiz prs",
    "meadow tea",
@@ -13491,14 +13498,17 @@
    "milk pollio polly ricotta ricottapolly",
    "molinari pancetta pancettamol",
    "onion",
+   "parsley root",
    "pepper serrano",
    "pie pumpkin squash sugar",
    "pistachio pistachion raw setton",
    "potato size yukon",
    "pumpkin pumpkinoilla seed toasted tourangelle",
+   "puntarelle",
    "radish",
    "roma tomato",
    "root sunchoke",
+   "squash zucchini",
    "tomatoe",
    "veal"
   ],
@@ -13562,7 +13572,6 @@
    "5oz maitake mushroom",
    "6oz chervil herb hydro",
    "6x1 cream dairy gal heavy",
-   "6x24oz dairy elleno plain yogurt",
    "72ct navel orange",
    "7loc clr mineral spk wtr",
    "7oz cranberry cranjuice24 juice kist packer ruby",
@@ -13682,6 +13691,7 @@
    "berrie blueberry flat",
    "berrie conv raspberry",
    "berrie conv strawberry",
+   "berrie cranberry",
    "berrie flat full strawberry",
    "berrie flat raspberry",
    "berrie flt full strawberry",
@@ -13776,7 +13786,6 @@
    "charger cream eco whipper",
    "cheese cream cream3 pride restaurant",
    "cheese cream dairy",
-   "cheese cream dairy log",
    "chef mix mushroom",
    "cherry fruit stone",
    "cherry mix tomato",
@@ -13784,6 +13793,7 @@
    "chicken egg",
    "chicken egg palouse poultry",
    "chicken feet",
+   "chicory radicchio",
    "chive herb",
    "choice lemon",
    "chs delice",
@@ -13948,6 +13958,7 @@
    "kale lacinato",
    "king net salmon",
    "king salmon troll",
+   "kumquat",
    "leaf tomato",
    "leek",
    "lemon meyer",
@@ -13984,6 +13995,7 @@
    "packer pecorino romano sanniti",
    "parmesan reggiano",
    "parsley",
+   "parsley root",
    "parsnip root",
    "pasilla pepper",
    "pea",
@@ -13998,6 +14010,7 @@
    "potato size yukon",
    "primal sirloin top",
    "pumpkin pumpkinoilla seed toasted tourangelle",
+   "puntarelle",
    "radish",
    "raw seed sunflower sunflowern sunshine unsalted",
    "roma tomato",
@@ -14246,6 +14259,7 @@
    "berrie blueberry flat",
    "berrie conv raspberry",
    "berrie conv strawberry",
+   "berrie cranberry",
    "berrie flat full strawberry",
    "berrie flat nectar",
    "berrie flat raspberry",
@@ -14383,6 +14397,7 @@
    "chicken feet",
    "chicken foet",
    "chickenfeet",
+   "chicory radicchio",
    "chive",
    "chive herb",
    "choice lemon",
@@ -14686,6 +14701,7 @@
    "packer pecorino romano sanniti",
    "parmesan reggiano",
    "parsley",
+   "parsley root",
    "parsnip root",
    "pasilla pepper",
    "pea",
@@ -14712,6 +14728,7 @@
    "primal sirloin top",
    "produce",
    "pumpkin pumpkinoilla seed toasted tourangelle",
+   "puntarelle",
    "quantity",
    "raddish",
    "radish",
@@ -14769,7 +14786,6 @@
    "all cream daisy natural sour sourdaisy",
    "almond almondslice mandelin natural sliced",
    "ammex bx344100 glove glovenitrilemedsubammex nitrile",
-   "ammex bx348100 extra glovesglovenitrilexlsub nitrile",
    "ammex glove glovelgsub latex lx346100",
    "apple cider cidervinmer merlino vinegar",
    "apple cosmic crisp",
@@ -14790,7 +14806,6 @@
    "blend canola canolive61 fiordicampo merlino",
    "blonde frisee",
    "bob flour garbanzo garbflour mill",
-   "borghini fennel fennelpollen imported pollen",
    "brown brownsugar241 cane pure retail sugar",
    "burrata chs",
    "butter dairy unsalted",
@@ -14801,8 +14816,10 @@
    "caputo flour imported oopasta pasta",
    "carrot loose",
    "celery",
+   "chanterelle mushroom",
    "chervil herb",
    "chicken feet",
+   "chicory radicchio",
    "chive herb",
    "chs parm",
    "clam farmed live manila tideland",
@@ -14842,6 +14859,7 @@
    "merlino mustard mustardseed seed",
    "milk pollio polly ricotta ricottapolly",
    "onion",
+   "pie pumpkin squash sugar",
    "potato size yukon",
    "root sunchoke",
    "tomatoe",
@@ -14889,6 +14907,7 @@
    "balsamic",
    "banana",
    "basil herb",
+   "bay herb leaf",
    "bean",
    "bean c50c3 dry garb50 garbanzo nature",
    "bean calleri corona coronabean",
@@ -14897,6 +14916,7 @@
    "beet loose",
    "belgioioso bulk mascarpone mascarponeblkbel tub",
    "bell pepper",
+   "berrie cranberry",
    "bib coca coke cokebib cola",
    "blazer13 cairn cairnspring cm1010 mill spring t85 trail trailblazer",
    "blend canola canolive61 fiordicampo merlino",
@@ -14921,8 +14941,10 @@
    "cara orange",
    "carrot loose",
    "celery",
+   "chanterelle mushroom",
    "chervil herb",
    "chicken feet",
+   "chicory radicchio",
    "chive herb",
    "chs delice",
    "chs parm",
@@ -14975,7 +14997,10 @@
    "herb thyme",
    "hulled merlino pumpkin pumpkinseed seed",
    "iso merlino saffron spanish",
+   "italian onion",
    "jar onion peeled shallot",
+   "kale",
+   "kumquat",
    "mary turkey",
    "matiz prs",
    "meadow tea",
@@ -14985,21 +15010,24 @@
    "milk pollio polly ricotta ricottapolly",
    "molinari pancetta pancettamol",
    "onion",
+   "parsley root",
    "pepper serrano",
    "pie pumpkin squash sugar",
    "pistachio pistachion raw setton",
    "potato size yukon",
    "pumpkin pumpkinoilla seed toasted tourangelle",
+   "puntarelle",
    "radish",
    "roma tomato",
    "root sunchoke",
+   "squash zucchini",
    "tomatoe",
    "veal"
   ],
   "regular_top": [
    [
     "lettuce, romaine heart*, bulk 48ct/cs",
-    22
+    21
    ],
    [
     "lettuce, mix baby head 2#/cs",
@@ -15014,7 +15042,11 @@
     18
    ],
    [
-    "belgioioso mascarpone bulk tubs (domestic) mascarponeblkbel belgioioso",
+    "flowers, edible mix 50ct",
+    17
+   ],
+   [
+    "onion, shallots, peeled 5#/jar",
     16
    ],
    [
@@ -15022,7 +15054,11 @@
     16
    ],
    [
-    "onion, shallots, peeled 5#/jar",
+    "dairy, milk, whole 2gal/cs",
+    16
+   ],
+   [
+    "belgioioso mascarpone bulk tubs (domestic) mascarponeblkbel belgioioso",
     15
    ],
    [
@@ -15030,51 +15066,43 @@
     14
    ],
    [
-    "flowers, edible mix 50ct",
+    "herbs, parsley, italian bn",
     14
    ],
    [
     "chs burrata",
-    13
+    12
    ],
    [
     "shepherds grain semolina semolinashep shepherd's",
-    13
-   ],
-   [
-    "dairy, milk, whole 2gal/cs",
-    13
-   ],
-   [
-    "onion, yellow, jumbo #",
     12
    ],
    [
     "kale, lacinato (dino) 24bn/cs",
-    11
+    12
+   ],
+   [
+    "herbs, dill baby bn",
+    12
    ],
    [
     "live manila clams, wa, usa - tideland farmed",
     11
    ],
    [
-    "herbs, parsley, italian bn",
+    "dairy, heavy cream 6 x 1/2 gal/cs",
     11
    ],
    [
-    "herbs, dill baby bn",
+    "onion, yellow, jumbo #",
     11
-   ],
-   [
-    "columela sherry vinegar (spain) 13210 colsherry columela",
-    10
-   ],
-   [
-    "ammex bx344100 black nitrile medium pf gloves glovenitrilemedsubammex",
-    9
    ],
    [
     "c&h powder sugar 10x (retail boxes) 404852 powdersug241 c&h",
+    9
+   ],
+   [
+    "herbs, rosemary #",
     9
    ],
    [
@@ -15082,27 +15110,15 @@
     9
    ],
    [
-    "dairy, heavy cream 6 x 1/2 gal/cs",
+    "columela sherry vinegar (spain) 13210 colsherry columela",
     9
    ],
    [
-    "bob's red mill garbanzo flour garbflour bobs red mill",
-    8
-   ],
-   [
-    "merlino spanish iso 1 saffron (new pack size) saffron merlino",
-    8
+    "garlic, peeled 5#/jar",
+    9
    ],
    [
     "packer fine yellow corn meal finecornmeal packer",
-    8
-   ],
-   [
-    "herbs, chervil, hydro ~6oz",
-    8
-   ],
-   [
-    "garlic, peeled 5#/jar",
     8
    ],
    [
@@ -15110,8 +15126,28 @@
     8
    ],
    [
-    "chs parm",
-    7
+    "onion, yellow, jumbo 50#/sk",
+    8
+   ],
+   [
+    "ammex bx344100 black nitrile medium pf gloves glovenitrilemedsubammex",
+    8
+   ],
+   [
+    "juice, lemon gal",
+    8
+   ],
+   [
+    "herbs, chervil, hydro ~6oz",
+    8
+   ],
+   [
+    "juice, lime 1/2 gal",
+    8
+   ],
+   [
+    "lettuce, romaine heart, bulk 48ct/cs",
+    8
    ],
    [
     "partanna extra virgin olive oil xvpart partanna",
@@ -15122,23 +15158,19 @@
     7
    ],
    [
-    "carrot, jumbo, loose 25#/sk",
-    7
-   ],
-   [
-    "herbs, sage 1/2 #",
-    7
-   ],
-   [
-    "herbs, rosemary #",
-    7
-   ],
-   [
     "herbs, basil #",
     7
    ],
    [
-    "juice, lemon gal",
+    "bob's red mill garbanzo flour garbflour bobs red mill",
+    7
+   ],
+   [
+    "merlino spanish iso 1 saffron (new pack size) saffron merlino",
+    7
+   ],
+   [
+    "carrot, jumbo, loose 25#/sk",
     7
    ],
    [
@@ -15146,16 +15178,12 @@
     7
    ],
    [
-    "juice, lime 1/2 gal",
+    "herbs, tarragon 1/4 #",
     7
    ],
    [
-    "evoo italy olio",
-    6
-   ],
-   [
-    "balacco savoiardi dry lady fingers champbis balocco",
-    6
+    "herbs, sage 1/2 #",
+    7
    ]
   ]
  }
