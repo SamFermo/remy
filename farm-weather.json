@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T06:56:15",
+ "generated_at": "2026-12-12T06:45:34",
  "enso": {
   "phase": "El Niño",
   "band": "very strong",
@@ -116,75 +116,6 @@
    "seasonal_relevance": "Year-round; peak spring/early summer for greens and flowers"
   },
   {
-   "id": "cascade_range_forests",
-   "name": "Cascade Range / Western WA Forests",
-   "category": "foraging",
-   "group": "Forage Belt",
-   "home": false,
-   "high_f": 39,
-   "low_f": 26,
-   "avg_f": 32.0,
-   "forecast": "Snow",
-   "signals": [
-    {
-     "level": "high",
-     "text": "Freezing temps (26F low). Frost after rain may increase mushroom fruiting in 7-10 days."
-    }
-   ],
-   "alerts": [
-    {
-     "event": "Winter Weather Advisory",
-     "severity": "Moderate",
-     "headline": "Winter Weather Advisory issued December 11 at 3:07AM PST until December 11 at 10:00PM PST by NWS Seattle WA"
-    }
-   ],
-   "fire": false,
-   "high_count": 2,
-   "vendors": [
-    "Foraged & Found Edibles"
-   ],
-   "key_products": [
-    "mushrooms_wild",
-    "wild_greens",
-    "fiddleheads"
-   ],
-   "seasonal_relevance": "Spring (morels, fiddleheads), summer-fall (chanterelles, hedgehogs)"
-  },
-  {
-   "id": "oregon_cascades",
-   "name": "Oregon Cascades",
-   "category": "foraging",
-   "group": "Forage Belt",
-   "home": false,
-   "high_f": 39,
-   "low_f": 20,
-   "avg_f": 29.0,
-   "forecast": "Snow",
-   "signals": [
-    {
-     "level": "high",
-     "text": "Freezing temps (20F low). Frost after rain may increase mushroom fruiting in 7-10 days."
-    }
-   ],
-   "alerts": [
-    {
-     "event": "Winter Storm Warning",
-     "severity": "Severe",
-     "headline": "Winter Storm Warning issued December 10 at 11:22PM PST until December 11 at 10:00PM PST by NWS Portland OR"
-    }
-   ],
-   "fire": false,
-   "high_count": 2,
-   "vendors": [
-    "Foraged & Found Edibles"
-   ],
-   "key_products": [
-    "mushrooms_wild",
-    "wild_edibles"
-   ],
-   "seasonal_relevance": "Spring (morels), fall (chanterelles, porcini)"
-  },
-  {
    "id": "northern_ca_coast_forests",
    "name": "Northern California Coast/Forests",
    "category": "foraging",
@@ -202,9 +133,9 @@
    ],
    "alerts": [
     {
-     "event": "Freeze Watch",
+     "event": "Freeze Warning",
      "severity": "Severe",
-     "headline": "Freeze Watch issued December 10 at 3:02PM PST until December 12 at 9:00AM PST by NWS Eureka CA"
+     "headline": "Freeze Warning issued December 11 at 11:59AM PST until December 12 at 9:00AM PST by NWS Eureka CA"
     }
    ],
    "fire": false,
@@ -236,9 +167,9 @@
    ],
    "alerts": [
     {
-     "event": "Winter Storm Warning",
+     "event": "Winter Storm Watch",
      "severity": "Severe",
-     "headline": "Winter Storm Warning issued December 11 at 3:07AM PST until December 11 at 10:00PM PST by NWS Seattle WA"
+     "headline": "Winter Storm Watch issued December 12 at 5:25AM PST until December 13 at 10:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -251,6 +182,100 @@
     "mushrooms_wild"
    ],
    "seasonal_relevance": "Spring (April-May); morels, spring greens"
+  },
+  {
+   "id": "olympic_peninsula_hood_canal",
+   "name": "Olympic Peninsula / Hood Canal",
+   "category": "marine",
+   "group": "Coast & Marine",
+   "home": false,
+   "high_f": 50,
+   "low_f": 34,
+   "avg_f": 43.0,
+   "forecast": "Mostly Sunny",
+   "signals": [
+    {
+     "level": "info",
+     "text": "Marine conditions: high 50F, low 34F. Check NOAA marine forecasts for sea state and fishing viability."
+    }
+   ],
+   "alerts": [
+    {
+     "event": "Flood Watch",
+     "severity": "Severe",
+     "headline": "Flood Watch issued December 12 at 1:01AM PST until December 16 at 4:00AM PST by NWS Seattle WA"
+    }
+   ],
+   "fire": false,
+   "high_count": 1,
+   "vendors": [
+    "Key City Fish Co"
+   ],
+   "key_products": [
+    "shellfish",
+    "oysters",
+    "clams",
+    "mussels",
+    "tideland_farmed"
+   ],
+   "seasonal_relevance": "Year-round; quality varies with water temperature and plankton blooms"
+  },
+  {
+   "id": "cascade_range_forests",
+   "name": "Cascade Range / Western WA Forests",
+   "category": "foraging",
+   "group": "Forage Belt",
+   "home": false,
+   "high_f": 39,
+   "low_f": 26,
+   "avg_f": 32.0,
+   "forecast": "Snow",
+   "signals": [
+    {
+     "level": "high",
+     "text": "Freezing temps (26F low). Frost after rain may increase mushroom fruiting in 7-10 days."
+    }
+   ],
+   "alerts": [],
+   "fire": false,
+   "high_count": 1,
+   "vendors": [
+    "Foraged & Found Edibles"
+   ],
+   "key_products": [
+    "mushrooms_wild",
+    "wild_greens",
+    "fiddleheads"
+   ],
+   "seasonal_relevance": "Spring (morels, fiddleheads), summer-fall (chanterelles, hedgehogs)"
+  },
+  {
+   "id": "oregon_cascades",
+   "name": "Oregon Cascades",
+   "category": "foraging",
+   "group": "Forage Belt",
+   "home": false,
+   "high_f": 39,
+   "low_f": 20,
+   "avg_f": 29.0,
+   "forecast": "Snow",
+   "signals": [
+    {
+     "level": "high",
+     "text": "Freezing temps (20F low). Frost after rain may increase mushroom fruiting in 7-10 days."
+    }
+   ],
+   "alerts": [],
+   "fire": false,
+   "high_count": 1,
+   "vendors": [
+    "Foraged & Found Edibles"
+   ],
+   "key_products": [
+    "mushrooms_wild",
+    "wild_edibles"
+   ],
+   "seasonal_relevance": "Spring (morels), fall (chanterelles, porcini)"
   },
   {
    "id": "western_montana",
@@ -268,15 +293,9 @@
      "text": "Freezing temps (19F low). Frost after rain may increase mushroom fruiting in 7-10 days."
     }
    ],
-   "alerts": [
-    {
-     "event": "Winter Weather Advisory",
-     "severity": "Moderate",
-     "headline": "Winter Weather Advisory issued December 10 at 11:21AM MST until December 12 at 5:00AM MST by NWS Missoula MT"
-    }
-   ],
+   "alerts": [],
    "fire": false,
-   "high_count": 2,
+   "high_count": 1,
    "vendors": [
     "Foraged & Found Edibles"
    ],
@@ -303,15 +322,9 @@
      "text": "Freezing temps (23F low). Frost after rain may increase mushroom fruiting in 7-10 days."
     }
    ],
-   "alerts": [
-    {
-     "event": "Winter Weather Advisory",
-     "severity": "Moderate",
-     "headline": "Winter Weather Advisory issued December 10 at 10:29PM PST until December 11 at 10:00PM PST by NWS Spokane WA"
-    }
-   ],
+   "alerts": [],
    "fire": false,
-   "high_count": 2,
+   "high_count": 1,
    "vendors": [
     "Foraged & Found Edibles"
    ],
@@ -320,42 +333,6 @@
     "mushrooms_wild"
    ],
    "seasonal_relevance": "Spring (April-May); morels and spring mushrooms"
-  },
-  {
-   "id": "neah_bay_strait_juan_de_fuca",
-   "name": "Neah Bay / Strait of Juan de Fuca",
-   "category": "marine",
-   "group": "Coast & Marine",
-   "home": false,
-   "high_f": 52,
-   "low_f": 38,
-   "avg_f": 46.0,
-   "forecast": "Sunny",
-   "signals": [
-    {
-     "level": "info",
-     "text": "Marine conditions: high 52F, low 38F. Check NOAA marine forecasts for sea state and fishing viability."
-    }
-   ],
-   "alerts": [
-    {
-     "event": "Small Craft Advisory",
-     "severity": "Minor",
-     "headline": "Small Craft Advisory issued December 11 at 3:36AM PST until December 11 at 10:00PM PST by NWS Seattle WA"
-    }
-   ],
-   "fire": false,
-   "high_count": 1,
-   "vendors": [
-    "Key City Fish Co"
-   ],
-   "key_products": [
-    "halibut",
-    "black_cod",
-    "rockfish",
-    "tribal_fish"
-   ],
-   "seasonal_relevance": "Seasonal fishing windows; ocean conditions critical"
   },
   {
    "id": "snoqualmie_valley_wa",
@@ -545,19 +522,19 @@
    "seasonal_relevance": "Year-round pasture-raised; peak grass quality spring-fall"
   },
   {
-   "id": "olympic_peninsula_hood_canal",
-   "name": "Olympic Peninsula / Hood Canal",
+   "id": "neah_bay_strait_juan_de_fuca",
+   "name": "Neah Bay / Strait of Juan de Fuca",
    "category": "marine",
    "group": "Coast & Marine",
    "home": false,
-   "high_f": 50,
-   "low_f": 34,
-   "avg_f": 43.0,
-   "forecast": "Mostly Sunny",
+   "high_f": 52,
+   "low_f": 38,
+   "avg_f": 46.0,
+   "forecast": "Sunny",
    "signals": [
     {
      "level": "info",
-     "text": "Marine conditions: high 50F, low 34F. Check NOAA marine forecasts for sea state and fishing viability."
+     "text": "Marine conditions: high 52F, low 38F. Check NOAA marine forecasts for sea state and fishing viability."
     }
    ],
    "alerts": [],
@@ -567,13 +544,12 @@
     "Key City Fish Co"
    ],
    "key_products": [
-    "shellfish",
-    "oysters",
-    "clams",
-    "mussels",
-    "tideland_farmed"
+    "halibut",
+    "black_cod",
+    "rockfish",
+    "tribal_fish"
    ],
-   "seasonal_relevance": "Year-round; quality varies with water temperature and plankton blooms"
+   "seasonal_relevance": "Seasonal fishing windows; ocean conditions critical"
   },
   {
    "id": "port_townsend_puget_sound",
