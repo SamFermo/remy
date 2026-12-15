@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T06:39:06",
+ "generated_at": "2026-12-15T06:42:26",
  "enso": {
   "phase": "El Niño",
   "band": "very strong",
@@ -99,15 +99,9 @@
    "avg_f": 44.0,
    "forecast": "Light Rain",
    "signals": [],
-   "alerts": [
-    {
-     "event": "Wind Advisory",
-     "severity": "Moderate",
-     "headline": "Wind Advisory issued December 14 at 1:59AM PST until December 14 at 11:00PM PST by NWS Seattle WA"
-    }
-   ],
+   "alerts": [],
    "fire": false,
-   "high_count": 1,
+   "high_count": 0,
    "vendors": [
     "Swan House Farm",
     "Local Roots Farm",
@@ -122,45 +116,44 @@
    "seasonal_relevance": "Year-round; peak spring/early summer for greens and flowers"
   },
   {
-   "id": "neah_bay_strait_juan_de_fuca",
-   "name": "Neah Bay / Strait of Juan de Fuca",
-   "category": "marine",
-   "group": "Coast & Marine",
+   "id": "western_montana",
+   "name": "Western Montana",
+   "category": "foraging",
+   "group": "Forage Belt",
    "home": false,
-   "high_f": 52,
-   "low_f": 41,
-   "avg_f": 47.0,
-   "forecast": "Light Rain",
+   "high_f": 36,
+   "low_f": 22,
+   "avg_f": 29.0,
+   "forecast": "Light Snow",
    "signals": [
     {
-     "level": "info",
-     "text": "Marine conditions: high 52F, low 41F. Check NOAA marine forecasts for sea state and fishing viability."
+     "level": "high",
+     "text": "Freezing temps (22F low). Frost after rain may increase mushroom fruiting in 7-10 days."
     }
    ],
    "alerts": [
     {
-     "event": "Small Craft Advisory",
-     "severity": "Minor",
-     "headline": "Small Craft Advisory issued December 14 at 1:39AM PST until December 14 at 4:00PM PST by NWS Seattle WA"
+     "event": "Special Weather Statement",
+     "severity": "Moderate",
+     "headline": "Special Weather Statement issued December 15 at 6:39AM MST by NWS Missoula MT"
     },
     {
-     "event": "Gale Warning",
+     "event": "Winter Weather Advisory",
      "severity": "Moderate",
-     "headline": "Gale Warning issued December 14 at 1:39AM PST until December 15 at 4:00AM PST by NWS Seattle WA"
+     "headline": "Winter Weather Advisory issued December 15 at 3:46AM MST until December 15 at 8:00PM MST by NWS Missoula MT"
     }
    ],
    "fire": false,
-   "high_count": 2,
+   "high_count": 3,
    "vendors": [
-    "Key City Fish Co"
+    "Foraged & Found Edibles"
    ],
    "key_products": [
-    "halibut",
-    "black_cod",
-    "rockfish",
-    "tribal_fish"
+    "morels",
+    "wild_edibles",
+    "spring_foraged"
    ],
-   "seasonal_relevance": "Seasonal fishing windows; ocean conditions critical"
+   "seasonal_relevance": "Spring (April-May); morels peak late April-early May"
   },
   {
    "id": "cascade_range_forests",
@@ -182,7 +175,7 @@
     {
      "event": "Winter Weather Advisory",
      "severity": "Moderate",
-     "headline": "Winter Weather Advisory issued December 13 at 9:49PM PST until December 15 at 1:00PM PST by NWS Seattle WA"
+     "headline": "Winter Weather Advisory issued December 15 at 1:28AM PST until December 15 at 1:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -217,7 +210,7 @@
     {
      "event": "Winter Weather Advisory",
      "severity": "Moderate",
-     "headline": "Winter Weather Advisory issued December 13 at 9:49PM PST until December 15 at 1:00PM PST by NWS Seattle WA"
+     "headline": "Winter Weather Advisory issued December 15 at 1:28AM PST until December 15 at 1:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -230,41 +223,6 @@
     "mushrooms_wild"
    ],
    "seasonal_relevance": "Spring (April-May); morels, spring greens"
-  },
-  {
-   "id": "western_montana",
-   "name": "Western Montana",
-   "category": "foraging",
-   "group": "Forage Belt",
-   "home": false,
-   "high_f": 36,
-   "low_f": 22,
-   "avg_f": 29.0,
-   "forecast": "Light Snow",
-   "signals": [
-    {
-     "level": "high",
-     "text": "Freezing temps (22F low). Frost after rain may increase mushroom fruiting in 7-10 days."
-    }
-   ],
-   "alerts": [
-    {
-     "event": "Winter Weather Advisory",
-     "severity": "Moderate",
-     "headline": "Winter Weather Advisory issued December 14 at 12:29AM MST until December 14 at 8:00AM MST by NWS Missoula MT"
-    }
-   ],
-   "fire": false,
-   "high_count": 2,
-   "vendors": [
-    "Foraged & Found Edibles"
-   ],
-   "key_products": [
-    "morels",
-    "wild_edibles",
-    "spring_foraged"
-   ],
-   "seasonal_relevance": "Spring (April-May); morels peak late April-early May"
   },
   {
    "id": "northern_idaho",
@@ -286,7 +244,7 @@
     {
      "event": "Winter Weather Advisory",
      "severity": "Moderate",
-     "headline": "Winter Weather Advisory issued December 14 at 4:02AM PST until December 14 at 7:00AM PST by NWS Spokane WA"
+     "headline": "Winter Weather Advisory issued December 15 at 2:11AM PST until December 15 at 12:00PM PST by NWS Spokane WA"
     }
    ],
    "fire": false,
@@ -320,7 +278,7 @@
     {
      "event": "Wind Advisory",
      "severity": "Moderate",
-     "headline": "Wind Advisory issued December 13 at 10:57PM PST until December 15 at 4:00PM PST by NWS Spokane WA"
+     "headline": "Wind Advisory issued December 14 at 1:40PM PST until December 15 at 4:00PM PST by NWS Spokane WA"
     }
    ],
    "fire": false,
@@ -350,7 +308,7 @@
     {
      "event": "Wind Advisory",
      "severity": "Moderate",
-     "headline": "Wind Advisory issued December 13 at 10:57PM PST until December 15 at 4:00PM PST by NWS Spokane WA"
+     "headline": "Wind Advisory issued December 14 at 1:40PM PST until December 15 at 4:00PM PST by NWS Spokane WA"
     }
    ],
    "fire": false,
@@ -366,26 +324,26 @@
    "seasonal_relevance": "Year-round pasture-raised; peak grass quality spring-fall"
   },
   {
-   "id": "olympic_peninsula_hood_canal",
-   "name": "Olympic Peninsula / Hood Canal",
+   "id": "neah_bay_strait_juan_de_fuca",
+   "name": "Neah Bay / Strait of Juan de Fuca",
    "category": "marine",
    "group": "Coast & Marine",
    "home": false,
-   "high_f": 51,
-   "low_f": 37,
-   "avg_f": 45.0,
+   "high_f": 52,
+   "low_f": 41,
+   "avg_f": 47.0,
    "forecast": "Light Rain",
    "signals": [
     {
      "level": "info",
-     "text": "Marine conditions: high 51F, low 37F. Check NOAA marine forecasts for sea state and fishing viability."
+     "text": "Marine conditions: high 52F, low 41F. Check NOAA marine forecasts for sea state and fishing viability."
     }
    ],
    "alerts": [
     {
-     "event": "Flood Watch",
-     "severity": "Severe",
-     "headline": "Flood Watch issued December 14 at 4:41AM PST until December 17 at 4:00AM PST by NWS Seattle WA"
+     "event": "Small Craft Advisory",
+     "severity": "Minor",
+     "headline": "Small Craft Advisory issued December 15 at 1:22AM PST until December 15 at 10:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -394,13 +352,12 @@
     "Key City Fish Co"
    ],
    "key_products": [
-    "shellfish",
-    "oysters",
-    "clams",
-    "mussels",
-    "tideland_farmed"
+    "halibut",
+    "black_cod",
+    "rockfish",
+    "tribal_fish"
    ],
-   "seasonal_relevance": "Year-round; quality varies with water temperature and plankton blooms"
+   "seasonal_relevance": "Seasonal fishing windows; ocean conditions critical"
   },
   {
    "id": "oregon_cascades",
@@ -565,6 +522,37 @@
    "seasonal_relevance": "Fall (apples), year-round (storage potatoes)"
   },
   {
+   "id": "olympic_peninsula_hood_canal",
+   "name": "Olympic Peninsula / Hood Canal",
+   "category": "marine",
+   "group": "Coast & Marine",
+   "home": false,
+   "high_f": 51,
+   "low_f": 37,
+   "avg_f": 45.0,
+   "forecast": "Light Rain",
+   "signals": [
+    {
+     "level": "info",
+     "text": "Marine conditions: high 51F, low 37F. Check NOAA marine forecasts for sea state and fishing viability."
+    }
+   ],
+   "alerts": [],
+   "fire": false,
+   "high_count": 0,
+   "vendors": [
+    "Key City Fish Co"
+   ],
+   "key_products": [
+    "shellfish",
+    "oysters",
+    "clams",
+    "mussels",
+    "tideland_farmed"
+   ],
+   "seasonal_relevance": "Year-round; quality varies with water temperature and plankton blooms"
+  },
+  {
    "id": "port_townsend_puget_sound",
    "name": "Port Townsend / Puget Sound",
    "category": "marine",
@@ -673,5 +661,5 @@
   "Coast & Marine",
   "Forage Belt"
  ],
- "high_regions": 10
+ "high_regions": 8
 }
