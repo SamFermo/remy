@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T06:49:51",
+ "generated_at": "2026-12-17T06:46:45",
  "enso": {
   "phase": "El Niño",
   "band": "very strong",
@@ -103,7 +103,7 @@
     {
      "event": "Wind Advisory",
      "severity": "Moderate",
-     "headline": "Wind Advisory issued December 16 at 6:22AM PST until December 16 at 4:00PM PST by NWS Seattle WA"
+     "headline": "Wind Advisory issued December 16 at 11:37PM PST until December 17 at 10:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -120,6 +120,144 @@
     "root_vegetables"
    ],
    "seasonal_relevance": "Year-round; peak spring/early summer for greens and flowers"
+  },
+  {
+   "id": "cascade_range_forests",
+   "name": "Cascade Range / Western WA Forests",
+   "category": "foraging",
+   "group": "Forage Belt",
+   "home": false,
+   "high_f": 35,
+   "low_f": 29,
+   "avg_f": 32.0,
+   "forecast": "Light Snow",
+   "signals": [
+    {
+     "level": "high",
+     "text": "Freezing temps (29F low). Frost after rain may increase mushroom fruiting in 7-10 days."
+    }
+   ],
+   "alerts": [
+    {
+     "event": "Winter Storm Watch",
+     "severity": "Severe",
+     "headline": "Winter Storm Watch issued December 17 at 12:05AM PST until December 20 at 4:00PM PST by NWS Seattle WA"
+    }
+   ],
+   "fire": false,
+   "high_count": 2,
+   "vendors": [
+    "Foraged & Found Edibles"
+   ],
+   "key_products": [
+    "mushrooms_wild",
+    "wild_greens",
+    "fiddleheads"
+   ],
+   "seasonal_relevance": "Spring (morels, fiddleheads), summer-fall (chanterelles, hedgehogs)"
+  },
+  {
+   "id": "southern_bc",
+   "name": "Southern British Columbia",
+   "category": "foraging",
+   "group": "Forage Belt",
+   "home": false,
+   "high_f": 37,
+   "low_f": 29,
+   "avg_f": 32.0,
+   "forecast": "Light Snow",
+   "signals": [
+    {
+     "level": "high",
+     "text": "Freezing temps (29F low). Frost after rain may increase mushroom fruiting in 7-10 days."
+    }
+   ],
+   "alerts": [
+    {
+     "event": "Winter Storm Watch",
+     "severity": "Severe",
+     "headline": "Winter Storm Watch issued December 17 at 12:05AM PST until December 20 at 4:00PM PST by NWS Seattle WA"
+    }
+   ],
+   "fire": false,
+   "high_count": 2,
+   "vendors": [
+    "Foraged & Found Edibles"
+   ],
+   "key_products": [
+    "spring_foraged",
+    "mushrooms_wild"
+   ],
+   "seasonal_relevance": "Spring (April-May); morels, spring greens"
+  },
+  {
+   "id": "western_montana",
+   "name": "Western Montana",
+   "category": "foraging",
+   "group": "Forage Belt",
+   "home": false,
+   "high_f": 35,
+   "low_f": 25,
+   "avg_f": 31.0,
+   "forecast": "Mostly Sunny",
+   "signals": [
+    {
+     "level": "high",
+     "text": "Freezing temps (25F low). Frost after rain may increase mushroom fruiting in 7-10 days."
+    }
+   ],
+   "alerts": [
+    {
+     "event": "Winter Storm Watch",
+     "severity": "Severe",
+     "headline": "Winter Storm Watch issued December 17 at 12:15AM MST until December 21 at 5:00AM MST by NWS Missoula MT"
+    }
+   ],
+   "fire": false,
+   "high_count": 2,
+   "vendors": [
+    "Foraged & Found Edibles"
+   ],
+   "key_products": [
+    "morels",
+    "wild_edibles",
+    "spring_foraged"
+   ],
+   "seasonal_relevance": "Spring (April-May); morels peak late April-early May"
+  },
+  {
+   "id": "northern_idaho",
+   "name": "Northern Idaho",
+   "category": "foraging",
+   "group": "Forage Belt",
+   "home": false,
+   "high_f": 38,
+   "low_f": 30,
+   "avg_f": 35.0,
+   "forecast": "Mostly Cloudy then Light Snow",
+   "signals": [
+    {
+     "level": "high",
+     "text": "Freezing temps (30F low). Frost after rain may increase mushroom fruiting in 7-10 days."
+    }
+   ],
+   "alerts": [
+    {
+     "event": "Winter Storm Watch",
+     "severity": "Severe",
+     "headline": "Winter Storm Watch issued December 17 at 2:50AM PST until December 21 at 4:00AM PST by NWS Spokane WA"
+    }
+   ],
+   "fire": false,
+   "high_count": 2,
+   "vendors": [
+    "Foraged & Found Edibles"
+   ],
+   "key_products": [
+    "spring_foraged",
+    "mushrooms_wild"
+   ],
+   "seasonal_relevance": "Spring (April-May); morels and spring mushrooms"
   },
   {
    "id": "olympic_peninsula_hood_canal",
@@ -139,9 +277,9 @@
    ],
    "alerts": [
     {
-     "event": "Hydrologic Outlook",
-     "severity": "Unknown",
-     "headline": "Hydrologic Outlook issued December 15 at 11:05PM PST by NWS Seattle WA"
+     "event": "Flood Watch",
+     "severity": "Severe",
+     "headline": "Flood Watch issued December 17 at 3:40AM PST until December 20 at 4:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -176,9 +314,9 @@
    ],
    "alerts": [
     {
-     "event": "Small Craft Advisory",
-     "severity": "Minor",
-     "headline": "Small Craft Advisory issued December 16 at 4:33AM PST until December 17 at 4:00AM PST by NWS Seattle WA"
+     "event": "Gale Warning",
+     "severity": "Moderate",
+     "headline": "Gale Warning issued December 17 at 1:54AM PST until December 17 at 9:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -193,71 +331,6 @@
     "tribal_fish"
    ],
    "seasonal_relevance": "Seasonal fishing windows; ocean conditions critical"
-  },
-  {
-   "id": "port_townsend_puget_sound",
-   "name": "Port Townsend / Puget Sound",
-   "category": "marine",
-   "group": "Coast & Marine",
-   "home": false,
-   "high_f": 49,
-   "low_f": 41,
-   "avg_f": 44.0,
-   "forecast": "Cloudy",
-   "signals": [
-    {
-     "level": "info",
-     "text": "Marine conditions: high 49F, low 41F. Check NOAA marine forecasts for sea state and fishing viability."
-    }
-   ],
-   "alerts": [
-    {
-     "event": "Wind Advisory",
-     "severity": "Moderate",
-     "headline": "Wind Advisory issued December 16 at 6:22AM PST until December 16 at 4:00PM PST by NWS Seattle WA"
-    }
-   ],
-   "fire": false,
-   "high_count": 1,
-   "vendors": [
-    "Key City Fish Co"
-   ],
-   "key_products": [
-    "halibut",
-    "black_cod",
-    "sole",
-    "rockfish"
-   ],
-   "seasonal_relevance": "Year-round; best access in calmer conditions"
-  },
-  {
-   "id": "cascade_range_forests",
-   "name": "Cascade Range / Western WA Forests",
-   "category": "foraging",
-   "group": "Forage Belt",
-   "home": false,
-   "high_f": 35,
-   "low_f": 29,
-   "avg_f": 32.0,
-   "forecast": "Light Snow",
-   "signals": [
-    {
-     "level": "high",
-     "text": "Freezing temps (29F low). Frost after rain may increase mushroom fruiting in 7-10 days."
-    }
-   ],
-   "alerts": [],
-   "fire": false,
-   "high_count": 1,
-   "vendors": [
-    "Foraged & Found Edibles"
-   ],
-   "key_products": [
-    "mushrooms_wild",
-    "wild_greens",
-    "fiddleheads"
-   ],
-   "seasonal_relevance": "Spring (morels, fiddleheads), summer-fall (chanterelles, hedgehogs)"
   },
   {
    "id": "oregon_cascades",
@@ -286,91 +359,6 @@
     "wild_edibles"
    ],
    "seasonal_relevance": "Spring (morels), fall (chanterelles, porcini)"
-  },
-  {
-   "id": "southern_bc",
-   "name": "Southern British Columbia",
-   "category": "foraging",
-   "group": "Forage Belt",
-   "home": false,
-   "high_f": 37,
-   "low_f": 29,
-   "avg_f": 32.0,
-   "forecast": "Light Snow",
-   "signals": [
-    {
-     "level": "high",
-     "text": "Freezing temps (29F low). Frost after rain may increase mushroom fruiting in 7-10 days."
-    }
-   ],
-   "alerts": [],
-   "fire": false,
-   "high_count": 1,
-   "vendors": [
-    "Foraged & Found Edibles"
-   ],
-   "key_products": [
-    "spring_foraged",
-    "mushrooms_wild"
-   ],
-   "seasonal_relevance": "Spring (April-May); morels, spring greens"
-  },
-  {
-   "id": "western_montana",
-   "name": "Western Montana",
-   "category": "foraging",
-   "group": "Forage Belt",
-   "home": false,
-   "high_f": 35,
-   "low_f": 25,
-   "avg_f": 31.0,
-   "forecast": "Mostly Sunny",
-   "signals": [
-    {
-     "level": "high",
-     "text": "Freezing temps (25F low). Frost after rain may increase mushroom fruiting in 7-10 days."
-    }
-   ],
-   "alerts": [],
-   "fire": false,
-   "high_count": 1,
-   "vendors": [
-    "Foraged & Found Edibles"
-   ],
-   "key_products": [
-    "morels",
-    "wild_edibles",
-    "spring_foraged"
-   ],
-   "seasonal_relevance": "Spring (April-May); morels peak late April-early May"
-  },
-  {
-   "id": "northern_idaho",
-   "name": "Northern Idaho",
-   "category": "foraging",
-   "group": "Forage Belt",
-   "home": false,
-   "high_f": 38,
-   "low_f": 30,
-   "avg_f": 35.0,
-   "forecast": "Mostly Cloudy then Light Snow",
-   "signals": [
-    {
-     "level": "high",
-     "text": "Freezing temps (30F low). Frost after rain may increase mushroom fruiting in 7-10 days."
-    }
-   ],
-   "alerts": [],
-   "fire": false,
-   "high_count": 1,
-   "vendors": [
-    "Foraged & Found Edibles"
-   ],
-   "key_products": [
-    "spring_foraged",
-    "mushrooms_wild"
-   ],
-   "seasonal_relevance": "Spring (April-May); morels and spring mushrooms"
   },
   {
    "id": "snoqualmie_valley_wa",
@@ -560,6 +548,36 @@
    "seasonal_relevance": "Year-round pasture-raised; peak grass quality spring-fall"
   },
   {
+   "id": "port_townsend_puget_sound",
+   "name": "Port Townsend / Puget Sound",
+   "category": "marine",
+   "group": "Coast & Marine",
+   "home": false,
+   "high_f": 49,
+   "low_f": 41,
+   "avg_f": 44.0,
+   "forecast": "Cloudy",
+   "signals": [
+    {
+     "level": "info",
+     "text": "Marine conditions: high 49F, low 41F. Check NOAA marine forecasts for sea state and fishing viability."
+    }
+   ],
+   "alerts": [],
+   "fire": false,
+   "high_count": 0,
+   "vendors": [
+    "Key City Fish Co"
+   ],
+   "key_products": [
+    "halibut",
+    "black_cod",
+    "sole",
+    "rockfish"
+   ],
+   "seasonal_relevance": "Year-round; best access in calmer conditions"
+  },
+  {
    "id": "eastern_oregon_rangeland",
    "name": "Eastern Oregon Rangeland",
    "category": "rangeland",
@@ -638,5 +656,5 @@
   "Coast & Marine",
   "Forage Belt"
  ],
- "high_regions": 9
+ "high_regions": 8
 }
