@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T06:46:45",
+ "generated_at": "2026-12-18T06:44:18",
  "enso": {
   "phase": "El Niño",
   "band": "very strong",
@@ -99,15 +99,9 @@
    "avg_f": 44.0,
    "forecast": "Light Rain",
    "signals": [],
-   "alerts": [
-    {
-     "event": "Wind Advisory",
-     "severity": "Moderate",
-     "headline": "Wind Advisory issued December 16 at 11:37PM PST until December 17 at 10:00PM PST by NWS Seattle WA"
-    }
-   ],
+   "alerts": [],
    "fire": false,
-   "high_count": 1,
+   "high_count": 0,
    "vendors": [
     "Swan House Farm",
     "Local Roots Farm",
@@ -139,9 +133,9 @@
    ],
    "alerts": [
     {
-     "event": "Winter Storm Watch",
+     "event": "Winter Storm Warning",
      "severity": "Severe",
-     "headline": "Winter Storm Watch issued December 17 at 12:05AM PST until December 20 at 4:00PM PST by NWS Seattle WA"
+     "headline": "Winter Storm Warning issued December 18 at 3:03AM PST until December 20 at 4:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -155,6 +149,74 @@
     "fiddleheads"
    ],
    "seasonal_relevance": "Spring (morels, fiddleheads), summer-fall (chanterelles, hedgehogs)"
+  },
+  {
+   "id": "oregon_cascades",
+   "name": "Oregon Cascades",
+   "category": "foraging",
+   "group": "Forage Belt",
+   "home": false,
+   "high_f": 38,
+   "low_f": 28,
+   "avg_f": 35.0,
+   "forecast": "Light Snow",
+   "signals": [
+    {
+     "level": "high",
+     "text": "Freezing temps (28F low). Frost after rain may increase mushroom fruiting in 7-10 days."
+    }
+   ],
+   "alerts": [
+    {
+     "event": "Winter Storm Watch",
+     "severity": "Severe",
+     "headline": "Winter Storm Watch issued December 18 at 12:21AM PST until December 22 at 4:00AM PST by NWS Portland OR"
+    }
+   ],
+   "fire": false,
+   "high_count": 2,
+   "vendors": [
+    "Foraged & Found Edibles"
+   ],
+   "key_products": [
+    "mushrooms_wild",
+    "wild_edibles"
+   ],
+   "seasonal_relevance": "Spring (morels), fall (chanterelles, porcini)"
+  },
+  {
+   "id": "northern_ca_coast_forests",
+   "name": "Northern California Coast/Forests",
+   "category": "foraging",
+   "group": "Forage Belt",
+   "home": false,
+   "high_f": 55,
+   "low_f": 39,
+   "avg_f": 47.0,
+   "forecast": "Chance Rain Showers",
+   "signals": [],
+   "alerts": [
+    {
+     "event": "High Wind Watch",
+     "severity": "Severe",
+     "headline": "High Wind Watch issued December 18 at 6:17AM PST until December 20 at 2:00PM PST by NWS Eureka CA"
+    },
+    {
+     "event": "Winter Storm Watch",
+     "severity": "Severe",
+     "headline": "Winter Storm Watch issued December 17 at 11:18PM PST until December 22 at 3:00AM PST by NWS Eureka CA"
+    }
+   ],
+   "fire": false,
+   "high_count": 2,
+   "vendors": [
+    "Foraged & Found Edibles"
+   ],
+   "key_products": [
+    "mushrooms_wild",
+    "winter_foraged"
+   ],
+   "seasonal_relevance": "Winter (November-February); takes advantage of CA winter rainfall"
   },
   {
    "id": "southern_bc",
@@ -174,9 +236,9 @@
    ],
    "alerts": [
     {
-     "event": "Winter Storm Watch",
+     "event": "Winter Storm Warning",
      "severity": "Severe",
-     "headline": "Winter Storm Watch issued December 17 at 12:05AM PST until December 20 at 4:00PM PST by NWS Seattle WA"
+     "headline": "Winter Storm Warning issued December 18 at 3:03AM PST until December 20 at 4:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -208,9 +270,9 @@
    ],
    "alerts": [
     {
-     "event": "Winter Storm Watch",
-     "severity": "Severe",
-     "headline": "Winter Storm Watch issued December 17 at 12:15AM MST until December 21 at 5:00AM MST by NWS Missoula MT"
+     "event": "Winter Weather Advisory",
+     "severity": "Moderate",
+     "headline": "Winter Weather Advisory issued December 18 at 12:40AM MST until December 21 at 5:00AM MST by NWS Missoula MT"
     }
    ],
    "fire": false,
@@ -243,9 +305,9 @@
    ],
    "alerts": [
     {
-     "event": "Winter Storm Watch",
+     "event": "Winter Storm Warning",
      "severity": "Severe",
-     "headline": "Winter Storm Watch issued December 17 at 2:50AM PST until December 21 at 4:00AM PST by NWS Spokane WA"
+     "headline": "Winter Storm Warning issued December 17 at 11:29PM PST until December 21 at 4:00AM PST by NWS Spokane WA"
     }
    ],
    "fire": false,
@@ -258,43 +320,6 @@
     "mushrooms_wild"
    ],
    "seasonal_relevance": "Spring (April-May); morels and spring mushrooms"
-  },
-  {
-   "id": "olympic_peninsula_hood_canal",
-   "name": "Olympic Peninsula / Hood Canal",
-   "category": "marine",
-   "group": "Coast & Marine",
-   "home": false,
-   "high_f": 48,
-   "low_f": 39,
-   "avg_f": 43.0,
-   "forecast": "Chance Rain And Snow then Rain And Snow",
-   "signals": [
-    {
-     "level": "info",
-     "text": "Marine conditions: high 48F, low 39F. Check NOAA marine forecasts for sea state and fishing viability."
-    }
-   ],
-   "alerts": [
-    {
-     "event": "Flood Watch",
-     "severity": "Severe",
-     "headline": "Flood Watch issued December 17 at 3:40AM PST until December 20 at 4:00PM PST by NWS Seattle WA"
-    }
-   ],
-   "fire": false,
-   "high_count": 1,
-   "vendors": [
-    "Key City Fish Co"
-   ],
-   "key_products": [
-    "shellfish",
-    "oysters",
-    "clams",
-    "mussels",
-    "tideland_farmed"
-   ],
-   "seasonal_relevance": "Year-round; quality varies with water temperature and plankton blooms"
   },
   {
    "id": "neah_bay_strait_juan_de_fuca",
@@ -314,9 +339,9 @@
    ],
    "alerts": [
     {
-     "event": "Gale Warning",
-     "severity": "Moderate",
-     "headline": "Gale Warning issued December 17 at 1:54AM PST until December 17 at 9:00PM PST by NWS Seattle WA"
+     "event": "Small Craft Advisory",
+     "severity": "Minor",
+     "headline": "Small Craft Advisory issued December 18 at 2:43AM PST until December 18 at 4:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -331,34 +356,6 @@
     "tribal_fish"
    ],
    "seasonal_relevance": "Seasonal fishing windows; ocean conditions critical"
-  },
-  {
-   "id": "oregon_cascades",
-   "name": "Oregon Cascades",
-   "category": "foraging",
-   "group": "Forage Belt",
-   "home": false,
-   "high_f": 38,
-   "low_f": 28,
-   "avg_f": 35.0,
-   "forecast": "Light Snow",
-   "signals": [
-    {
-     "level": "high",
-     "text": "Freezing temps (28F low). Frost after rain may increase mushroom fruiting in 7-10 days."
-    }
-   ],
-   "alerts": [],
-   "fire": false,
-   "high_count": 1,
-   "vendors": [
-    "Foraged & Found Edibles"
-   ],
-   "key_products": [
-    "mushrooms_wild",
-    "wild_edibles"
-   ],
-   "seasonal_relevance": "Spring (morels), fall (chanterelles, porcini)"
   },
   {
    "id": "snoqualmie_valley_wa",
@@ -548,6 +545,37 @@
    "seasonal_relevance": "Year-round pasture-raised; peak grass quality spring-fall"
   },
   {
+   "id": "olympic_peninsula_hood_canal",
+   "name": "Olympic Peninsula / Hood Canal",
+   "category": "marine",
+   "group": "Coast & Marine",
+   "home": false,
+   "high_f": 48,
+   "low_f": 39,
+   "avg_f": 43.0,
+   "forecast": "Chance Rain And Snow then Rain And Snow",
+   "signals": [
+    {
+     "level": "info",
+     "text": "Marine conditions: high 48F, low 39F. Check NOAA marine forecasts for sea state and fishing viability."
+    }
+   ],
+   "alerts": [],
+   "fire": false,
+   "high_count": 0,
+   "vendors": [
+    "Key City Fish Co"
+   ],
+   "key_products": [
+    "shellfish",
+    "oysters",
+    "clams",
+    "mussels",
+    "tideland_farmed"
+   ],
+   "seasonal_relevance": "Year-round; quality varies with water temperature and plankton blooms"
+  },
+  {
    "id": "port_townsend_puget_sound",
    "name": "Port Townsend / Puget Sound",
    "category": "marine",
@@ -603,29 +631,6 @@
    "seasonal_relevance": "Year-round; peak grass growth spring-fall"
   },
   {
-   "id": "northern_ca_coast_forests",
-   "name": "Northern California Coast/Forests",
-   "category": "foraging",
-   "group": "Forage Belt",
-   "home": false,
-   "high_f": 55,
-   "low_f": 39,
-   "avg_f": 47.0,
-   "forecast": "Chance Rain Showers",
-   "signals": [],
-   "alerts": [],
-   "fire": false,
-   "high_count": 0,
-   "vendors": [
-    "Foraged & Found Edibles"
-   ],
-   "key_products": [
-    "mushrooms_wild",
-    "winter_foraged"
-   ],
-   "seasonal_relevance": "Winter (November-February); takes advantage of CA winter rainfall"
-  },
-  {
    "id": "northern_ca_interior",
    "name": "Northern California Interior",
    "category": "foraging",
@@ -656,5 +661,5 @@
   "Coast & Marine",
   "Forage Belt"
  ],
- "high_regions": 8
+ "high_regions": 7
 }
