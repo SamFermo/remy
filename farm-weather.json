@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:40:50",
+ "generated_at": "2026-12-20T06:53:26",
  "enso": {
   "phase": "El Niño",
   "band": "very strong",
@@ -140,12 +140,12 @@
     {
      "event": "Winter Storm Warning",
      "severity": "Severe",
-     "headline": "Winter Storm Warning issued December 18 at 10:38PM PST until December 22 at 4:00AM PST by NWS Portland OR"
+     "headline": "Winter Storm Warning issued December 19 at 8:20PM PST until December 22 at 4:00AM PST by NWS Portland OR"
     },
     {
      "event": "Hydrologic Outlook",
      "severity": "Unknown",
-     "headline": "Hydrologic Outlook issued December 18 at 8:55AM PST by NWS Portland OR"
+     "headline": "Hydrologic Outlook issued December 19 at 12:48PM PST by NWS Portland OR"
     }
    ],
    "fire": false,
@@ -179,12 +179,12 @@
     {
      "event": "Winter Storm Warning",
      "severity": "Severe",
-     "headline": "Winter Storm Warning issued December 19 at 5:19AM PST until December 22 at 3:00AM PST by NWS Eureka CA"
+     "headline": "Winter Storm Warning issued December 20 at 12:58AM PST until December 22 at 3:00AM PST by NWS Eureka CA"
     },
     {
      "event": "High Wind Warning",
      "severity": "Severe",
-     "headline": "High Wind Warning issued December 19 at 4:57AM PST until December 20 at 4:00PM PST by NWS Eureka CA"
+     "headline": "High Wind Warning issued December 20 at 12:55AM PST until December 20 at 9:00PM PST by NWS Eureka CA"
     }
    ],
    "fire": false,
@@ -216,14 +216,14 @@
    ],
    "alerts": [
     {
-     "event": "Winter Weather Advisory",
-     "severity": "Moderate",
-     "headline": "Winter Weather Advisory issued December 18 at 11:39AM MST until December 19 at 5:00PM MST by NWS Missoula MT"
+     "event": "Avalanche Warning",
+     "severity": "Unknown",
+     "headline": "Avalanche Warning issued December 20 at 5:04AM MST by NWS Missoula MT"
     },
     {
      "event": "Winter Storm Warning",
      "severity": "Severe",
-     "headline": "Winter Storm Warning issued December 18 at 11:39AM MST until December 21 at 5:00AM MST by NWS Missoula MT"
+     "headline": "Winter Storm Warning issued December 19 at 9:48AM MST until December 21 at 5:00AM MST by NWS Missoula MT"
     }
    ],
    "fire": false,
@@ -258,7 +258,7 @@
     {
      "event": "Winter Storm Warning",
      "severity": "Severe",
-     "headline": "Winter Storm Warning issued December 19 at 1:58AM PST until December 20 at 4:00PM PST by NWS Seattle WA"
+     "headline": "Winter Storm Warning issued December 20 at 6:07AM PST until December 20 at 4:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -272,40 +272,6 @@
     "fiddleheads"
    ],
    "seasonal_relevance": "Spring (morels, fiddleheads), summer-fall (chanterelles, hedgehogs)"
-  },
-  {
-   "id": "southern_bc",
-   "name": "Southern British Columbia",
-   "category": "foraging",
-   "group": "Forage Belt",
-   "home": false,
-   "high_f": 29,
-   "low_f": 16,
-   "avg_f": 24.0,
-   "forecast": "Light Snow Likely",
-   "signals": [
-    {
-     "level": "high",
-     "text": "Freezing temps (16F low). Frost after rain may increase mushroom fruiting in 7-10 days."
-    }
-   ],
-   "alerts": [
-    {
-     "event": "Winter Storm Warning",
-     "severity": "Severe",
-     "headline": "Winter Storm Warning issued December 19 at 1:58AM PST until December 20 at 4:00PM PST by NWS Seattle WA"
-    }
-   ],
-   "fire": false,
-   "high_count": 2,
-   "vendors": [
-    "Foraged & Found Edibles"
-   ],
-   "key_products": [
-    "spring_foraged",
-    "mushrooms_wild"
-   ],
-   "seasonal_relevance": "Spring (April-May); morels, spring greens"
   },
   {
    "id": "northern_idaho",
@@ -327,7 +293,7 @@
     {
      "event": "Winter Storm Warning",
      "severity": "Severe",
-     "headline": "Winter Storm Warning issued December 19 at 12:08AM PST until December 21 at 4:00AM PST by NWS Spokane WA"
+     "headline": "Winter Storm Warning issued December 20 at 12:35AM PST until December 21 at 10:00AM PST by NWS Spokane WA"
     }
    ],
    "fire": false,
@@ -340,6 +306,42 @@
     "mushrooms_wild"
    ],
    "seasonal_relevance": "Spring (April-May); morels and spring mushrooms"
+  },
+  {
+   "id": "snoqualmie_valley_wa",
+   "name": "Snoqualmie Valley, WA",
+   "category": "agricultural",
+   "group": "Puget & Valleys",
+   "home": false,
+   "high_f": 42,
+   "low_f": 25,
+   "avg_f": 35.0,
+   "forecast": "Rain And Snow",
+   "signals": [
+    {
+     "level": "info",
+     "text": "Freezing temps expected (25F low). Early spring greens and flowers at risk; protected crops advised."
+    }
+   ],
+   "alerts": [
+    {
+     "event": "Winter Weather Advisory",
+     "severity": "Moderate",
+     "headline": "Winter Weather Advisory issued December 20 at 6:07AM PST until December 21 at 4:00AM PST by NWS Seattle WA"
+    }
+   ],
+   "fire": false,
+   "high_count": 1,
+   "vendors": [
+    "Local Roots Farm",
+    "Farmstand Local Foods"
+   ],
+   "key_products": [
+    "greens",
+    "brassicas",
+    "root_vegetables"
+   ],
+   "seasonal_relevance": "Spring through fall; berries in summer"
   },
   {
    "id": "yakima_valley_wa",
@@ -361,7 +363,7 @@
     {
      "event": "Winter Storm Warning",
      "severity": "Severe",
-     "headline": "Winter Storm Warning issued December 19 at 5:55AM PST until December 20 at 10:00PM PST by NWS Pendleton OR"
+     "headline": "Winter Storm Warning issued December 20 at 3:24AM PST until December 20 at 10:00PM PST by NWS Pendleton OR"
     }
    ],
    "fire": false,
@@ -377,6 +379,106 @@
     "berries"
    ],
    "seasonal_relevance": "Spring (asparagus), summer (stone fruit, berries), fall (apples)"
+  },
+  {
+   "id": "columbia_basin_wa",
+   "name": "Columbia Basin, WA",
+   "category": "agricultural",
+   "group": "Eastern WA",
+   "home": false,
+   "high_f": 45,
+   "low_f": 20,
+   "avg_f": 33.0,
+   "forecast": "Chance Light Rain",
+   "signals": [
+    {
+     "level": "info",
+     "text": "Freezing temps expected (20F low). Early spring greens and flowers at risk; protected crops advised."
+    }
+   ],
+   "alerts": [
+    {
+     "event": "Winter Weather Advisory",
+     "severity": "Moderate",
+     "headline": "Winter Weather Advisory issued December 20 at 12:35AM PST until December 21 at 6:00AM PST by NWS Spokane WA"
+    }
+   ],
+   "fire": false,
+   "high_count": 1,
+   "vendors": [
+    "Farmstand Local Foods"
+   ],
+   "key_products": [
+    "produce_irrigated",
+    "potatoes",
+    "root_vegetables"
+   ],
+   "seasonal_relevance": "Summer through fall; potatoes year-round storage"
+  },
+  {
+   "id": "okanogan_highlands_wa",
+   "name": "Okanogan Highlands, WA",
+   "category": "agricultural",
+   "group": "Eastern WA",
+   "home": false,
+   "high_f": 39,
+   "low_f": 13,
+   "avg_f": 28.0,
+   "forecast": "Slight Chance Rain And Snow",
+   "signals": [
+    {
+     "level": "info",
+     "text": "Freezing temps expected (13F low). Early spring greens and flowers at risk; protected crops advised."
+    }
+   ],
+   "alerts": [
+    {
+     "event": "Winter Weather Advisory",
+     "severity": "Moderate",
+     "headline": "Winter Weather Advisory issued December 20 at 12:35AM PST until December 21 at 12:00AM PST by NWS Spokane WA"
+    }
+   ],
+   "fire": false,
+   "high_count": 1,
+   "vendors": [
+    "Farmstand Local Foods"
+   ],
+   "key_products": [
+    "apples",
+    "potatoes",
+    "grains"
+   ],
+   "seasonal_relevance": "Fall (apples), year-round (storage potatoes)"
+  },
+  {
+   "id": "eastern_wa_rangeland",
+   "name": "Eastern WA Rangeland",
+   "category": "rangeland",
+   "group": "Eastern WA",
+   "home": false,
+   "high_f": 44,
+   "low_f": 19,
+   "avg_f": 34.0,
+   "forecast": "Chance Light Rain",
+   "signals": [],
+   "alerts": [
+    {
+     "event": "Winter Storm Warning",
+     "severity": "Severe",
+     "headline": "Winter Storm Warning issued December 20 at 12:35AM PST until December 21 at 7:00AM PST by NWS Spokane WA"
+    }
+   ],
+   "fire": false,
+   "high_count": 1,
+   "vendors": [
+    "Preservation Meat Collective"
+   ],
+   "key_products": [
+    "lamb",
+    "beef",
+    "pasture_raised"
+   ],
+   "seasonal_relevance": "Year-round pasture-raised; peak grass quality spring-fall"
   },
   {
    "id": "neah_bay_strait_juan_de_fuca",
@@ -398,7 +500,7 @@
     {
      "event": "Small Craft Advisory",
      "severity": "Minor",
-     "headline": "Small Craft Advisory issued December 19 at 1:46AM PST until December 20 at 4:00PM PST by NWS Seattle WA"
+     "headline": "Small Craft Advisory issued December 20 at 1:44AM PST until December 21 at 4:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -429,7 +531,7 @@
     {
      "event": "Wind Advisory",
      "severity": "Moderate",
-     "headline": "Wind Advisory issued December 18 at 10:23AM PST until December 20 at 10:00PM PST by NWS Sacramento CA"
+     "headline": "Wind Advisory issued December 20 at 6:26AM PST until December 20 at 10:00PM PST by NWS Sacramento CA"
     }
    ],
    "fire": false,
@@ -444,34 +546,32 @@
    "seasonal_relevance": "Winter months; mushroom flushes after rain"
   },
   {
-   "id": "snoqualmie_valley_wa",
-   "name": "Snoqualmie Valley, WA",
-   "category": "agricultural",
-   "group": "Puget & Valleys",
+   "id": "southern_bc",
+   "name": "Southern British Columbia",
+   "category": "foraging",
+   "group": "Forage Belt",
    "home": false,
-   "high_f": 42,
-   "low_f": 25,
-   "avg_f": 35.0,
-   "forecast": "Rain And Snow",
+   "high_f": 29,
+   "low_f": 16,
+   "avg_f": 24.0,
+   "forecast": "Light Snow Likely",
    "signals": [
     {
-     "level": "info",
-     "text": "Freezing temps expected (25F low). Early spring greens and flowers at risk; protected crops advised."
+     "level": "high",
+     "text": "Freezing temps (16F low). Frost after rain may increase mushroom fruiting in 7-10 days."
     }
    ],
    "alerts": [],
    "fire": false,
-   "high_count": 0,
+   "high_count": 1,
    "vendors": [
-    "Local Roots Farm",
-    "Farmstand Local Foods"
+    "Foraged & Found Edibles"
    ],
    "key_products": [
-    "greens",
-    "brassicas",
-    "root_vegetables"
+    "spring_foraged",
+    "mushrooms_wild"
    ],
-   "seasonal_relevance": "Spring through fall; berries in summer"
+   "seasonal_relevance": "Spring (April-May); morels, spring greens"
   },
   {
    "id": "snohomish_sammamish_valleys_wa",
@@ -531,88 +631,6 @@
     "local_farms"
    ],
    "seasonal_relevance": "Year-round; spring/fall peak seasons"
-  },
-  {
-   "id": "columbia_basin_wa",
-   "name": "Columbia Basin, WA",
-   "category": "agricultural",
-   "group": "Eastern WA",
-   "home": false,
-   "high_f": 45,
-   "low_f": 20,
-   "avg_f": 33.0,
-   "forecast": "Chance Light Rain",
-   "signals": [
-    {
-     "level": "info",
-     "text": "Freezing temps expected (20F low). Early spring greens and flowers at risk; protected crops advised."
-    }
-   ],
-   "alerts": [],
-   "fire": false,
-   "high_count": 0,
-   "vendors": [
-    "Farmstand Local Foods"
-   ],
-   "key_products": [
-    "produce_irrigated",
-    "potatoes",
-    "root_vegetables"
-   ],
-   "seasonal_relevance": "Summer through fall; potatoes year-round storage"
-  },
-  {
-   "id": "okanogan_highlands_wa",
-   "name": "Okanogan Highlands, WA",
-   "category": "agricultural",
-   "group": "Eastern WA",
-   "home": false,
-   "high_f": 39,
-   "low_f": 13,
-   "avg_f": 28.0,
-   "forecast": "Slight Chance Rain And Snow",
-   "signals": [
-    {
-     "level": "info",
-     "text": "Freezing temps expected (13F low). Early spring greens and flowers at risk; protected crops advised."
-    }
-   ],
-   "alerts": [],
-   "fire": false,
-   "high_count": 0,
-   "vendors": [
-    "Farmstand Local Foods"
-   ],
-   "key_products": [
-    "apples",
-    "potatoes",
-    "grains"
-   ],
-   "seasonal_relevance": "Fall (apples), year-round (storage potatoes)"
-  },
-  {
-   "id": "eastern_wa_rangeland",
-   "name": "Eastern WA Rangeland",
-   "category": "rangeland",
-   "group": "Eastern WA",
-   "home": false,
-   "high_f": 44,
-   "low_f": 19,
-   "avg_f": 34.0,
-   "forecast": "Chance Light Rain",
-   "signals": [],
-   "alerts": [],
-   "fire": false,
-   "high_count": 0,
-   "vendors": [
-    "Preservation Meat Collective"
-   ],
-   "key_products": [
-    "lamb",
-    "beef",
-    "pasture_raised"
-   ],
-   "seasonal_relevance": "Year-round pasture-raised; peak grass quality spring-fall"
   },
   {
    "id": "olympic_peninsula_hood_canal",
@@ -708,5 +726,5 @@
   "Coast & Marine",
   "Forage Belt"
  ],
- "high_regions": 9
+ "high_regions": 13
 }
