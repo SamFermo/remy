@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:32:13",
+ "generated_at": "2026-12-22T06:39:40",
  "enso": {
   "phase": "El Niño",
   "band": "very strong",
@@ -104,15 +104,9 @@
      "text": "Freezing temps expected (26F low). Early spring greens and flowers at risk; protected crops advised."
     }
    ],
-   "alerts": [
-    {
-     "event": "Winter Weather Advisory",
-     "severity": "Moderate",
-     "headline": "Winter Weather Advisory issued December 21 at 3:40AM PST until December 21 at 1:00PM PST by NWS Seattle WA"
-    }
-   ],
+   "alerts": [],
    "fire": false,
-   "high_count": 1,
+   "high_count": 0,
    "vendors": [
     "Swan House Farm",
     "Local Roots Farm",
@@ -156,26 +150,26 @@
    "seasonal_relevance": ""
   },
   {
-   "id": "northern_ca_coast_forests",
-   "name": "Northern California Coast/Forests",
+   "id": "northern_ca_interior",
+   "name": "Northern California Interior",
    "category": "foraging",
    "group": "Forage Belt",
    "home": false,
-   "high_f": 46,
-   "low_f": 29,
-   "avg_f": 39.0,
-   "forecast": "Patchy Fog then Rain And Snow Showers",
+   "high_f": 50,
+   "low_f": 30,
+   "avg_f": 40.0,
+   "forecast": "Patchy Fog then Mostly Sunny",
    "signals": [
     {
      "level": "high",
-     "text": "Freezing temps (29F low). Frost after rain may increase mushroom fruiting in 7-10 days."
+     "text": "Freezing temps (30F low). Frost after rain may increase mushroom fruiting in 7-10 days."
     }
    ],
    "alerts": [
     {
-     "event": "Winter Storm Warning",
-     "severity": "Severe",
-     "headline": "Winter Storm Warning issued December 21 at 5:55AM PST until December 22 at 3:00AM PST by NWS Eureka CA"
+     "event": "Cold Weather Advisory",
+     "severity": "Moderate",
+     "headline": "Cold Weather Advisory issued December 21 at 12:17PM PST until December 23 at 9:00AM PST by NWS Sacramento CA"
     }
    ],
    "fire": false,
@@ -184,10 +178,10 @@
     "Foraged & Found Edibles"
    ],
    "key_products": [
-    "mushrooms_wild",
-    "winter_foraged"
+    "winter_mushrooms",
+    "wild_edibles"
    ],
-   "seasonal_relevance": "Winter (November-February); takes advantage of CA winter rainfall"
+   "seasonal_relevance": "Winter months; mushroom flushes after rain"
   },
   {
    "id": "western_montana",
@@ -225,61 +219,26 @@
    "seasonal_relevance": "Spring (April-May); morels peak late April-early May"
   },
   {
-   "id": "snohomish_sammamish_valleys_wa",
-   "name": "Snohomish/Sammamish Valleys, WA",
-   "category": "agricultural",
-   "group": "Puget & Valleys",
-   "home": false,
-   "high_f": 43,
-   "low_f": 23,
-   "avg_f": 35.0,
-   "forecast": "Chance Rain And Snow Showers",
-   "signals": [
-    {
-     "level": "info",
-     "text": "Freezing temps expected (23F low). Early spring greens and flowers at risk; protected crops advised."
-    }
-   ],
-   "alerts": [
-    {
-     "event": "Winter Weather Advisory",
-     "severity": "Moderate",
-     "headline": "Winter Weather Advisory issued December 21 at 3:40AM PST until December 21 at 1:00PM PST by NWS Seattle WA"
-    }
-   ],
-   "fire": false,
-   "high_count": 1,
-   "vendors": [
-    "Farmstand Local Foods"
-   ],
-   "key_products": [
-    "greens",
-    "flowers",
-    "berries"
-   ],
-   "seasonal_relevance": "Spring through fall; berries peak June-August"
-  },
-  {
-   "id": "neah_bay_strait_juan_de_fuca",
-   "name": "Neah Bay / Strait of Juan de Fuca",
+   "id": "olympic_peninsula_hood_canal",
+   "name": "Olympic Peninsula / Hood Canal",
    "category": "marine",
    "group": "Coast & Marine",
    "home": false,
-   "high_f": 48,
-   "low_f": 34,
-   "avg_f": 42.0,
-   "forecast": "Sunny",
+   "high_f": 43,
+   "low_f": 24,
+   "avg_f": 36.0,
+   "forecast": "Mostly Sunny",
    "signals": [
     {
      "level": "info",
-     "text": "Marine conditions: high 48F, low 34F. Check NOAA marine forecasts for sea state and fishing viability."
+     "text": "Marine conditions: high 43F, low 24F. Check NOAA marine forecasts for sea state and fishing viability."
     }
    ],
    "alerts": [
     {
-     "event": "Small Craft Advisory",
-     "severity": "Minor",
-     "headline": "Small Craft Advisory issued December 21 at 1:59AM PST until December 22 at 4:00AM PST by NWS Seattle WA"
+     "event": "Hydrologic Outlook",
+     "severity": "Unknown",
+     "headline": "Hydrologic Outlook issued December 21 at 2:18PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -288,12 +247,13 @@
     "Key City Fish Co"
    ],
    "key_products": [
-    "halibut",
-    "black_cod",
-    "rockfish",
-    "tribal_fish"
+    "shellfish",
+    "oysters",
+    "clams",
+    "mussels",
+    "tideland_farmed"
    ],
-   "seasonal_relevance": "Seasonal fishing windows; ocean conditions critical"
+   "seasonal_relevance": "Year-round; quality varies with water temperature and plankton blooms"
   },
   {
    "id": "cascade_range_forests",
@@ -325,19 +285,19 @@
    "seasonal_relevance": "Spring (morels, fiddleheads), summer-fall (chanterelles, hedgehogs)"
   },
   {
-   "id": "northern_ca_interior",
-   "name": "Northern California Interior",
+   "id": "northern_ca_coast_forests",
+   "name": "Northern California Coast/Forests",
    "category": "foraging",
    "group": "Forage Belt",
    "home": false,
-   "high_f": 50,
-   "low_f": 30,
-   "avg_f": 40.0,
-   "forecast": "Patchy Fog then Mostly Sunny",
+   "high_f": 46,
+   "low_f": 29,
+   "avg_f": 39.0,
+   "forecast": "Patchy Fog then Rain And Snow Showers",
    "signals": [
     {
      "level": "high",
-     "text": "Freezing temps (30F low). Frost after rain may increase mushroom fruiting in 7-10 days."
+     "text": "Freezing temps (29F low). Frost after rain may increase mushroom fruiting in 7-10 days."
     }
    ],
    "alerts": [],
@@ -347,10 +307,10 @@
     "Foraged & Found Edibles"
    ],
    "key_products": [
-    "winter_mushrooms",
-    "wild_edibles"
+    "mushrooms_wild",
+    "winter_foraged"
    ],
-   "seasonal_relevance": "Winter months; mushroom flushes after rain"
+   "seasonal_relevance": "Winter (November-February); takes advantage of CA winter rainfall"
   },
   {
    "id": "southern_bc",
@@ -433,6 +393,35 @@
     "root_vegetables"
    ],
    "seasonal_relevance": "Spring through fall; berries in summer"
+  },
+  {
+   "id": "snohomish_sammamish_valleys_wa",
+   "name": "Snohomish/Sammamish Valleys, WA",
+   "category": "agricultural",
+   "group": "Puget & Valleys",
+   "home": false,
+   "high_f": 43,
+   "low_f": 23,
+   "avg_f": 35.0,
+   "forecast": "Chance Rain And Snow Showers",
+   "signals": [
+    {
+     "level": "info",
+     "text": "Freezing temps expected (23F low). Early spring greens and flowers at risk; protected crops advised."
+    }
+   ],
+   "alerts": [],
+   "fire": false,
+   "high_count": 0,
+   "vendors": [
+    "Farmstand Local Foods"
+   ],
+   "key_products": [
+    "greens",
+    "flowers",
+    "berries"
+   ],
+   "seasonal_relevance": "Spring through fall; berries peak June-August"
   },
   {
    "id": "puget_lowlands_seattle_wa",
@@ -578,19 +567,19 @@
    "seasonal_relevance": "Year-round pasture-raised; peak grass quality spring-fall"
   },
   {
-   "id": "olympic_peninsula_hood_canal",
-   "name": "Olympic Peninsula / Hood Canal",
+   "id": "neah_bay_strait_juan_de_fuca",
+   "name": "Neah Bay / Strait of Juan de Fuca",
    "category": "marine",
    "group": "Coast & Marine",
    "home": false,
-   "high_f": 43,
-   "low_f": 24,
-   "avg_f": 36.0,
-   "forecast": "Mostly Sunny",
+   "high_f": 48,
+   "low_f": 34,
+   "avg_f": 42.0,
+   "forecast": "Sunny",
    "signals": [
     {
      "level": "info",
-     "text": "Marine conditions: high 43F, low 24F. Check NOAA marine forecasts for sea state and fishing viability."
+     "text": "Marine conditions: high 48F, low 34F. Check NOAA marine forecasts for sea state and fishing viability."
     }
    ],
    "alerts": [],
@@ -600,13 +589,12 @@
     "Key City Fish Co"
    ],
    "key_products": [
-    "shellfish",
-    "oysters",
-    "clams",
-    "mussels",
-    "tideland_farmed"
+    "halibut",
+    "black_cod",
+    "rockfish",
+    "tribal_fish"
    ],
-   "seasonal_relevance": "Year-round; quality varies with water temperature and plankton blooms"
+   "seasonal_relevance": "Seasonal fishing windows; ocean conditions critical"
   },
   {
    "id": "port_townsend_puget_sound",
@@ -659,5 +647,5 @@
   "Coast & Marine",
   "Forage Belt"
  ],
- "high_regions": 10
+ "high_regions": 8
 }
