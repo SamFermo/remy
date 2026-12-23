@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T06:39:40",
+ "generated_at": "2026-12-23T06:43:32",
  "enso": {
   "phase": "El Niño",
   "band": "very strong",
@@ -104,9 +104,15 @@
      "text": "Freezing temps expected (26F low). Early spring greens and flowers at risk; protected crops advised."
     }
    ],
-   "alerts": [],
+   "alerts": [
+    {
+     "event": "Wind Advisory",
+     "severity": "Moderate",
+     "headline": "Wind Advisory issued December 22 at 11:59PM PST until December 24 at 7:00AM PST by NWS Seattle WA"
+    }
+   ],
    "fire": false,
-   "high_count": 0,
+   "high_count": 1,
    "vendors": [
     "Swan House Farm",
     "Local Roots Farm",
@@ -119,6 +125,41 @@
     "root_vegetables"
    ],
    "seasonal_relevance": "Year-round; peak spring/early summer for greens and flowers"
+  },
+  {
+   "id": "cascade_range_forests",
+   "name": "Cascade Range / Western WA Forests",
+   "category": "foraging",
+   "group": "Forage Belt",
+   "home": false,
+   "high_f": 32,
+   "low_f": 18,
+   "avg_f": 26.0,
+   "forecast": "Snow Showers Likely",
+   "signals": [
+    {
+     "level": "high",
+     "text": "Freezing temps (18F low). Frost after rain may increase mushroom fruiting in 7-10 days."
+    }
+   ],
+   "alerts": [
+    {
+     "event": "Winter Storm Warning",
+     "severity": "Severe",
+     "headline": "Winter Storm Warning issued December 23 at 3:55AM PST until December 25 at 4:00PM PST by NWS Seattle WA"
+    }
+   ],
+   "fire": false,
+   "high_count": 2,
+   "vendors": [
+    "Foraged & Found Edibles"
+   ],
+   "key_products": [
+    "mushrooms_wild",
+    "wild_greens",
+    "fiddleheads"
+   ],
+   "seasonal_relevance": "Spring (morels, fiddleheads), summer-fall (chanterelles, hedgehogs)"
   },
   {
    "id": "oregon_cascades",
@@ -150,6 +191,40 @@
    "seasonal_relevance": ""
   },
   {
+   "id": "northern_ca_coast_forests",
+   "name": "Northern California Coast/Forests",
+   "category": "foraging",
+   "group": "Forage Belt",
+   "home": false,
+   "high_f": 46,
+   "low_f": 29,
+   "avg_f": 39.0,
+   "forecast": "Patchy Fog then Rain And Snow Showers",
+   "signals": [
+    {
+     "level": "high",
+     "text": "Freezing temps (29F low). Frost after rain may increase mushroom fruiting in 7-10 days."
+    }
+   ],
+   "alerts": [
+    {
+     "event": "Wind Advisory",
+     "severity": "Moderate",
+     "headline": "Wind Advisory issued December 22 at 10:35PM PST until December 24 at 4:00PM PST by NWS Eureka CA"
+    }
+   ],
+   "fire": false,
+   "high_count": 2,
+   "vendors": [
+    "Foraged & Found Edibles"
+   ],
+   "key_products": [
+    "mushrooms_wild",
+    "winter_foraged"
+   ],
+   "seasonal_relevance": "Winter (November-February); takes advantage of CA winter rainfall"
+  },
+  {
    "id": "northern_ca_interior",
    "name": "Northern California Interior",
    "category": "foraging",
@@ -169,7 +244,7 @@
     {
      "event": "Cold Weather Advisory",
      "severity": "Moderate",
-     "headline": "Cold Weather Advisory issued December 21 at 12:17PM PST until December 23 at 9:00AM PST by NWS Sacramento CA"
+     "headline": "Cold Weather Advisory issued December 22 at 8:36AM PST until December 23 at 9:00AM PST by NWS Sacramento CA"
     }
    ],
    "fire": false,
@@ -184,26 +259,26 @@
    "seasonal_relevance": "Winter months; mushroom flushes after rain"
   },
   {
-   "id": "western_montana",
-   "name": "Western Montana",
+   "id": "southern_bc",
+   "name": "Southern British Columbia",
    "category": "foraging",
    "group": "Forage Belt",
    "home": false,
-   "high_f": 31,
-   "low_f": 6,
-   "avg_f": 19.0,
-   "forecast": "Chance Light Snow",
+   "high_f": 33,
+   "low_f": 17,
+   "avg_f": 26.0,
+   "forecast": "Chance Snow Showers",
    "signals": [
     {
      "level": "high",
-     "text": "Freezing temps (6F low). Frost after rain may increase mushroom fruiting in 7-10 days."
+     "text": "Freezing temps (17F low). Frost after rain may increase mushroom fruiting in 7-10 days."
     }
    ],
    "alerts": [
     {
-     "event": "Winter Weather Advisory",
-     "severity": "Moderate",
-     "headline": "Winter Weather Advisory issued December 21 at 8:44AM MST until December 22 at 8:00AM MST by NWS Missoula MT"
+     "event": "Winter Storm Warning",
+     "severity": "Severe",
+     "headline": "Winter Storm Warning issued December 23 at 3:55AM PST until December 25 at 4:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -212,11 +287,75 @@
     "Foraged & Found Edibles"
    ],
    "key_products": [
-    "morels",
-    "wild_edibles",
-    "spring_foraged"
+    "spring_foraged",
+    "mushrooms_wild"
    ],
-   "seasonal_relevance": "Spring (April-May); morels peak late April-early May"
+   "seasonal_relevance": "Spring (April-May); morels, spring greens"
+  },
+  {
+   "id": "okanogan_highlands_wa",
+   "name": "Okanogan Highlands, WA",
+   "category": "agricultural",
+   "group": "Eastern WA",
+   "home": false,
+   "high_f": 32,
+   "low_f": 11,
+   "avg_f": 22.0,
+   "forecast": "Mostly Cloudy",
+   "signals": [
+    {
+     "level": "info",
+     "text": "Freezing temps expected (11F low). Early spring greens and flowers at risk; protected crops advised."
+    }
+   ],
+   "alerts": [
+    {
+     "event": "Winter Weather Advisory",
+     "severity": "Moderate",
+     "headline": "Winter Weather Advisory issued December 22 at 10:19PM PST until December 24 at 4:00PM PST by NWS Spokane WA"
+    }
+   ],
+   "fire": false,
+   "high_count": 1,
+   "vendors": [
+    "Farmstand Local Foods"
+   ],
+   "key_products": [
+    "apples",
+    "potatoes",
+    "grains"
+   ],
+   "seasonal_relevance": "Fall (apples), year-round (storage potatoes)"
+  },
+  {
+   "id": "eastern_wa_rangeland",
+   "name": "Eastern WA Rangeland",
+   "category": "rangeland",
+   "group": "Eastern WA",
+   "home": false,
+   "high_f": 37,
+   "low_f": 16,
+   "avg_f": 28.0,
+   "forecast": "Chance Light Snow",
+   "signals": [],
+   "alerts": [
+    {
+     "event": "Winter Weather Advisory",
+     "severity": "Moderate",
+     "headline": "Winter Weather Advisory issued December 22 at 10:19PM PST until December 24 at 4:00PM PST by NWS Spokane WA"
+    }
+   ],
+   "fire": false,
+   "high_count": 1,
+   "vendors": [
+    "Preservation Meat Collective"
+   ],
+   "key_products": [
+    "lamb",
+    "beef",
+    "pasture_raised"
+   ],
+   "seasonal_relevance": "Year-round pasture-raised; peak grass quality spring-fall"
   },
   {
    "id": "olympic_peninsula_hood_canal",
@@ -236,9 +375,9 @@
    ],
    "alerts": [
     {
-     "event": "Hydrologic Outlook",
-     "severity": "Unknown",
-     "headline": "Hydrologic Outlook issued December 21 at 2:18PM PST by NWS Seattle WA"
+     "event": "Flood Watch",
+     "severity": "Severe",
+     "headline": "Flood Watch issued December 23 at 2:39AM PST until December 25 at 4:00PM PST by NWS Seattle WA"
     }
    ],
    "fire": false,
@@ -256,48 +395,55 @@
    "seasonal_relevance": "Year-round; quality varies with water temperature and plankton blooms"
   },
   {
-   "id": "cascade_range_forests",
-   "name": "Cascade Range / Western WA Forests",
-   "category": "foraging",
-   "group": "Forage Belt",
+   "id": "neah_bay_strait_juan_de_fuca",
+   "name": "Neah Bay / Strait of Juan de Fuca",
+   "category": "marine",
+   "group": "Coast & Marine",
    "home": false,
-   "high_f": 32,
-   "low_f": 18,
-   "avg_f": 26.0,
-   "forecast": "Snow Showers Likely",
+   "high_f": 48,
+   "low_f": 34,
+   "avg_f": 42.0,
+   "forecast": "Sunny",
    "signals": [
     {
-     "level": "high",
-     "text": "Freezing temps (18F low). Frost after rain may increase mushroom fruiting in 7-10 days."
+     "level": "info",
+     "text": "Marine conditions: high 48F, low 34F. Check NOAA marine forecasts for sea state and fishing viability."
     }
    ],
-   "alerts": [],
+   "alerts": [
+    {
+     "event": "Gale Warning",
+     "severity": "Moderate",
+     "headline": "Gale Warning issued December 23 at 12:37AM PST until December 24 at 4:00AM PST by NWS Seattle WA"
+    }
+   ],
    "fire": false,
    "high_count": 1,
    "vendors": [
-    "Foraged & Found Edibles"
+    "Key City Fish Co"
    ],
    "key_products": [
-    "mushrooms_wild",
-    "wild_greens",
-    "fiddleheads"
+    "halibut",
+    "black_cod",
+    "rockfish",
+    "tribal_fish"
    ],
-   "seasonal_relevance": "Spring (morels, fiddleheads), summer-fall (chanterelles, hedgehogs)"
+   "seasonal_relevance": "Seasonal fishing windows; ocean conditions critical"
   },
   {
-   "id": "northern_ca_coast_forests",
-   "name": "Northern California Coast/Forests",
+   "id": "western_montana",
+   "name": "Western Montana",
    "category": "foraging",
    "group": "Forage Belt",
    "home": false,
-   "high_f": 46,
-   "low_f": 29,
-   "avg_f": 39.0,
-   "forecast": "Patchy Fog then Rain And Snow Showers",
+   "high_f": 31,
+   "low_f": 6,
+   "avg_f": 19.0,
+   "forecast": "Chance Light Snow",
    "signals": [
     {
      "level": "high",
-     "text": "Freezing temps (29F low). Frost after rain may increase mushroom fruiting in 7-10 days."
+     "text": "Freezing temps (6F low). Frost after rain may increase mushroom fruiting in 7-10 days."
     }
    ],
    "alerts": [],
@@ -307,38 +453,11 @@
     "Foraged & Found Edibles"
    ],
    "key_products": [
-    "mushrooms_wild",
-    "winter_foraged"
+    "morels",
+    "wild_edibles",
+    "spring_foraged"
    ],
-   "seasonal_relevance": "Winter (November-February); takes advantage of CA winter rainfall"
-  },
-  {
-   "id": "southern_bc",
-   "name": "Southern British Columbia",
-   "category": "foraging",
-   "group": "Forage Belt",
-   "home": false,
-   "high_f": 33,
-   "low_f": 17,
-   "avg_f": 26.0,
-   "forecast": "Chance Snow Showers",
-   "signals": [
-    {
-     "level": "high",
-     "text": "Freezing temps (17F low). Frost after rain may increase mushroom fruiting in 7-10 days."
-    }
-   ],
-   "alerts": [],
-   "fire": false,
-   "high_count": 1,
-   "vendors": [
-    "Foraged & Found Edibles"
-   ],
-   "key_products": [
-    "spring_foraged",
-    "mushrooms_wild"
-   ],
-   "seasonal_relevance": "Spring (April-May); morels, spring greens"
+   "seasonal_relevance": "Spring (April-May); morels peak late April-early May"
   },
   {
    "id": "northern_idaho",
@@ -514,89 +633,6 @@
    "seasonal_relevance": "Summer through fall; potatoes year-round storage"
   },
   {
-   "id": "okanogan_highlands_wa",
-   "name": "Okanogan Highlands, WA",
-   "category": "agricultural",
-   "group": "Eastern WA",
-   "home": false,
-   "high_f": 32,
-   "low_f": 11,
-   "avg_f": 22.0,
-   "forecast": "Mostly Cloudy",
-   "signals": [
-    {
-     "level": "info",
-     "text": "Freezing temps expected (11F low). Early spring greens and flowers at risk; protected crops advised."
-    }
-   ],
-   "alerts": [],
-   "fire": false,
-   "high_count": 0,
-   "vendors": [
-    "Farmstand Local Foods"
-   ],
-   "key_products": [
-    "apples",
-    "potatoes",
-    "grains"
-   ],
-   "seasonal_relevance": "Fall (apples), year-round (storage potatoes)"
-  },
-  {
-   "id": "eastern_wa_rangeland",
-   "name": "Eastern WA Rangeland",
-   "category": "rangeland",
-   "group": "Eastern WA",
-   "home": false,
-   "high_f": 37,
-   "low_f": 16,
-   "avg_f": 28.0,
-   "forecast": "Chance Light Snow",
-   "signals": [],
-   "alerts": [],
-   "fire": false,
-   "high_count": 0,
-   "vendors": [
-    "Preservation Meat Collective"
-   ],
-   "key_products": [
-    "lamb",
-    "beef",
-    "pasture_raised"
-   ],
-   "seasonal_relevance": "Year-round pasture-raised; peak grass quality spring-fall"
-  },
-  {
-   "id": "neah_bay_strait_juan_de_fuca",
-   "name": "Neah Bay / Strait of Juan de Fuca",
-   "category": "marine",
-   "group": "Coast & Marine",
-   "home": false,
-   "high_f": 48,
-   "low_f": 34,
-   "avg_f": 42.0,
-   "forecast": "Sunny",
-   "signals": [
-    {
-     "level": "info",
-     "text": "Marine conditions: high 48F, low 34F. Check NOAA marine forecasts for sea state and fishing viability."
-    }
-   ],
-   "alerts": [],
-   "fire": false,
-   "high_count": 0,
-   "vendors": [
-    "Key City Fish Co"
-   ],
-   "key_products": [
-    "halibut",
-    "black_cod",
-    "rockfish",
-    "tribal_fish"
-   ],
-   "seasonal_relevance": "Seasonal fishing windows; ocean conditions critical"
-  },
-  {
    "id": "port_townsend_puget_sound",
    "name": "Port Townsend / Puget Sound",
    "category": "marine",
@@ -647,5 +683,5 @@
   "Coast & Marine",
   "Forage Belt"
  ],
- "high_regions": 8
+ "high_regions": 12
 }
