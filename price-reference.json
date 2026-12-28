@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "premium_pct": 20,
  "items": {
   "Apples": {
@@ -77,7 +77,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-11",
-     "freshness": "DATED(16)",
+     "freshness": "DATED(17)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -170,7 +170,7 @@
      "per_unit": "1/2#",
      "source": "invoice",
      "last_seen": "2026-11-30",
-     "freshness": "DATED(27)",
+     "freshness": "DATED(28)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -421,7 +421,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-17",
-     "freshness": "DATED(10)",
+     "freshness": "DATED(11)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -631,7 +631,7 @@
      "per_unit": "1/4#",
      "source": "invoice",
      "last_seen": "2026-12-12",
-     "freshness": "DATED(15)",
+     "freshness": "DATED(16)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -713,7 +713,7 @@
      "per_unit": "bn",
      "source": "invoice",
      "last_seen": "2026-12-17",
-     "freshness": "DATED(10)",
+     "freshness": "DATED(11)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -795,7 +795,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-12-01",
-     "freshness": "DATED(26)",
+     "freshness": "DATED(27)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -888,7 +888,7 @@
      "per_unit": "bn",
      "source": "invoice",
      "last_seen": "2026-12-12",
-     "freshness": "DATED(15)",
+     "freshness": "DATED(16)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -997,7 +997,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-12-14",
-     "freshness": "DATED(13)",
+     "freshness": "DATED(14)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -1210,7 +1210,7 @@
      "per_unit": "CS",
      "source": "invoice",
      "last_seen": "2026-12-10",
-     "freshness": "DATED(17)",
+     "freshness": "DATED(18)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -1580,7 +1580,7 @@
      "per_unit": "1/4#",
      "source": "invoice",
      "last_seen": "2026-11-30",
-     "freshness": "DATED(27)",
+     "freshness": "DATED(28)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -1616,7 +1616,7 @@
    "market": 18.2,
    "unit": "lb",
    "vendor": "Farmstand",
-   "date": "2026-12-20",
+   "date": "2026-12-27",
    "freshness": "FRESH",
    "source": "local hub (by weight)",
    "needs_check": false,
@@ -1630,7 +1630,7 @@
     {
      "vendor": "Farmstand",
      "per_lb": 18.2,
-     "date": "2026-12-20",
+     "date": "2026-12-27",
      "freshness": "FRESH",
      "kind": "hub",
      "basis": "by weight"
@@ -1696,7 +1696,7 @@
      "per_unit": "1/4#",
      "source": "invoice",
      "last_seen": "2026-12-12",
-     "freshness": "DATED(15)",
+     "freshness": "DATED(16)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -1789,7 +1789,7 @@
      "per_unit": "bn",
      "source": "invoice",
      "last_seen": "2026-12-17",
-     "freshness": "DATED(10)",
+     "freshness": "DATED(11)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -2043,7 +2043,7 @@
    "market": 15.21,
    "unit": "lb",
    "vendor": "Farmstand",
-   "date": "2026-12-20",
+   "date": "2026-12-27",
    "freshness": "FRESH",
    "source": "local hub (by weight)",
    "needs_check": false,
@@ -2057,7 +2057,7 @@
     {
      "vendor": "Farmstand",
      "per_lb": 15.21,
-     "date": "2026-12-20",
+     "date": "2026-12-27",
      "freshness": "FRESH",
      "kind": "hub",
      "basis": "by weight"
@@ -2122,7 +2122,7 @@
      "per": 2.5,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 12.0,
      "pack_unit": "ct",
@@ -2131,15 +2131,15 @@
     },
     {
      "vendor": "Farmstand",
-     "pack": "3 bu",
-     "per": 5.2,
-     "per_unit": "each",
+     "pack": "1 lb",
+     "per": 15.21,
+     "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
-     "pack_qty": 3.0,
-     "pack_unit": "bu",
-     "case_price": 15.6,
+     "pack_qty": 1.0,
+     "pack_unit": "lb",
+     "case_price": 15.21,
      "pack_known": true
     },
     {
@@ -2149,7 +2149,7 @@
      "per_unit": "#",
      "source": "invoice",
      "last_seen": "2026-12-12",
-     "freshness": "DATED(15)",
+     "freshness": "DATED(16)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -2158,7 +2158,7 @@
    ],
    "display": "Rosemary",
    "category": "herb",
-   "canonical_unit": "each"
+   "canonical_unit": "lb"
   },
   "Snap Peas": {
    "swan_price": 6.94,
@@ -2443,7 +2443,7 @@
      "per_unit": "1/4#",
      "source": "invoice",
      "last_seen": "2026-12-12",
-     "freshness": "DATED(15)",
+     "freshness": "DATED(16)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -2535,24 +2535,11 @@
      "per": 2.5,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 12.0,
      "pack_unit": "ct",
      "case_price": 30.0,
-     "pack_known": true
-    },
-    {
-     "vendor": "Farmstand",
-     "pack": "3 bu",
-     "per": 2.98,
-     "per_unit": "each",
-     "source": "hub_catalog",
-     "last_seen": "2026-12-20",
-     "freshness": "LIVE",
-     "pack_qty": 3.0,
-     "pack_unit": "bu",
-     "case_price": 8.94,
      "pack_known": true
     },
     {
@@ -2562,7 +2549,7 @@
      "per_unit": "1/2#",
      "source": "invoice",
      "last_seen": "2026-12-08",
-     "freshness": "DATED(19)",
+     "freshness": "DATED(20)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -2764,14 +2751,27 @@
     {
      "vendor": "PSFH",
      "pack": "35 lb",
-     "per": 1.13,
+     "per": 1.14,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 35.0,
      "pack_unit": "lb",
-     "case_price": 39.55,
+     "case_price": 39.9,
+     "pack_known": true
+    },
+    {
+     "vendor": "PSFH",
+     "pack": "35 lb",
+     "per": 1.41,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 35.0,
+     "pack_unit": "lb",
+     "case_price": 49.35,
      "pack_known": true
     },
     {
@@ -2780,7 +2780,7 @@
      "per": 1.82,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 10.0,
      "pack_unit": "lb",
@@ -2801,7 +2801,7 @@
      "per": 2.9,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -2815,7 +2815,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-11",
-     "freshness": "DATED(16)",
+     "freshness": "DATED(17)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -2830,12 +2830,25 @@
    "farm_priced": false,
    "offers": [
     {
+     "vendor": "PSFH",
+     "pack": "40 lb",
+     "per": 2.29,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 40.0,
+     "pack_unit": "lb",
+     "case_price": 91.6,
+     "pack_known": true
+    },
+    {
      "vendor": "Farmstand",
      "pack": "2 lbs",
      "per": 3.48,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 2.0,
      "pack_unit": "lb",
@@ -2849,7 +2862,88 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-11",
-     "freshness": "DATED(16)",
+     "freshness": "DATED(17)",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Apples, Evercrisp": {
+   "display": "Apples, Evercrisp",
+   "category": "fruit",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "40 LB",
+     "per": 2.29,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 40.0,
+     "pack_unit": "lb",
+     "case_price": 91.6,
+     "pack_known": true
+    },
+    {
+     "vendor": "Farmstand",
+     "pack": "2 lbs",
+     "per": 3.75,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 2.0,
+     "pack_unit": "lb",
+     "case_price": 7.5,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": 1.99,
+     "per_unit": "lb",
+     "source": "invoice",
+     "last_seen": "2026-12-11",
+     "freshness": "DATED(17)",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Apples, Fuji": {
+   "display": "Apples, Fuji",
+   "category": "fruit",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "2 lbs",
+     "per": 2.98,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 2.0,
+     "pack_unit": "lb",
+     "case_price": 5.96,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": 1.99,
+     "per_unit": "lb",
+     "source": "invoice",
+     "last_seen": "2026-12-11",
+     "freshness": "DATED(17)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -2869,7 +2963,7 @@
      "per": 2.5,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -2883,7 +2977,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-11",
-     "freshness": "DATED(16)",
+     "freshness": "DATED(17)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -2900,14 +2994,14 @@
     {
      "vendor": "Farmstand",
      "pack": "5 lbs",
-     "per": 2.1,
+     "per": 2.3,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
-     "case_price": 10.5,
+     "case_price": 11.5,
      "pack_known": true
     },
     {
@@ -2917,7 +3011,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-11",
-     "freshness": "DATED(16)",
+     "freshness": "DATED(17)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -2937,7 +3031,7 @@
      "per": 1.64,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 40.0,
      "pack_unit": "lb",
@@ -2951,7 +3045,41 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-11",
-     "freshness": "DATED(16)",
+     "freshness": "DATED(17)",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Apples, Ida Red": {
+   "display": "Apples, Ida Red",
+   "category": "fruit",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "5 lbs",
+     "per": 2.39,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 11.95,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": 1.99,
+     "per_unit": "lb",
+     "source": "invoice",
+     "last_seen": "2026-12-11",
+     "freshness": "DATED(17)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -2971,7 +3099,7 @@
      "per": 1.4,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 40.0,
      "pack_unit": "lb",
@@ -2985,7 +3113,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-11",
-     "freshness": "DATED(16)",
+     "freshness": "DATED(17)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -3005,7 +3133,7 @@
      "per": 2.59,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -3019,10 +3147,133 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-11",
-     "freshness": "DATED(16)",
+     "freshness": "DATED(17)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Apples, Sunrise Magic": {
+   "display": "Apples, Sunrise Magic",
+   "category": "fruit",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "40 lb",
+     "per": 1.93,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 40.0,
+     "pack_unit": "lb",
+     "case_price": 77.2,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": 1.99,
+     "per_unit": "lb",
+     "source": "invoice",
+     "last_seen": "2026-12-11",
+     "freshness": "DATED(17)",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Apples, Wild Twist": {
+   "display": "Apples, Wild Twist",
+   "category": "fruit",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "5 lbs",
+     "per": 3.3,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 16.5,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": 1.99,
+     "per_unit": "lb",
+     "source": "invoice",
+     "last_seen": "2026-12-11",
+     "freshness": "DATED(17)",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Apples, Winecrisp": {
+   "display": "Apples, Winecrisp",
+   "category": "fruit",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "40 lb",
+     "per": 2.29,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 40.0,
+     "pack_unit": "lb",
+     "case_price": 91.6,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": 1.99,
+     "per_unit": "lb",
+     "source": "invoice",
+     "last_seen": "2026-12-11",
+     "freshness": "DATED(17)",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Aquaponics, Basil": {
+   "display": "Aquaponics, Basil",
+   "category": "herb",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "5 lb",
+     "per": 15.84,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 79.2,
      "pack_known": true
     }
    ]
@@ -3039,7 +3290,7 @@
      "per": 3.32,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 6.0,
      "pack_unit": "bu",
@@ -3060,11 +3311,100 @@
      "per": 0.52,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 25.0,
      "pack_unit": "ct",
      "case_price": 13.0,
+     "pack_known": true
+    }
+   ]
+  },
+  "Basil, Sweet Thai": {
+   "display": "Basil, Sweet Thai",
+   "category": "herb",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "2 pounds",
+     "per": 17.16,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 2.0,
+     "pack_unit": "lb",
+     "case_price": 34.32,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": 5.5,
+     "per_unit": "1/2#",
+     "source": "invoice",
+     "last_seen": "2026-11-30",
+     "freshness": "DATED(28)",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Basil, Thai Blossoms": {
+   "display": "Basil, Thai Blossoms",
+   "category": "herb",
+   "canonical_unit": "each",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "30 ct",
+     "per": 0.43,
+     "per_unit": "each",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 30.0,
+     "pack_unit": "ct",
+     "case_price": 12.9,
+     "pack_known": true
+    }
+   ]
+  },
+  "Beets, Badger Flame": {
+   "display": "Beets, Badger Flame",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "25 lb",
+     "per": 2.11,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 25.0,
+     "pack_unit": "lb",
+     "case_price": 52.75,
+     "pack_known": true
+    },
+    {
+     "vendor": "Farmstand",
+     "pack": "5 lbs",
+     "per": 2.9,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 14.5,
      "pack_known": true
     }
    ]
@@ -3081,7 +3421,7 @@
      "per": 1.65,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 25.0,
      "pack_unit": "lb",
@@ -3094,7 +3434,7 @@
      "per": 1.82,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 25.0,
      "pack_unit": "lb",
@@ -3135,7 +3475,7 @@
      "per": 1.27,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 25.0,
      "pack_unit": "lb",
@@ -3148,7 +3488,7 @@
      "per": 1.56,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 25.0,
      "pack_unit": "lb",
@@ -3189,7 +3529,7 @@
      "per": 3.9,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 6.0,
      "pack_unit": "bu",
@@ -3210,7 +3550,7 @@
      "per": 1.0,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 25.0,
      "pack_unit": "lb",
@@ -3223,7 +3563,7 @@
      "per": 1.3,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 25.0,
      "pack_unit": "lb",
@@ -3252,27 +3592,6 @@
     }
    ]
   },
-  "Beets, Red Cylindrical": {
-   "display": "Beets, Red Cylindrical",
-   "category": "vegetable",
-   "canonical_unit": "lb",
-   "farm_priced": false,
-   "offers": [
-    {
-     "vendor": "PSFH",
-     "pack": "25 lb",
-     "per": 1.58,
-     "per_unit": "lb",
-     "source": "hub_catalog",
-     "last_seen": "2026-12-20",
-     "freshness": "LIVE",
-     "pack_qty": 25.0,
-     "pack_unit": "lb",
-     "case_price": 39.5,
-     "pack_known": true
-    }
-   ]
-  },
   "Beets, Red, Baby": {
    "display": "Beets, Red, Baby",
    "category": "vegetable",
@@ -3285,11 +3604,32 @@
      "per": 3.59,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
      "case_price": 17.95,
+     "pack_known": true
+    }
+   ]
+  },
+  "Belgian Endive": {
+   "display": "Belgian Endive",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "1 lb",
+     "per": 12.95,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 1.0,
+     "pack_unit": "lb",
+     "case_price": 12.95,
      "pack_known": true
     }
    ]
@@ -3306,7 +3646,7 @@
      "per": 25.5,
      "per_unit": "flat",
      "source": "invoice",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": "flat",
@@ -3327,7 +3667,7 @@
      "per": 1.14,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 35.0,
      "pack_unit": "lb",
@@ -3340,7 +3680,7 @@
      "per": 1.43,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 15.0,
      "pack_unit": "lb",
@@ -3361,7 +3701,7 @@
      "per": 79.2,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 1.0,
      "pack_unit": "oz",
@@ -3375,31 +3715,10 @@
      "per_unit": "jar",
      "source": "invoice",
      "last_seen": "2026-12-11",
-     "freshness": "DATED(16)",
+     "freshness": "DATED(17)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
-     "pack_known": true
-    }
-   ]
-  },
-  "Bok Choy": {
-   "display": "Bok Choy",
-   "category": "vegetable",
-   "canonical_unit": "each",
-   "farm_priced": false,
-   "offers": [
-    {
-     "vendor": "Farmstand",
-     "pack": "12 ct case",
-     "per": 2.08,
-     "per_unit": "each",
-     "source": "hub_catalog",
-     "last_seen": "2026-12-20",
-     "freshness": "LIVE",
-     "pack_qty": 12.0,
-     "pack_unit": "ct",
-     "case_price": 24.96,
      "pack_known": true
     }
    ]
@@ -3411,12 +3730,25 @@
    "farm_priced": false,
    "offers": [
     {
+     "vendor": "PSFH",
+     "pack": "3lb Bulk",
+     "per": 12.67,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 3.0,
+     "pack_unit": "lb",
+     "case_price": 38.01,
+     "pack_known": true
+    },
+    {
      "vendor": "Farmstand",
      "pack": "3 lb case",
      "per": 13.0,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 3.0,
      "pack_unit": "lb",
@@ -3434,14 +3766,14 @@
     {
      "vendor": "Farmstand",
      "pack": "6 ct",
-     "per": 3.32,
+     "per": 3.58,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 6.0,
      "pack_unit": "ct",
-     "case_price": 19.92,
+     "case_price": 21.48,
      "pack_known": true
     },
     {
@@ -3471,7 +3803,7 @@
      "per": 4.55,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 10.0,
      "pack_unit": "lb",
@@ -3481,14 +3813,14 @@
     {
      "vendor": "PSFH",
      "pack": "10 lb",
-     "per": 4.95,
+     "per": 8.58,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 10.0,
      "pack_unit": "lb",
-     "case_price": 49.5,
+     "case_price": 85.8,
      "pack_known": true
     }
    ]
@@ -3505,7 +3837,7 @@
      "per": 8.25,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 2.0,
      "pack_unit": "lb",
@@ -3526,11 +3858,24 @@
      "per": 1.14,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 35.0,
      "pack_unit": "lb",
      "case_price": 39.9,
+     "pack_known": true
+    },
+    {
+     "vendor": "Farmstand",
+     "pack": "10 lbs (3-4ct)",
+     "per": 2.19,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 10.0,
+     "pack_unit": "lb",
+     "case_price": 21.9,
      "pack_known": true
     }
    ]
@@ -3542,29 +3887,29 @@
    "farm_priced": false,
    "offers": [
     {
-     "vendor": "PSFH",
-     "pack": "40 lb",
-     "per": 0.99,
-     "per_unit": "lb",
-     "source": "hub_catalog",
-     "last_seen": "2026-12-20",
-     "freshness": "LIVE",
-     "pack_qty": 40.0,
-     "pack_unit": "lb",
-     "case_price": 39.6,
-     "pack_known": true
-    },
-    {
      "vendor": "Farmstand",
      "pack": "45 lb case",
      "per": 1.01,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 45.0,
      "pack_unit": "lb",
      "case_price": 45.45,
+     "pack_known": true
+    },
+    {
+     "vendor": "PSFH",
+     "pack": "45lb",
+     "per": 1.03,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 45.0,
+     "pack_unit": "lb",
+     "case_price": 46.35,
      "pack_known": true
     },
     {
@@ -3574,7 +3919,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-17",
-     "freshness": "DATED(10)",
+     "freshness": "DATED(11)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -3594,7 +3939,7 @@
      "per": 2.46,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 10.0,
      "pack_unit": "lb",
@@ -3608,7 +3953,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-17",
-     "freshness": "DATED(10)",
+     "freshness": "DATED(11)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -3628,7 +3973,7 @@
      "per": 1.01,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 45.0,
      "pack_unit": "lb",
@@ -3641,7 +3986,7 @@
      "per": 1.06,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 40.0,
      "pack_unit": "lb",
@@ -3655,7 +4000,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-17",
-     "freshness": "DATED(10)",
+     "freshness": "DATED(11)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -3675,7 +4020,7 @@
      "per": 1.06,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 30.0,
      "pack_unit": "lb",
@@ -3684,16 +4029,30 @@
     },
     {
      "vendor": "Farmstand",
-     "pack": "10 lbs",
+     "pack": "35 lb case",
      "per": 1.3,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
-     "pack_qty": 10.0,
+     "pack_qty": 35.0,
      "pack_unit": "lb",
-     "case_price": 13.0,
+     "case_price": 45.5,
      "pack_known": true
+    },
+    {
+     "vendor": "Farmstand",
+     "pack": "5 ct case (~15lbs)",
+     "per": 2.17,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "ct",
+     "case_price": null,
+     "pack_known": true,
+     "pack_note": "weight-per-ct unknown"
     },
     {
      "vendor": "Franks",
@@ -3702,7 +4061,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-17",
-     "freshness": "DATED(10)",
+     "freshness": "DATED(11)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -3713,20 +4072,20 @@
   "Carrots (Nantes)": {
    "display": "Carrots (Nantes)",
    "category": "vegetable",
-   "canonical_unit": "lb",
+   "canonical_unit": "each",
    "farm_priced": false,
    "offers": [
     {
      "vendor": "PSFH",
-     "pack": "25 lb",
-     "per": 2.38,
-     "per_unit": "lb",
+     "pack": "24 ct",
+     "per": 2.48,
+     "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
-     "pack_qty": 25.0,
-     "pack_unit": "lb",
-     "case_price": 59.5,
+     "pack_qty": 24.0,
+     "pack_unit": "ct",
+     "case_price": 59.52,
      "pack_known": true
     },
     {
@@ -3778,7 +4137,7 @@
      "per": 3.9,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 6.0,
      "pack_unit": "bu",
@@ -3800,6 +4159,48 @@
     }
    ]
   },
+  "Carrots, Baby, Rainbow, Bunched": {
+   "display": "Carrots, Baby, Rainbow, Bunched",
+   "category": "vegetable",
+   "canonical_unit": "each",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "6 bu",
+     "per": 3.9,
+     "per_unit": "each",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 6.0,
+     "pack_unit": "bu",
+     "case_price": 23.4,
+     "pack_known": true
+    }
+   ]
+  },
+  "Carrots, Bolero": {
+   "display": "Carrots, Bolero",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "5 lb case",
+     "per": 5.23,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 26.15,
+     "pack_known": true
+    }
+   ]
+  },
   "Carrot, Orange": {
    "display": "Carrot, Orange",
    "category": "fruit",
@@ -3812,7 +4213,7 @@
      "per": 2.03,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 25.0,
      "pack_unit": "lb",
@@ -3833,7 +4234,7 @@
      "per": 3.12,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 10.0,
      "pack_unit": "lb",
@@ -3854,11 +4255,32 @@
      "per": 1.79,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
      "case_price": 8.95,
+     "pack_known": true
+    }
+   ]
+  },
+  "Carrots, Purple Juice": {
+   "display": "Carrots, Purple Juice",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "15 lb",
+     "per": 0.79,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 15.0,
+     "pack_unit": "lb",
+     "case_price": 11.85,
      "pack_known": true
     }
    ]
@@ -3875,24 +4297,11 @@
      "per": 2.36,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 25.0,
      "pack_unit": "lb",
      "case_price": 59.0,
-     "pack_known": true
-    },
-    {
-     "vendor": "PSFH",
-     "pack": "25 lb",
-     "per": 2.64,
-     "per_unit": "lb",
-     "source": "hub_catalog",
-     "last_seen": "2026-12-20",
-     "freshness": "LIVE",
-     "pack_qty": 25.0,
-     "pack_unit": "lb",
-     "case_price": 66.0,
      "pack_known": true
     }
    ]
@@ -3909,7 +4318,7 @@
      "per": 0.94,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 25.0,
      "pack_unit": "lb",
@@ -3918,23 +4327,57 @@
     }
    ]
   },
-  "Carrots, Seconds": {
-   "display": "Carrots, Seconds",
+  "Carrots, Yellow": {
+   "display": "Carrots, Yellow",
    "category": "vegetable",
    "canonical_unit": "lb",
    "farm_priced": false,
    "offers": [
     {
-     "vendor": "PSFH",
-     "pack": "25 lb",
-     "per": 0.9,
+     "vendor": "Farmstand",
+     "pack": "5 lbs",
+     "per": 4.3,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 21.5,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": "25#SK",
+     "per": 1.06,
+     "per_unit": "lb",
+     "source": "invoice",
+     "last_seen": "2026-04-20",
+     "freshness": "STALE",
      "pack_qty": 25.0,
      "pack_unit": "lb",
-     "case_price": 22.5,
+     "case_price": 26.5,
+     "pack_known": true
+    }
+   ]
+  },
+  "Castelfranco Radicchio (Local Roots)": {
+   "display": "Castelfranco Radicchio (Local Roots)",
+   "category": "vegetable",
+   "canonical_unit": "each",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "12 ct",
+     "per": 2.64,
+     "per_unit": "each",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 12.0,
+     "pack_unit": "ct",
+     "case_price": 31.68,
      "pack_known": true
     }
    ]
@@ -3951,7 +4394,7 @@
      "per": 2.6,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 10.0,
      "pack_unit": "lb",
@@ -3964,7 +4407,7 @@
      "per": 2.64,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 10.0,
      "pack_unit": "lb",
@@ -3998,7 +4441,7 @@
      "per": 4.55,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 10.0,
      "pack_unit": "lb",
@@ -4011,7 +4454,7 @@
      "per": 5.02,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 10.0,
      "pack_unit": "lb",
@@ -4045,7 +4488,7 @@
      "per": 1.66,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 25.0,
      "pack_unit": "lb",
@@ -4058,45 +4501,11 @@
      "per": 1.69,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 25.0,
      "pack_unit": "lb",
      "case_price": 42.25,
-     "pack_known": true
-    }
-   ]
-  },
-  "Celery": {
-   "display": "Celery",
-   "category": "vegetable",
-   "canonical_unit": "each",
-   "farm_priced": false,
-   "offers": [
-    {
-     "vendor": "Farmstand",
-     "pack": "12 bu",
-     "per": 3.91,
-     "per_unit": "each",
-     "source": "hub_catalog",
-     "last_seen": "2026-12-20",
-     "freshness": "LIVE",
-     "pack_qty": 12.0,
-     "pack_unit": "bu",
-     "case_price": 46.92,
-     "pack_known": true
-    },
-    {
-     "vendor": "Franks",
-     "pack": null,
-     "per": 2.25,
-     "per_unit": "each",
-     "source": "invoice",
-     "last_seen": "2026-12-16",
-     "freshness": "DATED(11)",
-     "pack_qty": null,
-     "pack_unit": null,
-     "case_price": null,
      "pack_known": true
     }
    ]
@@ -4113,7 +4522,7 @@
      "per": 2.6,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 24.0,
      "pack_unit": "bu",
@@ -4134,7 +4543,7 @@
      "per": 2.66,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 12.0,
      "pack_unit": "bu",
@@ -4155,7 +4564,7 @@
      "per": 2.66,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 12.0,
      "pack_unit": "ct",
@@ -4164,24 +4573,77 @@
     }
    ]
   },
-  "Chicory Mix": {
-   "display": "Chicory Mix",
+  "Chicory, Sugarloaf": {
+   "display": "Chicory, Sugarloaf",
    "category": "vegetable",
    "canonical_unit": "lb",
    "farm_priced": false,
    "offers": [
     {
-     "vendor": "Farmstand",
-     "pack": "1 lb",
-     "per": 18.2,
+     "vendor": "PSFH",
+     "pack": "10 lb",
+     "per": 3.3,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
-     "pack_qty": 1.0,
+     "pack_qty": 10.0,
      "pack_unit": "lb",
-     "case_price": 18.2,
+     "case_price": 33.0,
      "pack_known": true
+    }
+   ]
+  },
+  "Collard Greens (Local Roots)": {
+   "display": "Collard Greens (Local Roots)",
+   "category": "vegetable",
+   "canonical_unit": "each",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "24 ct",
+     "per": 2.2,
+     "per_unit": "each",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 24.0,
+     "pack_unit": "ct",
+     "case_price": 52.8,
+     "pack_known": true
+    },
+    {
+     "vendor": "Farmstand",
+     "pack": "3 ct",
+     "per": 2.98,
+     "per_unit": "each",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 3.0,
+     "pack_unit": "ct",
+     "case_price": 8.94,
+     "pack_known": true
+    },
+    {
+     "vendor": "Local Roots",
+     "pack": "12 bu",
+     "per": 3.5,
+     "per_unit": "bu",
+     "source": "fresh_sheet",
+     "last_seen": "2026-10-17",
+     "freshness": "STALE",
+     "pack_qty": 12.0,
+     "pack_unit": "bu",
+     "case_price": 39.0,
+     "pack_known": true,
+     "sku": "Collard Greens",
+     "sheet": "Local Roots fresh sheet 10/17 (delivery 2026-10-21)",
+     "sheet_line": "Collard Greens - $3.50/bunch; 12 for $39",
+     "tiers": [
+      "12 for $39"
+     ]
     }
    ]
   },
@@ -4197,7 +4659,7 @@
      "per": 10.5,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 1.0,
      "pack_unit": "lb",
@@ -4211,7 +4673,7 @@
      "per_unit": "bag_12oz",
      "source": "invoice",
      "last_seen": "2026-12-12",
-     "freshness": "DATED(15)",
+     "freshness": "DATED(16)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -4231,7 +4693,7 @@
      "per": 2.27,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 12.0,
      "pack_unit": "bu",
@@ -4252,7 +4714,7 @@
      "per": 1.14,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 35.0,
      "pack_unit": "lb",
@@ -4265,13 +4727,76 @@
      "per": 1.43,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 15.0,
      "pack_unit": "lb",
      "case_price": 21.45,
      "pack_known": true,
      "pack_approx": true
+    }
+   ]
+  },
+  "Dried Beans, Black Turtle": {
+   "display": "Dried Beans, Black Turtle",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "1 lb",
+     "per": 11.5,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 1.0,
+     "pack_unit": "lb",
+     "case_price": 11.5,
+     "pack_known": true
+    }
+   ]
+  },
+  "Dried Beans, Red": {
+   "display": "Dried Beans, Red",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "2 lbs",
+     "per": 6.97,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 2.0,
+     "pack_unit": "lb",
+     "case_price": 13.94,
+     "pack_known": true
+    }
+   ]
+  },
+  "Dried Beans, Tiger Eye": {
+   "display": "Dried Beans, Tiger Eye",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "1 lb",
+     "per": 11.5,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 1.0,
+     "pack_unit": "lb",
+     "case_price": 11.5,
+     "pack_known": true
     }
    ]
   },
@@ -4287,7 +4812,7 @@
      "per": 254.93,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 0.75,
      "pack_unit": "oz",
@@ -4308,7 +4833,7 @@
      "per": 2.98,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 1,
      "pack_unit": "each",
@@ -4329,7 +4854,7 @@
      "per": 2.77,
      "per_unit": "each",
      "source": "invoice",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": "case",
@@ -4350,7 +4875,7 @@
      "per": 208.0,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 1.0,
      "pack_unit": "oz",
@@ -4368,14 +4893,14 @@
     {
      "vendor": "Farmstand",
      "pack": "6 ct",
-     "per": 5.2,
+     "per": 5.63,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 6.0,
      "pack_unit": "ct",
-     "case_price": 31.2,
+     "case_price": 33.78,
      "pack_known": true
     },
     {
@@ -4399,6 +4924,216 @@
     }
    ]
   },
+  "Fennel (Local Roots)": {
+   "display": "Fennel (Local Roots)",
+   "category": "vegetable",
+   "canonical_unit": "each",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "12 ct",
+     "per": 2.75,
+     "per_unit": "each",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 12.0,
+     "pack_unit": "ct",
+     "case_price": 33.0,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": 2.95,
+     "per_unit": "each",
+     "source": "invoice",
+     "last_seen": "2026-12-14",
+     "freshness": "DATED(14)",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    },
+    {
+     "vendor": "Merlino",
+     "pack": "EA",
+     "per": 45.0,
+     "per_unit": "each",
+     "source": "invoice",
+     "last_seen": "2026-12-10",
+     "freshness": "DATED(18)",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    },
+    {
+     "vendor": "Local Roots",
+     "pack": "10 lb case",
+     "per": 4.25,
+     "per_unit": "lb",
+     "source": "fresh_sheet",
+     "last_seen": "2026-10-17",
+     "freshness": "STALE",
+     "pack_qty": 10.0,
+     "pack_unit": "lb",
+     "case_price": 40.0,
+     "pack_known": true,
+     "sku": "Fennel",
+     "sheet": "Local Roots fresh sheet 10/17 (delivery 2026-10-21)",
+     "sheet_line": "Fennel - $4.25/lb; 10# case for $40",
+     "tiers": [
+      "10# case for $40"
+     ]
+    }
+   ]
+  },
+  "Frozen Tayberries": {
+   "display": "Frozen Tayberries",
+   "category": "uncategorized",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "16 lb case",
+     "per": 6.68,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 16.0,
+     "pack_unit": "lb",
+     "case_price": 106.88,
+     "pack_known": true
+    }
+   ]
+  },
+  "Garleeks, Bunched": {
+   "display": "Garleeks, Bunched",
+   "category": "vegetable",
+   "canonical_unit": "each",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "3 bu",
+     "per": 7.5,
+     "per_unit": "each",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 3.0,
+     "pack_unit": "bu",
+     "case_price": 22.5,
+     "pack_known": true
+    }
+   ]
+  },
+  "Garlic, Armenian": {
+   "display": "Garlic, Armenian",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "1 pound",
+     "per": 19.5,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 1.0,
+     "pack_unit": "lb",
+     "case_price": 19.5,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": null,
+     "per_unit": "lb",
+     "source": "catalog",
+     "last_seen": null,
+     "freshness": "",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Garlic, Italian Red": {
+   "display": "Garlic, Italian Red",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "1 lb",
+     "per": 16.5,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 1.0,
+     "pack_unit": "lb",
+     "case_price": 16.5,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": null,
+     "per_unit": "lb",
+     "source": "catalog",
+     "last_seen": null,
+     "freshness": "",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Garlic, Nootka Rose": {
+   "display": "Garlic, Nootka Rose",
+   "category": "edible_flower",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "1 lb",
+     "per": 16.5,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 1.0,
+     "pack_unit": "lb",
+     "case_price": 16.5,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": null,
+     "per_unit": "lb",
+     "source": "catalog",
+     "last_seen": null,
+     "freshness": "",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
   "Garlic, Softneck": {
    "display": "Garlic, Softneck",
    "category": "vegetable",
@@ -4411,7 +5146,7 @@
      "per": 15.5,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 1.0,
      "pack_unit": "lb",
@@ -4445,7 +5180,7 @@
      "per": 4.47,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 2.0,
      "pack_unit": "lb",
@@ -4463,14 +5198,14 @@
     {
      "vendor": "Farmstand",
      "pack": "5 lbs",
-     "per": 2.5,
+     "per": 2.59,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
-     "case_price": 12.5,
+     "case_price": 12.95,
      "pack_known": true
     },
     {
@@ -4480,7 +5215,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-07",
-     "freshness": "DATED(20)",
+     "freshness": "DATED(21)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -4500,11 +5235,24 @@
      "per": 2.59,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
      "case_price": 12.95,
+     "pack_known": true
+    },
+    {
+     "vendor": "PSFH",
+     "pack": "10 lb bag",
+     "per": 2.64,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 10.0,
+     "pack_unit": "lb",
+     "case_price": 26.4,
      "pack_known": true
     },
     {
@@ -4540,7 +5288,7 @@
      "per": 2.65,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 2.0,
      "pack_unit": "bu",
@@ -4555,7 +5303,7 @@
      "per_unit": "jar",
      "source": "invoice",
      "last_seen": "2026-12-11",
-     "freshness": "DATED(16)",
+     "freshness": "DATED(17)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -4575,7 +5323,7 @@
      "per": 2.77,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 20.0,
      "pack_unit": "lb",
@@ -4596,11 +5344,32 @@
      "per": 2.42,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 12.0,
      "pack_unit": "ct",
      "case_price": 29.04,
+     "pack_known": true
+    }
+   ]
+  },
+  "Greens, Mustard, Frizzy Joe": {
+   "display": "Greens, Mustard, Frizzy Joe",
+   "category": "uncategorized",
+   "canonical_unit": "each",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "12 ct",
+     "per": 3.57,
+     "per_unit": "each",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 12.0,
+     "pack_unit": "ct",
+     "case_price": 42.84,
      "pack_known": true
     }
    ]
@@ -4617,7 +5386,7 @@
      "per": 6.5,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 2.0,
      "pack_unit": "lb",
@@ -4638,12 +5407,34 @@
      "per": 1.3,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 12.0,
      "pack_unit": "ct",
      "case_price": 15.6,
      "pack_known": true
+    }
+   ]
+  },
+  "Honeynut Squash": {
+   "display": "Honeynut Squash",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "~5 lbs",
+     "per": 2.3,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 11.5,
+     "pack_known": true,
+     "pack_approx": true
     }
    ]
   },
@@ -4659,7 +5450,7 @@
      "per": 1.14,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 35.0,
      "pack_unit": "lb",
@@ -4676,15 +5467,15 @@
    "offers": [
     {
      "vendor": "Farmstand",
-     "pack": "24 bu case",
-     "per": 1.62,
+     "pack": "12 ct case",
+     "per": 3.91,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
-     "pack_qty": 24.0,
-     "pack_unit": "bu",
-     "case_price": 38.88,
+     "pack_qty": 12.0,
+     "pack_unit": "ct",
+     "case_price": 46.92,
      "pack_known": true
     },
     {
@@ -4694,7 +5485,7 @@
      "per_unit": "CS",
      "source": "invoice",
      "last_seen": "2026-12-10",
-     "freshness": "DATED(17)",
+     "freshness": "DATED(18)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -4731,14 +5522,14 @@
     {
      "vendor": "PSFH",
      "pack": "24 ct",
-     "per": 1.54,
+     "per": 1.65,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 24.0,
      "pack_unit": "ct",
-     "case_price": 36.96,
+     "case_price": 39.6,
      "pack_known": true
     },
     {
@@ -4748,7 +5539,7 @@
      "per_unit": "CS",
      "source": "invoice",
      "last_seen": "2026-12-10",
-     "freshness": "DATED(17)",
+     "freshness": "DATED(18)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -4763,29 +5554,29 @@
    "farm_priced": false,
    "offers": [
     {
-     "vendor": "Farmstand",
-     "pack": "24 bu case",
-     "per": 1.62,
-     "per_unit": "each",
-     "source": "hub_catalog",
-     "last_seen": "2026-12-20",
-     "freshness": "LIVE",
-     "pack_qty": 24.0,
-     "pack_unit": "bu",
-     "case_price": 38.88,
-     "pack_known": true
-    },
-    {
      "vendor": "PSFH",
      "pack": "24 ct",
      "per": 1.65,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 24.0,
      "pack_unit": "ct",
      "case_price": 39.6,
+     "pack_known": true
+    },
+    {
+     "vendor": "Farmstand",
+     "pack": "12 bu",
+     "per": 2.38,
+     "per_unit": "each",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 12.0,
+     "pack_unit": "bu",
+     "case_price": 28.56,
      "pack_known": true
     },
     {
@@ -4795,7 +5586,7 @@
      "per_unit": "CS",
      "source": "invoice",
      "last_seen": "2026-12-10",
-     "freshness": "DATED(17)",
+     "freshness": "DATED(18)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -4811,15 +5602,15 @@
    "offers": [
     {
      "vendor": "Farmstand",
-     "pack": "6 bunch case",
+     "pack": "3 bu",
      "per": 3.9,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
-     "pack_qty": 6.0,
+     "pack_qty": 3.0,
      "pack_unit": "bu",
-     "case_price": 23.4,
+     "case_price": 11.7,
      "pack_known": true
     },
     {
@@ -4829,7 +5620,7 @@
      "per_unit": "CS",
      "source": "invoice",
      "last_seen": "2026-12-10",
-     "freshness": "DATED(17)",
+     "freshness": "DATED(18)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -4837,23 +5628,23 @@
     }
    ]
   },
-  "Kale, White Russian": {
-   "display": "Kale, White Russian",
+  "Kale, Winterbor": {
+   "display": "Kale, Winterbor",
    "category": "vegetable",
    "canonical_unit": "each",
    "farm_priced": false,
    "offers": [
     {
      "vendor": "Farmstand",
-     "pack": "6 bu case",
+     "pack": "3 bunches",
      "per": 3.9,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
-     "pack_qty": 6.0,
+     "pack_qty": 3.0,
      "pack_unit": "bu",
-     "case_price": 23.4,
+     "case_price": 11.7,
      "pack_known": true
     },
     {
@@ -4863,10 +5654,31 @@
      "per_unit": "CS",
      "source": "invoice",
      "last_seen": "2026-12-10",
-     "freshness": "DATED(17)",
+     "freshness": "DATED(18)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Kiwis": {
+   "display": "Kiwis",
+   "category": "fruit",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "3 lbs",
+     "per": 6.17,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 3.0,
+     "pack_unit": "lb",
+     "case_price": 18.51,
      "pack_known": true
     }
    ]
@@ -4883,7 +5695,7 @@
      "per": 1.74,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 25.0,
      "pack_unit": "lb",
@@ -4923,7 +5735,7 @@
      "per": 1.8,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 25.0,
      "pack_unit": "lb",
@@ -4936,7 +5748,7 @@
      "per": 2.19,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -4957,7 +5769,7 @@
      "per": 1.58,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 20.0,
      "pack_unit": "lb",
@@ -4970,7 +5782,7 @@
      "per": 1.95,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 20.0,
      "pack_unit": "lb",
@@ -5004,7 +5816,7 @@
      "per": 2.2,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 12.0,
      "pack_unit": "ct",
@@ -5038,7 +5850,7 @@
      "per": 3.19,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -5072,7 +5884,7 @@
      "per": 2.6,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 6.0,
      "pack_unit": "bu",
@@ -5093,7 +5905,7 @@
      "per": 0.52,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 25.0,
      "pack_unit": "ct",
@@ -5111,14 +5923,14 @@
     {
      "vendor": "Farmstand",
      "pack": "5 lbs",
-     "per": 3.59,
+     "per": 3.39,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
-     "case_price": 17.95,
+     "case_price": 16.95,
      "pack_known": true
     },
     {
@@ -5127,7 +5939,7 @@
      "per": 4.11,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 1,
      "pack_unit": "lb",
@@ -5136,36 +5948,112 @@
     }
    ]
   },
-  "Lemongrass": {
-   "display": "Lemongrass",
-   "category": "herb",
+  "Lemons, Pink Variegated": {
+   "display": "Lemons, Pink Variegated",
+   "category": "fruit",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "2 lbs",
+     "per": 7.97,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 2.0,
+     "pack_unit": "lb",
+     "case_price": 15.94,
+     "pack_known": true
+    }
+   ]
+  },
+  "Lettuce, Romaine": {
+   "display": "Lettuce, Romaine",
+   "category": "vegetable",
+   "canonical_unit": "each",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "24 ct case",
+     "per": 2.66,
+     "per_unit": "each",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 24.0,
+     "pack_unit": "ct",
+     "case_price": 63.84,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": 25.5,
+     "per_unit": "CS",
+     "source": "invoice",
+     "last_seen": "2026-11-16",
+     "freshness": "STALE",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Maitake Mushrooms": {
+   "display": "Maitake Mushrooms",
+   "category": "mushroom",
    "canonical_unit": "lb",
    "farm_priced": false,
    "offers": [
     {
      "vendor": "Farmstand",
      "pack": "1 lb",
-     "per": 19.95,
+     "per": 13.77,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 1.0,
      "pack_unit": "lb",
-     "case_price": 19.95,
+     "case_price": 13.77,
      "pack_known": true
     },
     {
-     "vendor": "PSFH",
-     "pack": "1 lb West Indian",
-     "per": 26.4,
+     "vendor": "Franks",
+     "pack": null,
+     "per": 14.19,
+     "per_unit": "lb",
+     "source": "invoice",
+     "last_seen": "2026-06-19",
+     "freshness": "STALE",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Mandarins, Clementine": {
+   "display": "Mandarins, Clementine",
+   "category": "fruit",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "5 lbs",
+     "per": 3.39,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
-     "pack_qty": 1.0,
+     "pack_qty": 5.0,
      "pack_unit": "lb",
-     "case_price": 26.4,
+     "case_price": 16.95,
      "pack_known": true
     }
    ]
@@ -5182,11 +6070,32 @@
      "per": 29.04,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 8.0,
      "pack_unit": "pkg",
      "case_price": 29.04,
+     "pack_known": true
+    }
+   ]
+  },
+  "Microgreens - Pea Shoot": {
+   "display": "Microgreens - Pea Shoot",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "8 / 2 ounce units",
+     "per": 22.44,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 8.0,
+     "pack_unit": "pkg",
+     "case_price": 22.44,
      "pack_known": true
     }
    ]
@@ -5203,7 +6112,7 @@
      "per": 27.06,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 8.0,
      "pack_unit": "pkg",
@@ -5220,14 +6129,14 @@
    "offers": [
     {
      "vendor": "PSFH",
-     "pack": "8/ 2 oz",
+     "pack": "1 Pound Bag",
      "per": 27.06,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
-     "pack_qty": 8.0,
-     "pack_unit": "pkg",
+     "pack_qty": 1.0,
+     "pack_unit": "lb",
      "case_price": 27.06,
      "pack_known": true
     }
@@ -5245,7 +6154,7 @@
      "per": 27.06,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 8.0,
      "pack_unit": "pkg",
@@ -5266,7 +6175,7 @@
      "per": 22.44,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 8.0,
      "pack_unit": "pkg",
@@ -5287,7 +6196,7 @@
      "per": 3.65,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 3.0,
      "pack_unit": "bu",
@@ -5327,7 +6236,7 @@
      "per": 6.6,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -5348,7 +6257,7 @@
      "per": 7.92,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -5369,7 +6278,7 @@
      "per": 12.25,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 1.0,
      "pack_unit": "lb",
@@ -5390,7 +6299,7 @@
      "per": 7.26,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -5403,7 +6312,7 @@
      "per": 11.18,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 1.0,
      "pack_unit": "lb",
@@ -5424,7 +6333,7 @@
      "per": 8.71,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -5437,7 +6346,7 @@
      "per": 12.61,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -5471,7 +6380,7 @@
      "per": 11.97,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 12.0,
      "pack_unit": "pkg",
@@ -5492,7 +6401,7 @@
      "per": 9.24,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -5505,7 +6414,7 @@
      "per": 13.0,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 1.0,
      "pack_unit": "lb",
@@ -5526,7 +6435,7 @@
      "per": 9.24,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -5547,7 +6456,7 @@
      "per": 6.95,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 1.0,
      "pack_unit": "lb",
@@ -5568,7 +6477,7 @@
      "per": 14.95,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 1.0,
      "pack_unit": "lb",
@@ -5589,7 +6498,7 @@
      "per": 16.89,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 1.0,
      "pack_unit": "lb",
@@ -5610,7 +6519,7 @@
      "per": 11.69,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 1.0,
      "pack_unit": "lb",
@@ -5631,7 +6540,7 @@
      "per": 11.97,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 12.0,
      "pack_unit": "pkg",
@@ -5652,7 +6561,7 @@
      "per": 6.5,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -5673,7 +6582,7 @@
      "per": 11.97,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 12.0,
      "pack_unit": "pkg",
@@ -5694,7 +6603,7 @@
      "per": 11.7,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 1.0,
      "pack_unit": "lb",
@@ -5715,7 +6624,7 @@
      "per": 11.97,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 12.0,
      "pack_unit": "pkg",
@@ -5736,7 +6645,7 @@
      "per": 7.26,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -5749,7 +6658,7 @@
      "per": 11.59,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -5770,7 +6679,7 @@
      "per": 3.57,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 12.0,
      "pack_unit": "ct",
@@ -5791,65 +6700,12 @@
      "per": 3.57,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 12.0,
      "pack_unit": "ct",
      "case_price": 42.84,
      "pack_known": true
-    }
-   ]
-  },
-  "Onions, Green Bunching (Scallions)": {
-   "display": "Onions, Green Bunching (Scallions)",
-   "category": "vegetable",
-   "canonical_unit": "each",
-   "farm_priced": false,
-   "offers": [
-    {
-     "vendor": "Farmstand",
-     "pack": "3 bu",
-     "per": 4.33,
-     "per_unit": "each",
-     "source": "hub_catalog",
-     "last_seen": "2026-12-20",
-     "freshness": "LIVE",
-     "pack_qty": 3.0,
-     "pack_unit": "bu",
-     "case_price": 12.99,
-     "pack_known": true
-    },
-    {
-     "vendor": "Franks",
-     "pack": null,
-     "per": null,
-     "per_unit": "lb",
-     "source": "catalog",
-     "last_seen": null,
-     "freshness": "",
-     "pack_qty": null,
-     "pack_unit": null,
-     "case_price": null,
-     "pack_known": true
-    },
-    {
-     "vendor": "Local Roots",
-     "pack": "12 bu",
-     "per": 3.5,
-     "per_unit": "bu",
-     "source": "fresh_sheet",
-     "last_seen": "2026-10-17",
-     "freshness": "STALE",
-     "pack_qty": 12.0,
-     "pack_unit": "bu",
-     "case_price": 39.0,
-     "pack_known": true,
-     "sku": "Green Onions",
-     "sheet": "Local Roots fresh sheet 10/17 (delivery 2026-10-21)",
-     "sheet_line": "Green Onions - $3.50/bunch; 12 for $39",
-     "tiers": [
-      "12 for $39"
-     ]
     }
    ]
   },
@@ -5865,7 +6721,7 @@
      "per": 1.39,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -5879,7 +6735,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-04",
-     "freshness": "DATED(23)",
+     "freshness": "DATED(24)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -5916,7 +6772,7 @@
      "per": 2.6,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -5930,7 +6786,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-04",
-     "freshness": "DATED(23)",
+     "freshness": "DATED(24)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -5950,7 +6806,7 @@
      "per": 1.3,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -5964,7 +6820,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-04",
-     "freshness": "DATED(23)",
+     "freshness": "DATED(24)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -6001,7 +6857,7 @@
      "per": 2.9,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -6035,7 +6891,7 @@
      "per": 1.39,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -6049,7 +6905,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-04",
-     "freshness": "DATED(23)",
+     "freshness": "DATED(24)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -6069,7 +6925,7 @@
      "per": 1.3,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -6082,7 +6938,7 @@
      "per": 1.65,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 40.0,
      "pack_unit": "lb",
@@ -6096,7 +6952,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-04",
-     "freshness": "DATED(23)",
+     "freshness": "DATED(24)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -6104,23 +6960,125 @@
     }
    ]
   },
-  "Oregano, Oaxacan": {
-   "display": "Oregano, Oaxacan",
-   "category": "herb",
-   "canonical_unit": "each",
+  "Oranges, Navel": {
+   "display": "Oranges, Navel",
+   "category": "fruit",
+   "canonical_unit": "lb",
    "farm_priced": false,
    "offers": [
     {
      "vendor": "Farmstand",
-     "pack": "3 bu",
-     "per": 4.33,
-     "per_unit": "each",
+     "pack": "5 lbs",
+     "per": 2.19,
+     "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
-     "pack_qty": 3.0,
-     "pack_unit": "bu",
-     "case_price": 12.99,
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 10.95,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": "72CT CS",
+     "per": 0.56,
+     "per_unit": "each",
+     "source": "invoice",
+     "last_seen": "2026-04-20",
+     "freshness": "STALE",
+     "pack_qty": 72.0,
+     "pack_unit": "ct",
+     "case_price": 40.32,
+     "pack_known": true
+    }
+   ]
+  },
+  "Oranges, Navel, Cara Cara": {
+   "display": "Oranges, Navel, Cara Cara",
+   "category": "fruit",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "5 lbs",
+     "per": 2.99,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 14.95,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": "72CT CS",
+     "per": 0.56,
+     "per_unit": "each",
+     "source": "invoice",
+     "last_seen": "2026-04-20",
+     "freshness": "STALE",
+     "pack_qty": 72.0,
+     "pack_unit": "ct",
+     "case_price": 40.32,
+     "pack_known": true
+    }
+   ]
+  },
+  "Oranges, Navel, Lou Lou": {
+   "display": "Oranges, Navel, Lou Lou",
+   "category": "fruit",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "5 lbs",
+     "per": 2.79,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 13.95,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": "72CT CS",
+     "per": 0.56,
+     "per_unit": "each",
+     "source": "invoice",
+     "last_seen": "2026-04-20",
+     "freshness": "STALE",
+     "pack_qty": 72.0,
+     "pack_unit": "ct",
+     "case_price": 40.32,
+     "pack_known": true
+    }
+   ]
+  },
+  "Oregano, Greek": {
+   "display": "Oregano, Greek",
+   "category": "herb",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "1 lb",
+     "per": 18.2,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 1.0,
+     "pack_unit": "lb",
+     "case_price": 18.2,
      "pack_known": true
     },
     {
@@ -6130,7 +7088,41 @@
      "per_unit": "1/4#",
      "source": "invoice",
      "last_seen": "2026-12-12",
-     "freshness": "DATED(15)",
+     "freshness": "DATED(16)",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Parsley, Curly": {
+   "display": "Parsley, Curly",
+   "category": "herb",
+   "canonical_unit": "each",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "30 bunches",
+     "per": 1.72,
+     "per_unit": "each",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 30.0,
+     "pack_unit": "bu",
+     "case_price": 51.6,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": 1.25,
+     "per_unit": "bn",
+     "source": "invoice",
+     "last_seen": "2026-12-17",
+     "freshness": "DATED(11)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -6146,15 +7138,15 @@
    "offers": [
     {
      "vendor": "PSFH",
-     "pack": "30 ct",
-     "per": 1.58,
+     "pack": "30 ct.",
+     "per": 1.5,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 30.0,
      "pack_unit": "ct",
-     "case_price": 47.4,
+     "case_price": 45.0,
      "pack_known": true
     },
     {
@@ -6164,7 +7156,7 @@
      "per_unit": "bn",
      "source": "invoice",
      "last_seen": "2026-12-17",
-     "freshness": "DATED(10)",
+     "freshness": "DATED(11)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -6203,45 +7195,11 @@
      "per": 1.66,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 12.0,
      "pack_unit": "bu",
      "case_price": 19.92,
-     "pack_known": true
-    }
-   ]
-  },
-  "Parsley, Menuette": {
-   "display": "Parsley, Menuette",
-   "category": "herb",
-   "canonical_unit": "each",
-   "farm_priced": false,
-   "offers": [
-    {
-     "vendor": "Farmstand",
-     "pack": "6 bu",
-     "per": 2.6,
-     "per_unit": "each",
-     "source": "hub_catalog",
-     "last_seen": "2026-12-20",
-     "freshness": "LIVE",
-     "pack_qty": 6.0,
-     "pack_unit": "bu",
-     "case_price": 15.6,
-     "pack_known": true
-    },
-    {
-     "vendor": "Franks",
-     "pack": null,
-     "per": 1.25,
-     "per_unit": "bn",
-     "source": "invoice",
-     "last_seen": "2026-12-17",
-     "freshness": "DATED(10)",
-     "pack_qty": null,
-     "pack_unit": null,
-     "case_price": null,
      "pack_known": true
     }
    ]
@@ -6258,7 +7216,7 @@
      "per": 1.76,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 15.0,
      "pack_unit": "lb",
@@ -6268,14 +7226,14 @@
     {
      "vendor": "Farmstand",
      "pack": "5 lbs",
-     "per": 2.1,
+     "per": 3.5,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
-     "case_price": 10.5,
+     "case_price": 17.5,
      "pack_known": true
     }
    ]
@@ -6292,11 +7250,32 @@
      "per": 5.78,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 1,
      "pack_unit": "lb",
      "case_price": 5.78,
+     "pack_known": true
+    }
+   ]
+  },
+  "Pears, Concorde": {
+   "display": "Pears, Concorde",
+   "category": "fruit",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "2 lbs",
+     "per": 3.98,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 2.0,
+     "pack_unit": "lb",
+     "case_price": 7.96,
      "pack_known": true
     }
    ]
@@ -6310,14 +7289,14 @@
     {
      "vendor": "Farmstand",
      "pack": "5 lbs",
-     "per": 1.9,
+     "per": 2.35,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
-     "case_price": 9.5,
+     "case_price": 11.75,
      "pack_known": true
     }
    ]
@@ -6334,11 +7313,45 @@
      "per": 2.75,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 2.0,
      "pack_unit": "lb",
      "case_price": 5.5,
+     "pack_known": true
+    }
+   ]
+  },
+  "Persimmons (Fuyu)": {
+   "display": "Persimmons (Fuyu)",
+   "category": "fruit",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "5 lbs",
+     "per": 4.19,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 20.95,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": 28.5,
+     "per_unit": "cs",
+     "source": "invoice",
+     "last_seen": "2026-12-11",
+     "freshness": "DATED(17)",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
      "pack_known": true
     }
    ]
@@ -6350,12 +7363,25 @@
    "farm_priced": false,
    "offers": [
     {
+     "vendor": "Farmstand",
+     "pack": "5 lb",
+     "per": 3.12,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 15.6,
+     "pack_known": true
+    },
+    {
      "vendor": "PSFH",
      "pack": "5 lb",
      "per": 3.96,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -6376,7 +7402,7 @@
      "per": 8.67,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 1,
      "pack_unit": "each",
@@ -6385,23 +7411,91 @@
     }
    ]
   },
-  "Potatoes, All Blue": {
-   "display": "Potatoes, All Blue",
+  "Potatoes, Amarosa Fingerling": {
+   "display": "Potatoes, Amarosa Fingerling",
    "category": "vegetable",
    "canonical_unit": "lb",
    "farm_priced": false,
    "offers": [
     {
-     "vendor": "Farmstand",
-     "pack": "5 lbs",
-     "per": 2.79,
+     "vendor": "PSFH",
+     "pack": "20 lb",
+     "per": 2.31,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 20.0,
+     "pack_unit": "lb",
+     "case_price": 46.2,
+     "pack_known": true
+    },
+    {
+     "vendor": "Farmstand",
+     "pack": "5 lb case",
+     "per": 2.7,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
-     "case_price": 13.95,
+     "case_price": 13.5,
+     "pack_known": true
+    }
+   ]
+  },
+  "Potatoes, Austrian Crescent Fingerling": {
+   "display": "Potatoes, Austrian Crescent Fingerling",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "20 lb",
+     "per": 2.31,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 20.0,
+     "pack_unit": "lb",
+     "case_price": 46.2,
+     "pack_known": true
+    },
+    {
+     "vendor": "Farmstand",
+     "pack": "5 lbs",
+     "per": 2.7,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 13.5,
+     "pack_known": true
+    }
+   ]
+  },
+  "Potatoes, Fingerling, Pinto": {
+   "display": "Potatoes, Fingerling, Pinto",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "20 lb",
+     "per": 2.31,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 20.0,
+     "pack_unit": "lb",
+     "case_price": 46.2,
      "pack_known": true
     }
    ]
@@ -6418,11 +7512,53 @@
      "per": 2.62,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 2.0,
      "pack_unit": "lb",
      "case_price": 5.24,
+     "pack_known": true
+    }
+   ]
+  },
+  "Potatoes, Kennebec": {
+   "display": "Potatoes, Kennebec",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "5 lbs",
+     "per": 2.79,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 13.95,
+     "pack_known": true
+    }
+   ]
+  },
+  "Potatoes, Masquerade": {
+   "display": "Potatoes, Masquerade",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "5 lbs",
+     "per": 2.79,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 13.95,
      "pack_known": true
     }
    ]
@@ -6439,7 +7575,7 @@
      "per": 3.1,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -6460,7 +7596,7 @@
      "per": 1.32,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 50.0,
      "pack_unit": "lb",
@@ -6473,7 +7609,7 @@
      "per": 2.79,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -6494,7 +7630,7 @@
      "per": 0.58,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 50.0,
      "pack_unit": "lb",
@@ -6507,7 +7643,7 @@
      "per": 0.74,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 50.0,
      "pack_unit": "lb",
@@ -6520,11 +7656,45 @@
      "per": 1.79,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
      "case_price": 8.95,
+     "pack_known": true
+    },
+    {
+     "vendor": "PSFH",
+     "pack": "10/ 5 lb #1",
+     "per": 5.28,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 2.0,
+     "pack_unit": "lb",
+     "case_price": 10.56,
+     "pack_known": true
+    }
+   ]
+  },
+  "Potatoes, Red Baker": {
+   "display": "Potatoes, Red Baker",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "50 lb",
+     "per": 1.0,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 50.0,
+     "pack_unit": "lb",
+     "case_price": 50.0,
      "pack_known": true
     }
    ]
@@ -6541,11 +7711,32 @@
      "per": 4.55,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 10.0,
      "pack_unit": "lb",
      "case_price": 45.5,
+     "pack_known": true
+    }
+   ]
+  },
+  "Potatoes, Red Norland": {
+   "display": "Potatoes, Red Norland",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "5 lbs",
+     "per": 3.93,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 19.65,
      "pack_known": true
     }
    ]
@@ -6562,7 +7753,7 @@
      "per": 0.4,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 50.0,
      "pack_unit": "lb",
@@ -6583,12 +7774,33 @@
      "per": 4.55,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 10.0,
      "pack_unit": "lb",
      "case_price": 45.5,
      "pack_known": true
+    }
+   ]
+  },
+  "Potatoes, Sweet #2": {
+   "display": "Potatoes, Sweet #2",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "Purple with white skin - 40 lbs",
+     "per": 1.45,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": false
     }
    ]
   },
@@ -6604,7 +7816,7 @@
      "per": 2.79,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -6625,7 +7837,7 @@
      "per": 1.0,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 50.0,
      "pack_unit": "lb",
@@ -6646,7 +7858,7 @@
      "per": 0.66,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 50.0,
      "pack_unit": "lb",
@@ -6659,7 +7871,7 @@
      "per": 0.74,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 50.0,
      "pack_unit": "lb",
@@ -6672,11 +7884,24 @@
      "per": 1.79,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
      "case_price": 8.95,
+     "pack_known": true
+    },
+    {
+     "vendor": "PSFH",
+     "pack": "10/ 5 lb #1",
+     "per": 6.34,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 2.0,
+     "pack_unit": "lb",
+     "case_price": 12.68,
      "pack_known": true
     }
    ]
@@ -6693,11 +7918,53 @@
      "per": 0.42,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 50.0,
      "pack_unit": "lb",
      "case_price": 21.0,
+     "pack_known": true
+    }
+   ]
+  },
+  "Pumpkin, Field Trip": {
+   "display": "Pumpkin, Field Trip",
+   "category": "uncategorized",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "45 lb box",
+     "per": 0.87,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 45.0,
+     "pack_unit": "lb",
+     "case_price": 39.15,
+     "pack_known": true
+    }
+   ]
+  },
+  "Puntarelle (Local Roots)": {
+   "display": "Puntarelle (Local Roots)",
+   "category": "uncategorized",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "10 lb",
+     "per": 3.7,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 10.0,
+     "pack_unit": "lb",
+     "case_price": 37.0,
      "pack_known": true
     }
    ]
@@ -6714,11 +7981,37 @@
      "per": 2.59,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
      "case_price": 12.95,
+     "pack_known": true
+    },
+    {
+     "vendor": "PSFH",
+     "pack": "10 lb",
+     "per": 2.64,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 10.0,
+     "pack_unit": "lb",
+     "case_price": 26.4,
+     "pack_known": true
+    },
+    {
+     "vendor": "PSFH",
+     "pack": "10 lb Bulk",
+     "per": 2.64,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 10.0,
+     "pack_unit": "lb",
+     "case_price": 26.4,
      "pack_known": true
     },
     {
@@ -6742,23 +8035,23 @@
     }
    ]
   },
-  "Purple Sprouting Broccoli": {
-   "display": "Purple Sprouting Broccoli",
+  "Radicchio": {
+   "display": "Radicchio",
    "category": "vegetable",
    "canonical_unit": "each",
    "farm_priced": false,
    "offers": [
     {
      "vendor": "PSFH",
-     "pack": "12 Bunch Case",
-     "per": 3.96,
+     "pack": "12 ct",
+     "per": 2.42,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 12.0,
-     "pack_unit": "bu",
-     "case_price": 47.52,
+     "pack_unit": "ct",
+     "case_price": 29.04,
      "pack_known": true
     }
    ]
@@ -6775,7 +8068,7 @@
      "per": 1.98,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 12.0,
      "pack_unit": "ct",
@@ -6787,20 +8080,41 @@
   "Radicchio, Chioggia, Red": {
    "display": "Radicchio, Chioggia, Red",
    "category": "vegetable",
-   "canonical_unit": "each",
+   "canonical_unit": "lb",
    "farm_priced": false,
    "offers": [
     {
      "vendor": "Farmstand",
-     "pack": "3 ct",
-     "per": 3.32,
-     "per_unit": "each",
+     "pack": "10 lb case",
+     "per": 3.38,
+     "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
-     "pack_qty": 3.0,
-     "pack_unit": "ct",
-     "case_price": 9.96,
+     "pack_qty": 10.0,
+     "pack_unit": "lb",
+     "case_price": 33.8,
+     "pack_known": true
+    }
+   ]
+  },
+  "Radicchio, Costarossa": {
+   "display": "Radicchio, Costarossa",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "10 lb",
+     "per": 4.88,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 10.0,
+     "pack_unit": "lb",
+     "case_price": 48.8,
      "pack_known": true
     }
    ]
@@ -6808,33 +8122,33 @@
   "Radicchio, Lusia": {
    "display": "Radicchio, Lusia",
    "category": "vegetable",
-   "canonical_unit": "each",
+   "canonical_unit": "lb",
    "farm_priced": false,
    "offers": [
-    {
-     "vendor": "Farmstand",
-     "pack": "3 ct",
-     "per": 2.25,
-     "per_unit": "each",
-     "source": "hub_catalog",
-     "last_seen": "2026-12-20",
-     "freshness": "LIVE",
-     "pack_qty": 3.0,
-     "pack_unit": "ct",
-     "case_price": 6.75,
-     "pack_known": true
-    },
     {
      "vendor": "PSFH",
      "pack": "12ct Case",
      "per": 2.64,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 12.0,
      "pack_unit": "ct",
      "case_price": 31.68,
+     "pack_known": true
+    },
+    {
+     "vendor": "Farmstand",
+     "pack": "2 lbs",
+     "per": 4.47,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 2.0,
+     "pack_unit": "lb",
+     "case_price": 8.94,
      "pack_known": true
     },
     {
@@ -6858,7 +8172,7 @@
   "Radicchio, Mixed (Sunnyside)": {
    "display": "Radicchio, Mixed (Sunnyside)",
    "category": "vegetable",
-   "canonical_unit": "lb",
+   "canonical_unit": "each",
    "farm_priced": false,
    "offers": [
     {
@@ -6867,24 +8181,53 @@
      "per": 2.64,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 12.0,
      "pack_unit": "ct",
      "case_price": 31.68,
      "pack_known": true
-    },
+    }
+   ]
+  },
+  "Radicchio, Rosalba": {
+   "display": "Radicchio, Rosalba",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
     {
-     "vendor": "Farmstand",
-     "pack": "5 lbs",
-     "per": 7.8,
+     "vendor": "PSFH",
+     "pack": "10 lb",
+     "per": 4.88,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 10.0,
+     "pack_unit": "lb",
+     "case_price": 48.8,
+     "pack_known": true
+    }
+   ]
+  },
+  "Radicchio, Tardivo": {
+   "display": "Radicchio, Tardivo",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "5 lb Case",
+     "per": 10.3,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
-     "case_price": 39.0,
+     "case_price": 51.5,
      "pack_known": true
     }
    ]
@@ -6901,7 +8244,7 @@
      "per": 2.64,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 12.0,
      "pack_unit": "ct",
@@ -6914,11 +8257,87 @@
      "per": 2.82,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 12.0,
      "pack_unit": "ct",
      "case_price": 33.84,
+     "pack_known": true
+    }
+   ]
+  },
+  "Radicchio, Variegated": {
+   "display": "Radicchio, Variegated",
+   "category": "vegetable",
+   "canonical_unit": "each",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "12 ct",
+     "per": 2.82,
+     "per_unit": "each",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 12.0,
+     "pack_unit": "ct",
+     "case_price": 33.84,
+     "pack_known": true
+    }
+   ]
+  },
+  "Radicchio, White Chioggia": {
+   "display": "Radicchio, White Chioggia",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "10 lb",
+     "per": 4.09,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 10.0,
+     "pack_unit": "lb",
+     "case_price": 40.9,
+     "pack_known": true
+    }
+   ]
+  },
+  "Radish, Black": {
+   "display": "Radish, Black",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "10 lb",
+     "per": 2.64,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 10.0,
+     "pack_unit": "lb",
+     "case_price": 26.4,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": null,
+     "per_unit": "lb",
+     "source": "catalog",
+     "last_seen": null,
+     "freshness": "",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
      "pack_known": true
     }
    ]
@@ -6935,7 +8354,7 @@
      "per": 2.99,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 10.0,
      "pack_unit": "lb",
@@ -6969,7 +8388,7 @@
      "per": 1.64,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 25.0,
      "pack_unit": "lb",
@@ -6982,11 +8401,92 @@
      "per": 4.55,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 1.0,
      "pack_unit": "lb",
      "case_price": 4.55,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": null,
+     "per_unit": "lb",
+     "source": "catalog",
+     "last_seen": null,
+     "freshness": "",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Radish, Daikon, Mixed": {
+   "display": "Radish, Daikon, Mixed",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "5 lbs",
+     "per": 2.59,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 12.95,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": null,
+     "per_unit": "lb",
+     "source": "catalog",
+     "last_seen": null,
+     "freshness": "",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Radish, Daikon, Pink": {
+   "display": "Radish, Daikon, Pink",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "10 lbs",
+     "per": 2.6,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 10.0,
+     "pack_unit": "lb",
+     "case_price": 26.0,
+     "pack_known": true
+    },
+    {
+     "vendor": "PSFH",
+     "pack": "10 lb",
+     "per": 3.3,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 10.0,
+     "pack_unit": "lb",
+     "case_price": 33.0,
      "pack_known": true
     },
     {
@@ -7016,11 +8516,45 @@
      "per": 1.56,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 25.0,
      "pack_unit": "lb",
      "case_price": 39.0,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": null,
+     "per_unit": "lb",
+     "source": "catalog",
+     "last_seen": null,
+     "freshness": "",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Radish, Daikon, White, Round": {
+   "display": "Radish, Daikon, White, Round",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "5 lb bag",
+     "per": 5.2,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 26.0,
      "pack_known": true
     },
     {
@@ -7050,7 +8584,7 @@
      "per": 2.6,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 10.0,
      "pack_unit": "lb",
@@ -7059,11 +8593,24 @@
     },
     {
      "vendor": "PSFH",
+     "pack": "10 lb",
+     "per": 2.64,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 10.0,
+     "pack_unit": "lb",
+     "case_price": 26.4,
+     "pack_known": true
+    },
+    {
+     "vendor": "PSFH",
      "pack": "10 lb Bulk",
      "per": 2.64,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 10.0,
      "pack_unit": "lb",
@@ -7097,7 +8644,7 @@
      "per": 3.32,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 3.0,
      "pack_unit": "bu",
@@ -7118,7 +8665,7 @@
      "per": 1.14,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 35.0,
      "pack_unit": "lb",
@@ -7127,23 +8674,44 @@
     }
    ]
   },
-  "Romanesco Cauliflower": {
-   "display": "Romanesco Cauliflower",
-   "category": "edible_flower",
+  "Rockwell Beans": {
+   "display": "Rockwell Beans",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "1 lb",
+     "per": 12.5,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 1.0,
+     "pack_unit": "lb",
+     "case_price": 12.5,
+     "pack_known": true
+    }
+   ]
+  },
+  "Rosa del Veneto Radicchio (Local Roots)": {
+   "display": "Rosa del Veneto Radicchio (Local Roots)",
+   "category": "vegetable",
    "canonical_unit": "each",
    "farm_priced": false,
    "offers": [
     {
      "vendor": "Farmstand",
-     "pack": "6 ct",
-     "per": 4.83,
+     "pack": "1 head",
+     "per": 5.2,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
-     "pack_qty": 6.0,
-     "pack_unit": "ct",
-     "case_price": 28.98,
+     "pack_qty": 1.0,
+     "pack_unit": "head",
+     "case_price": null,
      "pack_known": true
     }
    ]
@@ -7155,12 +8723,25 @@
    "farm_priced": false,
    "offers": [
     {
+     "vendor": "PSFH",
+     "pack": "50 lb",
+     "per": 1.32,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 50.0,
+     "pack_unit": "lb",
+     "case_price": 66.0,
+     "pack_known": true
+    },
+    {
      "vendor": "Farmstand",
      "pack": "5 lbs",
      "per": 1.79,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -7181,7 +8762,7 @@
      "per": 1.77,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 25.0,
      "pack_unit": "lb",
@@ -7194,11 +8775,74 @@
      "per": 1.95,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 25.0,
      "pack_unit": "lb",
      "case_price": 48.75,
+     "pack_known": true
+    }
+   ]
+  },
+  "Sage": {
+   "display": "Sage",
+   "category": "herb",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "1 lb",
+     "per": 16.95,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 1.0,
+     "pack_unit": "lb",
+     "case_price": 16.95,
+     "pack_known": true
+    }
+   ]
+  },
+  "Satsuma Mandarins": {
+   "display": "Satsuma Mandarins",
+   "category": "fruit",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "5 lbs",
+     "per": 3.1,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 15.5,
+     "pack_known": true
+    }
+   ]
+  },
+  "Scarlet Turnips": {
+   "display": "Scarlet Turnips",
+   "category": "vegetable",
+   "canonical_unit": "each",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "12 bu",
+     "per": 3.57,
+     "per_unit": "each",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 12.0,
+     "pack_unit": "bu",
+     "case_price": 42.84,
      "pack_known": true
     }
    ]
@@ -7215,7 +8859,7 @@
      "per": 3.25,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 2.0,
      "pack_unit": "lb",
@@ -7228,7 +8872,7 @@
      "per": 3.63,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 20.0,
      "pack_unit": "lb",
@@ -7279,7 +8923,7 @@
      "per": 1.14,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 35.0,
      "pack_unit": "lb",
@@ -7292,7 +8936,7 @@
      "per": 1.82,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 10.0,
      "pack_unit": "lb",
@@ -7313,7 +8957,7 @@
      "per": 2.25,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 12.0,
      "pack_unit": "bu",
@@ -7326,7 +8970,7 @@
      "per": 5.12,
      "per_unit": "lb",
      "source": "invoice",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": null,
      "pack_unit": "case",
@@ -7347,11 +8991,24 @@
      "per": 1.39,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 15.0,
      "pack_unit": "lb",
      "case_price": 20.85,
+     "pack_known": true
+    },
+    {
+     "vendor": "PSFH",
+     "pack": "35 lb large fruit",
+     "per": 1.41,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 35.0,
+     "pack_unit": "lb",
+     "case_price": 49.35,
      "pack_known": true
     }
    ]
@@ -7364,15 +9021,54 @@
    "offers": [
     {
      "vendor": "Farmstand",
+     "pack": "5 lbs",
+     "per": 3.79,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 18.95,
+     "pack_known": true
+    },
+    {
+     "vendor": "Farmstand",
+     "pack": "5 lbs",
+     "per": 4.3,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 21.5,
+     "pack_known": true
+    },
+    {
+     "vendor": "Farmstand",
      "pack": "10 lb case",
      "per": 5.2,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 10.0,
      "pack_unit": "lb",
      "case_price": 52.0,
+     "pack_known": true
+    },
+    {
+     "vendor": "PSFH",
+     "pack": "10 lb",
+     "per": 6.6,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 10.0,
+     "pack_unit": "lb",
+     "case_price": 66.0,
      "pack_known": true
     },
     {
@@ -7382,10 +9078,44 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-10",
-     "freshness": "DATED(17)",
+     "freshness": "DATED(18)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Sweet Meat Squash (Local Roots)": {
+   "display": "Sweet Meat Squash (Local Roots)",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "35 lb",
+     "per": 1.14,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 35.0,
+     "pack_unit": "lb",
+     "case_price": 39.9,
+     "pack_known": true
+    },
+    {
+     "vendor": "Farmstand",
+     "pack": "15 lb case",
+     "per": 1.39,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 15.0,
+     "pack_unit": "lb",
+     "case_price": 20.85,
      "pack_known": true
     }
    ]
@@ -7402,7 +9132,28 @@
      "per": 2.59,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 12.95,
+     "pack_known": true
+    }
+   ]
+  },
+  "Sweet Potatoes, Red Garnet": {
+   "display": "Sweet Potatoes, Red Garnet",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "5 lbs",
+     "per": 2.59,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -7423,7 +9174,7 @@
      "per": 2.15,
      "per_unit": "each",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 24.0,
      "pack_unit": "ct",
@@ -7432,8 +9183,8 @@
     }
    ]
   },
-  "Tatsoi": {
-   "display": "Tatsoi",
+  "Tangelo, Minneola": {
+   "display": "Tangelo, Minneola",
    "category": "uncategorized",
    "canonical_unit": "lb",
    "farm_priced": false,
@@ -7441,45 +9192,45 @@
     {
      "vendor": "Farmstand",
      "pack": "5 lbs",
-     "per": 9.1,
+     "per": 2.99,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
-     "case_price": 45.5,
+     "case_price": 14.95,
      "pack_known": true
     }
    ]
   },
-  "Tomatillos, Oaxacan Heirloom": {
-   "display": "Tomatillos, Oaxacan Heirloom",
-   "category": "fruit",
+  "Turnips, Gold": {
+   "display": "Turnips, Gold",
+   "category": "vegetable",
    "canonical_unit": "lb",
    "farm_priced": false,
    "offers": [
     {
-     "vendor": "Farmstand",
-     "pack": "5 lb",
-     "per": 3.9,
+     "vendor": "PSFH",
+     "pack": "10 lb",
+     "per": 2.64,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
-     "pack_qty": 5.0,
+     "pack_qty": 10.0,
      "pack_unit": "lb",
-     "case_price": 19.5,
+     "case_price": 26.4,
      "pack_known": true
     },
     {
      "vendor": "Franks",
      "pack": null,
-     "per": null,
+     "per": 1.99,
      "per_unit": "lb",
-     "source": "catalog",
-     "last_seen": null,
-     "freshness": "",
+     "source": "invoice",
+     "last_seen": "2026-07-13",
+     "freshness": "STALE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -7499,7 +9250,7 @@
      "per": 1.85,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 25.0,
      "pack_unit": "lb",
@@ -7512,7 +9263,7 @@
      "per": 1.87,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 25.0,
      "pack_unit": "lb",
@@ -7533,7 +9284,7 @@
      "per": 2.35,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 10.0,
      "pack_unit": "lb",
@@ -7546,7 +9297,7 @@
      "per": 4.22,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 10.0,
      "pack_unit": "lb",
@@ -7580,7 +9331,7 @@
      "per": 1.95,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 10.0,
      "pack_unit": "lb",
@@ -7594,7 +9345,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-07",
-     "freshness": "DATED(20)",
+     "freshness": "DATED(21)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -7602,23 +9353,58 @@
     }
    ]
   },
-  "Winter Squash, Baby Blue Hubbard": {
-   "display": "Winter Squash, Baby Blue Hubbard",
+  "Winter Squash, Blue Kabocha": {
+   "display": "Winter Squash, Blue Kabocha",
    "category": "vegetable",
    "canonical_unit": "lb",
    "farm_priced": false,
    "offers": [
     {
-     "vendor": "PSFH",
-     "pack": "35 lb",
-     "per": 1.24,
+     "vendor": "Farmstand",
+     "pack": "~15 lbs",
+     "per": 1.4,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
-     "pack_qty": 35.0,
+     "pack_qty": 15.0,
      "pack_unit": "lb",
-     "case_price": 43.4,
+     "case_price": 21.0,
+     "pack_known": true,
+     "pack_approx": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": 1.5,
+     "per_unit": "lb",
+     "source": "invoice",
+     "last_seen": "2026-12-07",
+     "freshness": "DATED(21)",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Winter Squash, Butternut, Baby": {
+   "display": "Winter Squash, Butternut, Baby",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "10 lb case",
+     "per": 2.85,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 10.0,
+     "pack_unit": "lb",
+     "case_price": 28.5,
      "pack_known": true
     },
     {
@@ -7628,7 +9414,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-07",
-     "freshness": "DATED(20)",
+     "freshness": "DATED(21)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -7645,14 +9431,14 @@
     {
      "vendor": "PSFH",
      "pack": "35 lb",
-     "per": 1.13,
+     "per": 1.14,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 35.0,
      "pack_unit": "lb",
-     "case_price": 39.55,
+     "case_price": 39.9,
      "pack_known": true
     },
     {
@@ -7661,7 +9447,7 @@
      "per": 1.82,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 10.0,
      "pack_unit": "lb",
@@ -7675,7 +9461,109 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-07",
-     "freshness": "DATED(20)",
+     "freshness": "DATED(21)",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Winter Squash, Delicata, Honey Boat": {
+   "display": "Winter Squash, Delicata, Honey Boat",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "35 lb.",
+     "per": 1.3,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 35.0,
+     "pack_unit": "lb",
+     "case_price": 45.5,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": 1.5,
+     "per_unit": "lb",
+     "source": "invoice",
+     "last_seen": "2026-12-07",
+     "freshness": "DATED(21)",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Winter Squash, Gill's Golden Pippin": {
+   "display": "Winter Squash, Gill's Golden Pippin",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "10 lb case",
+     "per": 1.95,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 10.0,
+     "pack_unit": "lb",
+     "case_price": 19.5,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": 1.5,
+     "per_unit": "lb",
+     "source": "invoice",
+     "last_seen": "2026-12-07",
+     "freshness": "DATED(21)",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Winter Squash, Kabocha Winter Blush": {
+   "display": "Winter Squash, Kabocha Winter Blush",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "35 lb Case",
+     "per": 1.14,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 35.0,
+     "pack_unit": "lb",
+     "case_price": 39.9,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": 1.5,
+     "per_unit": "lb",
+     "source": "invoice",
+     "last_seen": "2026-12-07",
+     "freshness": "DATED(21)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -7695,11 +9583,24 @@
      "per": 1.14,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 35.0,
      "pack_unit": "lb",
      "case_price": 39.9,
+     "pack_known": true
+    },
+    {
+     "vendor": "Farmstand",
+     "pack": "15 lbs",
+     "per": 1.43,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 15.0,
+     "pack_unit": "lb",
+     "case_price": 21.45,
      "pack_known": true
     },
     {
@@ -7709,7 +9610,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-07",
-     "freshness": "DATED(20)",
+     "freshness": "DATED(21)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -7729,7 +9630,7 @@
      "per": 1.47,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 35.0,
      "pack_unit": "lb",
@@ -7743,7 +9644,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-07",
-     "freshness": "DATED(20)",
+     "freshness": "DATED(21)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -7763,7 +9664,7 @@
      "per": 1.14,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 35.0,
      "pack_unit": "lb",
@@ -7777,7 +9678,75 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-07",
-     "freshness": "DATED(20)",
+     "freshness": "DATED(21)",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Winter Squash, Kabocha, Winter Sweet, Blue/Grey": {
+   "display": "Winter Squash, Kabocha, Winter Sweet, Blue/Grey",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "35 lb",
+     "per": 1.14,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 35.0,
+     "pack_unit": "lb",
+     "case_price": 39.9,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": 1.5,
+     "per_unit": "lb",
+     "source": "invoice",
+     "last_seen": "2026-12-07",
+     "freshness": "DATED(21)",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Winter Squash, Pumpkin, Winter Luxury": {
+   "display": "Winter Squash, Pumpkin, Winter Luxury",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "Each (~5lbs)",
+     "per": 1.85,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 1,
+     "pack_unit": "each",
+     "case_price": 1.85,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": 1.5,
+     "per_unit": "lb",
+     "source": "invoice",
+     "last_seen": "2026-12-07",
+     "freshness": "DATED(21)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -7797,7 +9766,54 @@
      "per": 1.14,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 35.0,
+     "pack_unit": "lb",
+     "case_price": 39.9,
+     "pack_known": true
+    },
+    {
+     "vendor": "Farmstand",
+     "pack": "15 lbs",
+     "per": 1.4,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 15.0,
+     "pack_unit": "lb",
+     "case_price": 21.0,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": 1.5,
+     "per_unit": "lb",
+     "source": "invoice",
+     "last_seen": "2026-12-07",
+     "freshness": "DATED(21)",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Winter Squash, Spaghetti Stripetti": {
+   "display": "Winter Squash, Spaghetti Stripetti",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "35 lb case",
+     "per": 1.14,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 35.0,
      "pack_unit": "lb",
@@ -7811,7 +9827,54 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-07",
-     "freshness": "DATED(20)",
+     "freshness": "DATED(21)",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Winter Squash, Sweet Dumpling": {
+   "display": "Winter Squash, Sweet Dumpling",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "1 count",
+     "per": 5.33,
+     "per_unit": "each",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 1.0,
+     "pack_unit": "ct",
+     "case_price": 5.33,
+     "pack_known": true
+    },
+    {
+     "vendor": "PSFH",
+     "pack": "35 lb case",
+     "per": 1.41,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 35.0,
+     "pack_unit": "lb",
+     "case_price": 49.35,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": 1.5,
+     "per_unit": "lb",
+     "source": "invoice",
+     "last_seen": "2026-12-07",
+     "freshness": "DATED(21)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -7831,7 +9894,7 @@
      "per": 2.34,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 10.0,
      "pack_unit": "lb",
@@ -7845,10 +9908,78 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-07",
-     "freshness": "DATED(20)",
+     "freshness": "DATED(21)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Winter Squash, Tetsukabuto": {
+   "display": "Winter Squash, Tetsukabuto",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "PSFH",
+     "pack": "35 lb",
+     "per": 1.14,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 35.0,
+     "pack_unit": "lb",
+     "case_price": 39.9,
+     "pack_known": true
+    },
+    {
+     "vendor": "Farmstand",
+     "pack": "5 lbs",
+     "per": 1.39,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 6.95,
+     "pack_known": true
+    },
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": 1.5,
+     "per_unit": "lb",
+     "source": "invoice",
+     "last_seen": "2026-12-07",
+     "freshness": "DATED(21)",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Yacon": {
+   "display": "Yacon",
+   "category": "uncategorized",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Farmstand",
+     "pack": "5 lbs",
+     "per": 4.19,
+     "per_unit": "lb",
+     "source": "hub_catalog",
+     "last_seen": "2026-12-27",
+     "freshness": "LIVE",
+     "pack_qty": 5.0,
+     "pack_unit": "lb",
+     "case_price": 20.95,
      "pack_known": true
     }
    ]
@@ -7865,7 +9996,7 @@
      "per": 2.79,
      "per_unit": "lb",
      "source": "hub_catalog",
-     "last_seen": "2026-12-20",
+     "last_seen": "2026-12-27",
      "freshness": "LIVE",
      "pack_qty": 5.0,
      "pack_unit": "lb",
@@ -7929,6 +10060,27 @@
     }
    ]
   },
+  "Celery": {
+   "display": "Celery",
+   "category": "vegetable",
+   "canonical_unit": "each",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": 2.25,
+     "per_unit": "each",
+     "source": "invoice",
+     "last_seen": "2026-12-16",
+     "freshness": "DATED(12)",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
   "Chicken Feet": {
    "display": "Chicken Feet",
    "category": "uncategorized",
@@ -7942,7 +10094,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-16",
-     "freshness": "DATED(11)",
+     "freshness": "DATED(12)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -8031,59 +10183,6 @@
      "pack_unit": null,
      "case_price": null,
      "pack_known": true
-    }
-   ]
-  },
-  "Fennel": {
-   "display": "Fennel",
-   "category": "vegetable",
-   "canonical_unit": "each",
-   "farm_priced": false,
-   "offers": [
-    {
-     "vendor": "Franks",
-     "pack": null,
-     "per": 2.95,
-     "per_unit": "each",
-     "source": "invoice",
-     "last_seen": "2026-12-14",
-     "freshness": "DATED(13)",
-     "pack_qty": null,
-     "pack_unit": null,
-     "case_price": null,
-     "pack_known": true
-    },
-    {
-     "vendor": "Merlino",
-     "pack": "EA",
-     "per": 45.0,
-     "per_unit": "each",
-     "source": "invoice",
-     "last_seen": "2026-12-10",
-     "freshness": "DATED(17)",
-     "pack_qty": null,
-     "pack_unit": null,
-     "case_price": null,
-     "pack_known": true
-    },
-    {
-     "vendor": "Local Roots",
-     "pack": "10 lb case",
-     "per": 4.25,
-     "per_unit": "lb",
-     "source": "fresh_sheet",
-     "last_seen": "2026-10-17",
-     "freshness": "STALE",
-     "pack_qty": 10.0,
-     "pack_unit": "lb",
-     "case_price": 40.0,
-     "pack_known": true,
-     "sku": "Fennel",
-     "sheet": "Local Roots fresh sheet 10/17 (delivery 2026-10-21)",
-     "sheet_line": "Fennel - $4.25/lb; 10# case for $40",
-     "tiers": [
-      "10# case for $40"
-     ]
     }
    ]
   },
@@ -8176,7 +10275,7 @@
      "per_unit": "gal",
      "source": "invoice",
      "last_seen": "2026-12-14",
-     "freshness": "DATED(13)",
+     "freshness": "DATED(14)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -8197,7 +10296,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-12",
-     "freshness": "DATED(15)",
+     "freshness": "DATED(16)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -8239,27 +10338,6 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2025-09-17",
-     "freshness": "STALE",
-     "pack_qty": null,
-     "pack_unit": null,
-     "case_price": null,
-     "pack_known": true
-    }
-   ]
-  },
-  "Maitake Mushrooms": {
-   "display": "Maitake Mushrooms",
-   "category": "mushroom",
-   "canonical_unit": "lb",
-   "farm_priced": false,
-   "offers": [
-    {
-     "vendor": "Franks",
-     "pack": null,
-     "per": 14.19,
-     "per_unit": "lb",
-     "source": "invoice",
-     "last_seen": "2026-06-19",
      "freshness": "STALE",
      "pack_qty": null,
      "pack_unit": null,
@@ -8366,27 +10444,6 @@
      "source": "invoice",
      "last_seen": "2026-09-26",
      "freshness": "STALE",
-     "pack_qty": null,
-     "pack_unit": null,
-     "case_price": null,
-     "pack_known": true
-    }
-   ]
-  },
-  "Persimmons (Fuyu)": {
-   "display": "Persimmons (Fuyu)",
-   "category": "fruit",
-   "canonical_unit": "cs",
-   "farm_priced": false,
-   "offers": [
-    {
-     "vendor": "Franks",
-     "pack": null,
-     "per": 28.5,
-     "per_unit": "cs",
-     "source": "invoice",
-     "last_seen": "2026-12-11",
-     "freshness": "DATED(16)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -8554,7 +10611,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-10",
-     "freshness": "DATED(17)",
+     "freshness": "DATED(18)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -8693,7 +10750,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-17",
-     "freshness": "DATED(10)",
+     "freshness": "DATED(11)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -9037,27 +11094,6 @@
     }
    ]
   },
-  "Oranges": {
-   "display": "Oranges",
-   "category": "fruit",
-   "canonical_unit": "lb",
-   "farm_priced": false,
-   "offers": [
-    {
-     "vendor": "Franks",
-     "pack": null,
-     "per": null,
-     "per_unit": "lb",
-     "source": "catalog",
-     "last_seen": null,
-     "freshness": "",
-     "pack_qty": null,
-     "pack_unit": null,
-     "case_price": null,
-     "pack_known": true
-    }
-   ]
-  },
   "Peas, English": {
    "display": "Peas, English",
    "category": "vegetable",
@@ -9081,6 +11117,27 @@
   },
   "Peas, Snow": {
    "display": "Peas, Snow",
+   "category": "vegetable",
+   "canonical_unit": "lb",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Franks",
+     "pack": null,
+     "per": null,
+     "per_unit": "lb",
+     "source": "catalog",
+     "last_seen": null,
+     "freshness": "",
+     "pack_qty": null,
+     "pack_unit": null,
+     "case_price": null,
+     "pack_known": true
+    }
+   ]
+  },
+  "Tomatillo": {
+   "display": "Tomatillo",
    "category": "vegetable",
    "canonical_unit": "lb",
    "farm_priced": false,
@@ -9617,7 +11674,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-12-17",
-     "freshness": "DATED(10)",
+     "freshness": "DATED(11)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -9790,7 +11847,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-17",
-     "freshness": "DATED(10)",
+     "freshness": "DATED(11)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -9992,7 +12049,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-11-27",
-     "freshness": "DATED(30)",
+     "freshness": "STALE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -10034,7 +12091,7 @@
      "per_unit": "case",
      "source": "invoice",
      "last_seen": "2026-12-17",
-     "freshness": "DATED(10)",
+     "freshness": "DATED(11)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -10139,7 +12196,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-11-27",
-     "freshness": "DATED(30)",
+     "freshness": "STALE",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -10223,7 +12280,7 @@
      "per_unit": "case",
      "source": "invoice",
      "last_seen": "2026-12-10",
-     "freshness": "DATED(17)",
+     "freshness": "DATED(18)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -10286,7 +12343,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-12-03",
-     "freshness": "DATED(24)",
+     "freshness": "DATED(25)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -10404,7 +12461,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-03",
-     "freshness": "DATED(24)",
+     "freshness": "DATED(25)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -10661,7 +12718,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-11-30",
-     "freshness": "DATED(27)",
+     "freshness": "DATED(28)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -10808,7 +12865,7 @@
      "per_unit": "case",
      "source": "invoice",
      "last_seen": "2026-12-07",
-     "freshness": "DATED(20)",
+     "freshness": "DATED(21)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -10850,7 +12907,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-11-30",
-     "freshness": "DATED(27)",
+     "freshness": "DATED(28)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -11123,7 +13180,7 @@
      "per_unit": "case",
      "source": "invoice",
      "last_seen": "2026-12-07",
-     "freshness": "DATED(20)",
+     "freshness": "DATED(21)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -11207,7 +13264,7 @@
      "per_unit": "each",
      "source": "invoice",
      "last_seen": "2026-12-10",
-     "freshness": "DATED(17)",
+     "freshness": "DATED(18)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -11514,7 +13571,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-03",
-     "freshness": "DATED(24)",
+     "freshness": "DATED(25)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -11535,7 +13592,7 @@
      "per_unit": "case",
      "source": "invoice",
      "last_seen": "2026-12-17",
-     "freshness": "DATED(10)",
+     "freshness": "DATED(11)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -11632,7 +13689,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-14",
-     "freshness": "DATED(13)",
+     "freshness": "DATED(14)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -11695,7 +13752,7 @@
      "per_unit": "lb",
      "source": "invoice",
      "last_seen": "2026-12-14",
-     "freshness": "DATED(13)",
+     "freshness": "DATED(14)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -11855,7 +13912,7 @@
      "per_unit": "case",
      "source": "invoice",
      "last_seen": "2026-12-07",
-     "freshness": "DATED(20)",
+     "freshness": "DATED(21)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -12023,7 +14080,7 @@
      "per_unit": "case",
      "source": "invoice",
      "last_seen": "2026-12-14",
-     "freshness": "DATED(13)",
+     "freshness": "DATED(14)",
      "pack_qty": null,
      "pack_unit": null,
      "case_price": null,
@@ -12340,34 +14397,6 @@
    ],
    "created_by": "build_local_roots_offers.py"
   },
-  "Collard Greens": {
-   "display": "Collard Greens",
-   "category": "vegetable",
-   "canonical_unit": "bu",
-   "farm_priced": false,
-   "offers": [
-    {
-     "vendor": "Local Roots",
-     "pack": "12 bu",
-     "per": 3.5,
-     "per_unit": "bu",
-     "source": "fresh_sheet",
-     "last_seen": "2026-10-17",
-     "freshness": "STALE",
-     "pack_qty": 12.0,
-     "pack_unit": "bu",
-     "case_price": 39.0,
-     "pack_known": true,
-     "sku": "Collard Greens",
-     "sheet": "Local Roots fresh sheet 10/17 (delivery 2026-10-21)",
-     "sheet_line": "Collard Greens - $3.50/bunch; 12 for $39",
-     "tiers": [
-      "12 for $39"
-     ]
-    }
-   ],
-   "created_by": "build_local_roots_offers.py"
-  },
   "Catalonia Chicory aka Dandelion": {
    "display": "Catalonia Chicory aka Dandelion",
    "category": "mushroom",
@@ -12426,38 +14455,66 @@
     }
    ],
    "created_by": "build_local_roots_offers.py"
+  },
+  "Green Onions": {
+   "display": "Green Onions",
+   "category": "vegetable",
+   "canonical_unit": "bu",
+   "farm_priced": false,
+   "offers": [
+    {
+     "vendor": "Local Roots",
+     "pack": "12 bu",
+     "per": 3.5,
+     "per_unit": "bu",
+     "source": "fresh_sheet",
+     "last_seen": "2026-10-17",
+     "freshness": "STALE",
+     "pack_qty": 12.0,
+     "pack_unit": "bu",
+     "case_price": 39.0,
+     "pack_known": true,
+     "sku": "Green Onions",
+     "sheet": "Local Roots fresh sheet 10/17 (delivery 2026-10-21)",
+     "sheet_line": "Green Onions - $3.50/bunch; 12 for $39",
+     "tiers": [
+      "12 for $39"
+     ]
+    }
+   ],
+   "created_by": "build_local_roots_offers.py"
   }
  },
  "offers_folded": {
-  "seed": "offers-seed-2026-12-20.json",
+  "seed": "offers-seed-2026-12-27.json",
   "franks_catalog": "franks-catalog-canonical-2026-07-09.json",
-  "seed_generated": "2026-12-20",
-  "computed": "2026-12-27",
+  "seed_generated": "2026-12-27",
+  "computed": "2026-12-28",
   "folded_onto_existing": 2,
-  "new_picker_items": 168,
-  "offer_records": 214,
+  "new_picker_items": 235,
+  "offer_records": 305,
   "freshness_at_compute": "LIVE"
  },
  "franks_folded": {
-  "appended": 67,
-  "new_items": 36,
-  "commodity_appended": 6,
-  "computed": "2026-12-27"
+  "appended": 87,
+  "new_items": 34,
+  "commodity_appended": 10,
+  "computed": "2026-12-28"
  },
  "franks_catalog_folded": {
-  "appended": 12,
+  "appended": 17,
   "new_items": 19,
-  "computed": "2026-12-27"
+  "computed": "2026-12-28"
  },
  "specialty_folded": {
   "appended": 5,
   "new_items": 22,
-  "computed": "2026-12-27"
+  "computed": "2026-12-28"
  },
  "distributor_folded": {
   "appended": 10,
   "new_items": 112,
-  "computed": "2026-12-27"
+  "computed": "2026-12-28"
  },
  "local_roots_folded": {
   "sheet": "10/17",
@@ -12495,17 +14552,16 @@
   "card_fallbacks": [
    "Shishito Peppers -> Peppers, Shishito (card missing)",
    "Spicy Salad Mix -> Greens, Salad Mix (card missing)",
-   "Fennel -> Fennel (Local Roots) (card missing)",
-   "Collard Greens -> Collard Greens (Local Roots) (card missing)"
+   "Green Onions -> Onions, Green Bunching (Scallions) (card missing)"
   ],
   "second_sku_same_card": [
    "Austrian Crescent Fingerling Potato",
    "Pinto Fingerling Potato"
   ],
-  "computed": "2026-12-27"
+  "computed": "2026-12-28"
  },
  "order_prev": {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "windows": {
    "recent": 30,
    "year": 365,
@@ -12530,7 +14586,6 @@
    "50ct potato russet",
    "6oz chervil herb hydro",
    "7oz cranberry cranjuice24 juice kist packer ruby",
-   "8x24 liner natural pan parchmentpaper prime primesource source",
    "adige alto gasser recla spec specprin",
    "aleppo chili merlino",
    "all aplily5 flour hometown lily purpose",
@@ -12553,7 +14608,6 @@
    "basil herb",
    "bay herb leaf",
    "bean c50c3 dry garb50 garbanzo nature",
-   "bean calleri corona coronabean",
    "beef chuck cut english rib short",
    "belgioioso bulk mascarpone mascarponeblkbel tub",
    "bell pepper",
@@ -12574,7 +14628,6 @@
    "butter dairy unsalted",
    "butter pre",
    "buttermilk dairy gal",
-   "buttermilk darigold lid tapebuttermilkdari",
    "cabbage",
    "canoil canola pride restaurant salad sunora",
    "caputo flour imported oopasta pasta",
@@ -12602,7 +14655,6 @@
    "cream dairy gal heavy",
    "crystal crystal28 diamond kosher koshersaltnp",
    "cucumber persian",
-   "darigold gallon lid milk milkdariwm",
    "dark grade maple mead pm41 pure syrup",
    "day food medportionbagsub pak portion sher storage",
    "dijon extra merlino roland strong",
@@ -12617,7 +14669,6 @@
    "filet fish rock",
    "film film12 foodservice pride pride5 restaurant x2000",
    "fuyu layer persimmon",
-   "fuyu persimmon",
    "gal juice lemon",
    "gal juice lime",
    "garlic jar peeled",
@@ -14028,7 +16079,6 @@
    "50ct potato russet",
    "6oz chervil herb hydro",
    "7oz cranberry cranjuice24 juice kist packer ruby",
-   "8x24 liner natural pan parchmentpaper prime primesource source",
    "adige alto gasser recla spec specprin",
    "aleppo chili merlino",
    "all aplily5 flour hometown lily purpose",
@@ -14051,7 +16101,6 @@
    "basil herb",
    "bay herb leaf",
    "bean c50c3 dry garb50 garbanzo nature",
-   "bean calleri corona coronabean",
    "beef chuck cut english rib short",
    "belgioioso bulk mascarpone mascarponeblkbel tub",
    "bell pepper",
@@ -14072,7 +16121,6 @@
    "butter dairy unsalted",
    "butter pre",
    "buttermilk dairy gal",
-   "buttermilk darigold lid tapebuttermilkdari",
    "cabbage",
    "canoil canola pride restaurant salad sunora",
    "caputo flour imported oopasta pasta",
@@ -14100,7 +16148,6 @@
    "cream dairy gal heavy",
    "crystal crystal28 diamond kosher koshersaltnp",
    "cucumber persian",
-   "darigold gallon lid milk milkdariwm",
    "dark grade maple mead pm41 pure syrup",
    "day food medportionbagsub pak portion sher storage",
    "dijon extra merlino roland strong",
@@ -14115,7 +16162,6 @@
    "filet fish rock",
    "film film12 foodservice pride pride5 restaurant x2000",
    "fuyu layer persimmon",
-   "fuyu persimmon",
    "gal juice lemon",
    "gal juice lime",
    "garlic jar peeled",
@@ -14175,7 +16221,7 @@
    ],
    [
     "flowers, edible mix 50ct",
-    15
+    14
    ],
    [
     "dairy, milk, whole 2gal/cs",
@@ -14222,10 +16268,6 @@
     10
    ],
    [
-    "lettuce, mix baby head 2#/cs",
-    9
-   ],
-   [
     "columela sherry vinegar (spain) 13210 colsherry columela",
     9
    ],
@@ -14243,6 +16285,10 @@
    ],
    [
     "kale, lacinato (dino) 24bn/cs",
+    8
+   ],
+   [
+    "lettuce, mix baby head 2#/cs",
     8
    ],
    [
