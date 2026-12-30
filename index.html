@@ -75533,6 +75533,17 @@ function esc28(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</
 // Worker URL is a fixed constant (no user-facing editor). The AI voice rules live
 // server-side in the Worker (DEFAULT_VOICE_RULES there); the client no longer sends
 // or exposes them, so kitchen staff can't open or edit the outreach prompt.
+/*REMY-SIGNED (2026-12-30): every call to Remy's AI service carries this page's App Check token and its sign-in. */
+function _remyPost(url,body){
+  var h={'Content-Type':'application/json'};
+  function cap(p){ return Promise.race([p,new Promise(function(_,no){setTimeout(function(){no(new Error('slow'));},8000);})]).catch(function(){}); }
+  function user(app){ return new Promise(function(ok,no){ var a=app.auth(), off=a.onAuthStateChanged(function(u){ if(u){ setTimeout(function(){off();},0); ok(u); } }); }); }
+  var app=null; try{ app=firebase.app(); }catch(e){}
+  var jobs=app?[
+    cap(new Promise(function(ok){ ok(app.appCheck().getToken()); }).then(function(t){ h['X-Firebase-AppCheck']=t.token; })),
+    cap(user(app).then(function(u){ return u.getIdToken(); }).then(function(t){ h.Authorization='Bearer '+t; }))]:[];
+  return Promise.all(jobs).then(function(){ return fetch(url,{method:'POST',headers:h,body:body}); });
+}
 function getWorkerUrl(){ return 'https://remy-outreach.sam-d1f.workers.dev'; }
 
 // ── MULTI-VENDOR OFFERS (expandable per-ingredient comparison) ──────
@@ -76793,10 +76804,7 @@ function commitHideSelection(view){
     var cur=_links[k]; if(!cur) return;
     cur.hidden=true;
     // Fire-and-forget POST; KV will eventually-consistently reflect.
-    fetch(getClassifyUrl(),{
-      method:'POST', headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({key:k, entry:cur})
-    }).catch(function(){});
+    _remyPost(getClassifyUrl(),JSON.stringify({key:k, entry:cur})).catch(function(){});
   });
   _clsfToast('Hidden '+keys.length+' item'+(keys.length>1?'s':''));
   exitHideMode(view);
@@ -76817,10 +76825,7 @@ function unhideAll(){
   Object.keys(_links).forEach(function(k){
     if(_links[k] && _links[k].hidden===true){
       delete _links[k].hidden;
-      fetch(getClassifyUrl(),{
-        method:'POST', headers:{'Content-Type':'application/json'},
-        body:JSON.stringify({key:k, entry:_links[k]})
-      }).catch(function(){});
+      _remyPost(getClassifyUrl(),JSON.stringify({key:k, entry:_links[k]})).catch(function(){});
       n++;
     }
   });
@@ -76837,10 +76842,7 @@ function _consumedByHideMode(view, key){
   if(_manageHiddenMode[view] && _links[key] && _links[key].hidden===true){
     // Tap unhides
     delete _links[key].hidden;
-    fetch(getClassifyUrl(),{
-      method:'POST', headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({key:key, entry:_links[key]})
-    }).catch(function(){});
+    _remyPost(getClassifyUrl(),JSON.stringify({key:key, entry:_links[key]})).catch(function(){});
     _clsfToast('Unhid: '+_displayName(key));
     _refreshHideBars();
     if(view==='dish' && _currentDish) buildDishGraph(_currentDish);
@@ -77223,12 +77225,8 @@ function _persistClassification(key, entry, displayName){
     if(_currentDish && document.getElementById('dish-graph')) buildDishGraph(_currentDish);
     if(_bwNetwork && document.getElementById('brainweb-graph')) buildBrainWeb();
   }
-  fetch(getClassifyUrl(),{
-    method:'POST',
-    headers:{'Content-Type':'application/json'},
-    body:JSON.stringify({key:key, entry:entry})
-  })
-  .then(function(r){ return r.ok? r.json() : null; })
+  _remyPost(getClassifyUrl(),JSON.stringify({key:key, entry:entry}))
+  .then(function(r){ if(!r.ok)throw new Error('refused '+r.status); return r.json(); })
   .then(function(){
     closeClassifier();
     _clsfToast(entry?(entry.hidden?'Hidden: '+displayName:'Classified: '+displayName):'Cleared: '+displayName);
@@ -77236,7 +77234,7 @@ function _persistClassification(key, entry, displayName){
   })
   .catch(function(){
     closeClassifier();
-    _clsfToast('Saved locally (Worker offline)');
+    _clsfToast('Saved on this device only. Reload and try again.');
     _refreshActive();
   });
 }
@@ -77518,7 +77516,7 @@ function _fetchOutreach(vendor){
     vendorGreeting:VENDOR_GREET[vendor]||vendor.split(' ')[0],
     vendorContact:VENDOR_CONTACT[vendor]||'',
   });
-  fetch(workerUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:body})
+  _remyPost(workerUrl,body)
     .then(function(r){ return r.json(); })
     .then(function(data){
       if(data.error){ throw new Error(data.error+(data.detail?' — '+data.detail:'')); }
@@ -84663,7 +84661,7 @@ try{ var _rg=function(){RemyGate.init();RemyGate.setHeader();}; if(document.read
    id differs from the one baked in below, we tell her and give her one tap. The tap navigates to a
    NEW url (?v=…) rather than calling reload() — a plain reload can legitimately be served from the
    HTTP cache, a URL the browser has never seen cannot. ── */
-window.REMY_BUILD='c78cb722ab6f';
+window.REMY_BUILD='32d36d2c5924';
 (function(){
   var bar=null, busy=false, lastAt=0, shown=false, TTL=900000;
   function buildURL(){ try{ return new URL('build.json',location.href).href+'?cb='+Date.now(); }
