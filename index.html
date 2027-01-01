@@ -78913,10 +78913,11 @@ function _sfMintSignIn(role, code, tenant, grower){
     }).catch(function(e){ _sfAuthError(role, e); });
   }catch(e){ _sfAuthError(role, e); }
 }
+function _gwNoNet(e){ return navigator.onLine===false||/internal|unavailable|deadline-exceeded|network-request-failed|timeout/.test(String((e&&e.code)||'')); }
 function _sfAuthError(role, e){
   try{ console.warn('[REMY sf auth]', role, e&&(e.code||e.message)); }catch(_e){}
   if(role==='tenant'){ _remyTenantGate(); return; }   // expired/typo'd link -> let them type it
-  if(role==='grower'){ if(window._growerGateFail&&document.getElementById('remy-pass-gate')){ window._growerGateFail(); return; } _remyGrowerGate(); return; }
+  if(role==='grower'){ if(window._growerGateFail&&document.getElementById('remy-pass-gate')){ window._growerGateFail(e); return; } window._gwGateMsg=_gwNoNet(e)?'Couldn\u2019t connect. Check your signal, then reload this page.':''; _remyGrowerGate(); return; }
   _sfClosedGate(role==='kitchen'
     ? 'Could not sign in to the kitchen. Reload, or reopen Farm Order from the staff portal.'
     : 'This farm link didn’t work. Ask Sam for a fresh one.');
@@ -79011,6 +79012,8 @@ function fbInit(){try{if(!window.firebase)return;firebase.initializeApp({apiKey:
       var items={}; items[name]=row;
       return {items:items, updated_at:Date.now()};
     }
+    function clearPatch(name,field){ var row={}; row[field]=(field==='lbs')?0:null; row.updated_at=Date.now();
+      var items={}; items[name]=row; return {items:items, updated_at:Date.now()}; }
     /* To-beat, not markup: the comp is the LOWEST established price; suggested is 10% under it, written
        by the sweep. No comp -> cousins only, never a number. */
     function toBeatLine(item,comp){
@@ -79034,22 +79037,45 @@ function fbInit(){try{if(!window.firebase)return;firebase.initializeApp({apiKey:
     function chip(txt,bad){ var m=$('gw-saved'); if(!m)return; clearTimeout(timers._chip); m.textContent=txt;
       m.style.color=bad?'#b3261e':'#6f8a3c'; m.style.background=bad?'rgba(224,121,106,.16)':'rgba(168,185,126,.16)';
       m.style.borderColor=bad?'rgba(224,121,106,.6)':'rgba(168,185,126,.5)'; m.style.opacity='1';
-      timers._chip=setTimeout(function(){m.style.opacity='0';},bad?3200:1400); }
+      timers._chip=setTimeout(function(){ if(late>0)lateChip(); else m.style.opacity='0'; },bad?3200:1400); }
     function sheetRef(){ return FB.db.collection('growerSheets').doc(G); }
+    /* With no signal Firestore never answers, it queues. Say so until it does. */
+    var pend=0, late=0;
+    function lateChip(){ chip('No signal. Not sent yet.',true); clearTimeout(timers._chip); }
+    function acked(pr){ var isLate=false; pend++;
+      var t=setTimeout(function(){ isLate=true; late++; lateChip(); },4000);
+      var fin=function(){ clearTimeout(t); pend--; if(isLate)late--; };
+      return pr.then(function(v){ fin(); if(!pend)chip('Saved',false); return v; },function(e){ fin(); throw e; }); }
     function save(patch){ if(!patch){chip('Not saved',true);return;}
-      sheetRef().set(patch,{merge:true}).then(function(){chip('Saved',false);}).catch(function(e){ try{console.warn('[REMY grower save]',e&&(e.code||e.message));}catch(_e){} chip('Not saved',true); }); }
+      acked(sheetRef().set(patch,{merge:true})).catch(function(e){ try{console.warn('[REMY grower save]',e&&(e.code||e.message));}catch(_e){} chip('Not saved',true); }); }
     function editing(){ try{ var a=document.activeElement; return !!(a&&a.closest&&a.closest('#gw-week')&&/INPUT|TEXTAREA/.test(a.tagName)); }catch(e){ return false; } }
 
+    /* 2026-12-31: a redraw between press and click replaces the button under the finger and the tap is lost.
+       Redraws wait until the press is over (3 s cap in case the release is never seen). */
+    var pressAt=0, pressT=null, dirtyOrders=false;
+    function pressing(){ return pressAt>0&&Date.now()-pressAt<3000; }
+    function pressWatch(){
+      var end=function(){ clearTimeout(pressT); pressT=setTimeout(function(){ pressAt=0; if(dirtyRender&&!editing()){dirtyRender=false;renderWeek();} if(dirtyOrders)renderOrders(); },120); };
+      document.addEventListener('pointerdown',function(e){ if(e.target&&e.target.closest&&e.target.closest('#gw-week,#gw-orders')){ clearTimeout(pressT); pressAt=Date.now(); } },true);
+      document.addEventListener('pointerup',end,true); document.addEventListener('pointercancel',end,true); }
+    /* Have it / Low without a price is not shown to the kitchen, and neither is a priced row left on Not this week. */
+    function offerNote(it){ var on=it.status==='have'||it.status==='low', p=num(it.price), pr=p>0, lb=num(it.lbs)>0;
+      if(on&&p===0)return 'Your price says $0.00. Add your real price.';
+      if(on&&p===null)return 'Add a price. The kitchen can\'t see this until it has one.';
+      if(on&&!lb)return 'Add how many pounds you have.';
+      if(!on&&pr&&lb)return 'Not offered this week. Tap Have it to offer it.';
+      return ''; }
     function renderWeek(){
       var pane=$('gw-week'); if(!pane||!sheet)return;
-      if(editing()){ dirtyRender=true; return; }
+      if(editing()||pressing()){ dirtyRender=true; return; }
+      var addWas=($('gw-add-in')||{}).value||'';
       var items=sheet.items||{}, comps=sheet.comps||{};
       var names=Object.keys(items).sort(function(a,b){return a.localeCompare(b);});
       var h='';
       if(!names.length)h+='<div class="gw-empty">Nothing on the sheet yet. Add your first variety below.</div>';
       names.forEach(function(nm){
         var it=items[nm]||{}, tb=toBeatLine(it,comps[nm]);
-        var st=it.status||'off';
+        var st=it.status||'off', note=offerNote(it);
         h+='<div class="gw-row'+(tb.over?' gw-over':'')+'" data-name="'+esc(nm)+'">'
           +'<div class="gw-row-top"><div class="gw-row-name">'+esc(nm)+'</div><div class="gw-ord-when">'+esc(STATUS[st]||'')+'</div></div>'
           +'<div class="gw-grid">'
@@ -79057,25 +79083,29 @@ function fbInit(){try{if(!window.firebase)return;firebase.initializeApp({apiKey:
           +'<div class="gw-f"><label>Your price / '+esc(sheet.unit||'lb')+'</label><input type="text" inputmode="decimal" data-f="price" value="'+esc(it.price==null?'':it.price)+'" placeholder="0.00"></div>'
           +'</div>'
           +'<div class="gw-st">'+['have','low','off'].map(function(k){return '<button type="button" data-st="'+k+'" class="'+(st===k?('on st-'+k):'')+'">'+STATUS[k]+'</button>';}).join('')+'</div>'
+          +(note?'<div class="gw-tb gw-note" style="color:#7A5A1C;font-weight:600">'+esc(note)+'</div>':'')
           +'<div class="gw-tb'+(tb.over?' gw-over':'')+'">'+esc(tb.text)+'</div>'
           +'</div>';
       });
       h+='<div class="gw-add"><input type="text" id="gw-add-in" placeholder="Add a variety (e.g. Lion\'s mane)" autocapitalize="words"><button type="button" id="gw-add-go">Add</button></div>';
-      pane.innerHTML=h;
+      pane.innerHTML=h; if(addWas)$('gw-add-in').value=addWas;
       pane.querySelectorAll('.gw-row').forEach(function(row){
         var nm=row.getAttribute('data-name');
         row.querySelectorAll('input[data-f]').forEach(function(inp){
-          inp.addEventListener('input',function(){ var f=inp.getAttribute('data-f'); clearTimeout(timers[nm+'|'+f]);
+          inp.addEventListener('input',function(){ inp._typed=true; var f=inp.getAttribute('data-f'); clearTimeout(timers[nm+'|'+f]);
             timers[nm+'|'+f]=setTimeout(function(){ var p=rowPatch(nm,f,inp.value); inp.classList.toggle('bad',!p&&inp.value.trim()!==''); if(inp.value.trim()==='')return; save(p); },400); });
-          inp.addEventListener('blur',function(){ if(dirtyRender){dirtyRender=false; setTimeout(renderWeek,50);} });
+          inp.addEventListener('blur',function(){ var f=inp.getAttribute('data-f'), cur=((sheet.items||{})[nm]||{})[f], typed=inp._typed; inp._typed=false;
+            if(typed&&inp.value.trim()===''&&cur!=null&&!(f==='lbs'&&cur===0)){ clearTimeout(timers[nm+'|'+f]); save(clearPatch(nm,f)); }
+            if(dirtyRender){dirtyRender=false; setTimeout(renderWeek,50);} });
         });
         row.querySelectorAll('button[data-st]').forEach(function(b){ b.addEventListener('click',function(){
           row.querySelectorAll('button[data-st]').forEach(function(x){x.className='';}); b.className='on st-'+b.getAttribute('data-st');
+          if(editing())document.activeElement.blur();
           save(rowPatch(nm,'status',b.getAttribute('data-st'))); }); });
       });
       var add=function(){ var inp=$('gw-add-in'); var nm=((inp&&inp.value)||'').trim(); if(!nm)return;
-        if(items[nm]){ chip('Already on the sheet',true); return; }
-        save(rowPatch(nm,'status','off')); if(inp)inp.value=''; };
+        if(Object.keys(sheet.items||{}).some(function(k){return k.toLowerCase().replace(/[\u2018\u2019]/g,"'")===nm.toLowerCase().replace(/[\u2018\u2019]/g,"'");})){ chip('Already on the sheet',true); return; }
+        if(inp){inp.value='';inp.blur();} save(rowPatch(nm,'status','off')); };
       var go=$('gw-add-go'); if(go)go.addEventListener('click',add);
       var ai=$('gw-add-in'); if(ai)ai.addEventListener('keydown',function(e){ if(e.key==='Enter')add(); });
     }
@@ -79093,6 +79123,8 @@ function fbInit(){try{if(!window.firebase)return;firebase.initializeApp({apiKey:
     }
     function renderOrders(){
       var pane=$('gw-orders'); if(!pane)return;
+      if(pressing()){ dirtyOrders=true; return; } dirtyOrders=false;
+      var drafts={}; pane.querySelectorAll('.gw-ord textarea').forEach(function(t){ drafts[t.closest('.gw-ord').getAttribute('data-id')]={v:t.value,f:t===document.activeElement,a:t.selectionStart,b:t.selectionEnd}; });
       if(!orders.length){ pane.innerHTML='<div class="gw-empty">No orders yet. When the kitchen orders from you, it shows up here.</div>'; return; }
       pane.innerHTML=orders.map(function(d){ var o=d.data||{}, st=o.status||'placed';
         var lines=(o.lines||[]).map(function(l){ return '<li>'+esc(l.qty!=null?l.qty:'')+' '+esc(l.unit||'')+' '+esc(l.item||l.name||'')+(l.note?' <small>'+esc(l.note)+'</small>':'')+'</li>'; }).join('');
@@ -79106,13 +79138,17 @@ function fbInit(){try{if(!window.firebase)return;firebase.initializeApp({apiKey:
           +'<div class="gw-ord-act" data-acts>'+acts+'</div></div>'; }).join('');
       pane.querySelectorAll('button[data-act]').forEach(function(b){ b.addEventListener('click',function(){
         var id=b.getAttribute('data-id'), act=b.getAttribute('data-act'), now=new Date().toISOString();
-        var upd=function(p){ FB.db.collection('orders').doc(id).update(p).then(function(){chip('Saved',false);}).catch(function(e){ try{console.warn('[REMY grower order]',e&&(e.code||e.message));}catch(_e){} chip('Not saved',true); }); };
+        var upd=function(p,ok){ acked(FB.db.collection('orders').doc(id).update(p)).then(function(){ if(ok)ok(); }).catch(function(e){ try{console.warn('[REMY grower order]',e&&(e.code||e.message));}catch(_e){} chip('Not saved',true); }); };
         if(act==='ack')upd({status:'acked', farm_ack:{by:'grower',at:now}});
         else if(act==='deliv')upd({status:'delivered', delivered:{by:'grower',at:now}});
         else if(act==='short'){ var box=b.parentNode; if(box.querySelector('textarea'))return;
           box.insertAdjacentHTML('beforeend','<textarea placeholder="What is short, and what you can sub"></textarea><button type="button" class="gw-btn" data-send>Send note</button>');
-          box.querySelector('[data-send]').addEventListener('click',function(){ var t=(box.querySelector('textarea').value||'').trim(); if(!t)return; upd({farm_note:t, short:true, updated_at:now}); }); }
+          box.querySelector('[data-send]').addEventListener('click',function(){ var t=(box.querySelector('textarea').value||'').trim(); if(!t)return;
+            upd({farm_note:t, short:true, updated_at:new Date().toISOString()},function(){ pane.querySelectorAll('.gw-ord').forEach(function(c){ if(c.getAttribute('data-id')!==id)return;
+              var ta=c.querySelector('textarea'), sn=c.querySelector('[data-send]'); if(ta&&ta.value.trim()===t){ ta.remove(); if(sn)sn.remove(); } }); }); }); }
       }); });
+      pane.querySelectorAll('.gw-ord').forEach(function(c){ var d=drafts[c.getAttribute('data-id')], sh=c.querySelector('[data-act=short]'); if(!d||!sh)return;
+        sh.click(); var ta=c.querySelector('textarea'); ta.value=d.v; if(d.f){ ta.focus({preventScroll:true}); try{ta.setSelectionRange(d.a,d.b);}catch(e){} } });
     }
     function boot(gid){
       G=gid; try{document.body.classList.add('remy-grower');}catch(e){}
@@ -79122,13 +79158,15 @@ function fbInit(){try{if(!window.firebase)return;firebase.initializeApp({apiKey:
         var k=b.getAttribute('data-tab'); document.querySelectorAll('#grower .gw-pane').forEach(function(p){p.classList.toggle('on',p.id==='gw-'+k);}); var sc=$('grower'); if(sc)sc.scrollTop=0; }); });
       /* A re-render deferred while she was typing is normally released by blur; this timer releases it if the
          blur never comes (keyboard dismissed, focus lost to the OS), so the board never sits stale. */
+      pressWatch();
+      setInterval(function(){ if(dirtyOrders)renderOrders(); },1500);
       timers._poll=setInterval(function(){ if(dirtyRender&&!editing()){dirtyRender=false;renderWeek();} },1500);
       var ny=$('gw-notyou'); if(ny)ny.addEventListener('click',function(){ try{ firebase.auth().signOut().then(function(){ var u=new URL(location.href); u.searchParams.delete('code'); location.replace(u.toString()); }); }catch(e){} });
       sheetRef().onSnapshot(function(d){ sheet=d.exists?d.data():{items:{},comps:{},tracker:[]};
         var nm=$('gw-name'); if(nm)nm.textContent=sheet.name||gid; var sb=$('gw-sub'); if(sb)sb.textContent=((sheet.who||[]).join(' & ')||'')+(sheet.who&&sheet.who.length?' · ':'')+'Remy grower window';
         renderWeek(); renderPrices(); }, function(e){ try{console.warn('[REMY grower sheet]',e&&(e.code||e.message));}catch(_e){} var p=$('gw-week'); if(p)p.innerHTML='<div class="gw-empty">Could not load your sheet. Check your connection and reload.</div>'; });
       orderQuery(FB.db,gid).onSnapshot(function(snap){ orders=snap.docs.map(function(d){return {id:d.id,data:d.data()};}); renderOrders(); },
-        function(e){ try{console.warn('[REMY grower orders]',e&&(e.code||e.message));}catch(_e){} var p=$('gw-orders'); if(p)p.innerHTML='<div class="gw-empty">Orders are not available right now.</div>'; });
+        function(e){ try{console.warn('[REMY grower orders]',e&&(e.code||e.message));}catch(_e){} dirtyOrders=false; var p=$('gw-orders'); if(p)p.innerHTML='<div class="gw-empty">Orders are not available right now.</div>'; });
     }
     window.RemyGrower={boot:boot, rowPatch:rowPatch, toBeatLine:toBeatLine, orderQuery:orderQuery};
   })();
@@ -79379,7 +79417,7 @@ function _remyGrowerGate(){
       +'<div style="font-family:var(--fd,Georgia,serif);font-weight:600;font-size:30px;color:#2B2A26;line-height:1.05">'+name+'</div>'
       +'<div style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8A8578;margin-top:9px">Enter your access code</div>'
       +'<input id="remy-pass-in" type="password" inputmode="text" autocapitalize="none" autocorrect="off" spellcheck="false" autocomplete="off" style="width:100%;box-sizing:border-box;margin-top:18px;padding:13px 14px;border:1px solid #D9D3C4;border-radius:11px;font-size:16px;text-align:center;color:#2B2A26;background:#fff">'
-      +'<div id="remy-pass-err" style="color:#C0392B;font-size:13px;min-height:17px;margin-top:9px"></div>'
+      +'<div id="remy-pass-err" style="color:#C0392B;font-size:13px;min-height:17px;margin-top:9px">'+(window._gwGateMsg||'')+'</div>'
       +'<button id="remy-pass-go" style="width:100%;padding:14px;border:0;border-radius:12px;background:#2B2A26;color:#F4F1EA;font-weight:600;font-size:16px;cursor:pointer">Continue</button>'
       +'<div style="margin-top:16px;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#9A9488">Powered by Remy</div></div>';
     document.body.appendChild(ov);
@@ -79388,8 +79426,8 @@ function _remyGrowerGate(){
       var er=document.getElementById('remy-pass-err'); var btn=document.getElementById('remy-pass-go');
       if(!code){ if(er)er.textContent='Enter your code.'; return; }
       if(er)er.textContent=''; if(btn){btn.disabled=true;btn.textContent='Checking…';}
-      window._growerGateFail=function(){ var er2=document.getElementById('remy-pass-err'), b2=document.getElementById('remy-pass-go');
-        if(er2)er2.textContent='That code isn’t right. Try again.'; if(b2){b2.disabled=false;b2.textContent='Continue';} };
+      window._growerGateFail=function(e){ var er2=document.getElementById('remy-pass-err'), b2=document.getElementById('remy-pass-go');
+        if(er2)er2.textContent=_gwNoNet(e)?'Couldn’t connect. Check your signal and try again.':'That code isn’t right. Try again.'; if(b2){b2.disabled=false;b2.textContent='Continue';} };
       _sfMintSignIn('grower', code, '', G);
     };
     document.getElementById('remy-pass-go').addEventListener('click',go);
@@ -84665,7 +84703,7 @@ try{ var _rg=function(){RemyGate.init();RemyGate.setHeader();}; if(document.read
    id differs from the one baked in below, we tell her and give her one tap. The tap navigates to a
    NEW url (?v=…) rather than calling reload() — a plain reload can legitimately be served from the
    HTTP cache, a URL the browser has never seen cannot. ── */
-window.REMY_BUILD='050dab65824f';
+window.REMY_BUILD='b1ef3a6cc9f6';
 (function(){
   var bar=null, busy=false, lastAt=0, shown=false, TTL=900000;
   function buildURL(){ try{ return new URL('build.json',location.href).href+'?cb='+Date.now(); }
