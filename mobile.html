@@ -1439,7 +1439,8 @@ body.remy-who #ph-back{visibility:hidden}
    are never entered; #doors stays in the DOM (dual-door IIFE trap). ── */
 html.grower-early body{background:#F4F1EA}
 #grower{display:none}
-body.remy-grower #grower{display:block}
+/* html, body and #app never scroll, so the grower window is its own scroller, like #farm (2026-12-31) */
+body.remy-grower #grower{display:block;position:absolute;inset:0;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch}
 body.remy-grower #doors,body.remy-grower #farm,body.remy-grower #portal,body.remy-grower #login{display:none!important}
 #grower{min-height:100vh;background:#F4F1EA;color:#2B2A26;font-family:var(--fb,Inter,system-ui,sans-serif);padding:0 0 60px}
 .gw-hd{padding:22px 18px 10px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
@@ -79118,7 +79119,7 @@ function fbInit(){try{if(!window.firebase)return;firebase.initializeApp({apiKey:
       try{ var g=$('remy-pass-gate'); if(g&&g.parentNode)g.parentNode.removeChild(g); }catch(e){}
       document.querySelectorAll('#grower .gw-tab').forEach(function(b){ b.addEventListener('click',function(){
         document.querySelectorAll('#grower .gw-tab').forEach(function(x){x.classList.toggle('on',x===b);});
-        var k=b.getAttribute('data-tab'); document.querySelectorAll('#grower .gw-pane').forEach(function(p){p.classList.toggle('on',p.id==='gw-'+k);}); window.scrollTo(0,0); }); });
+        var k=b.getAttribute('data-tab'); document.querySelectorAll('#grower .gw-pane').forEach(function(p){p.classList.toggle('on',p.id==='gw-'+k);}); var sc=$('grower'); if(sc)sc.scrollTop=0; }); });
       /* A re-render deferred while she was typing is normally released by blur; this timer releases it if the
          blur never comes (keyboard dismissed, focus lost to the OS), so the board never sits stale. */
       timers._poll=setInterval(function(){ if(dirtyRender&&!editing()){dirtyRender=false;renderWeek();} },1500);
@@ -84664,7 +84665,7 @@ try{ var _rg=function(){RemyGate.init();RemyGate.setHeader();}; if(document.read
    id differs from the one baked in below, we tell her and give her one tap. The tap navigates to a
    NEW url (?v=…) rather than calling reload() — a plain reload can legitimately be served from the
    HTTP cache, a URL the browser has never seen cannot. ── */
-window.REMY_BUILD='b78458639d95';
+window.REMY_BUILD='050dab65824f';
 (function(){
   var bar=null, busy=false, lastAt=0, shown=false, TTL=900000;
   function buildURL(){ try{ return new URL('build.json',location.href).href+'?cb='+Date.now(); }
