@@ -1448,7 +1448,7 @@ body.remy-grower #doors,body.remy-grower #farm,body.remy-grower #portal,body.rem
 .gw-sub{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8A8578;margin-top:6px}
 .gw-notyou{font-size:11px;letter-spacing:.06em;border:0;background:none;color:#8A8578;cursor:pointer;padding:6px 0}
 .gw-tabs{display:flex;gap:6px;padding:8px 18px 14px;position:sticky;top:0;background:#F4F1EA;z-index:5}
-.gw-tab{flex:1;padding:10px 0;border:1px solid #D9D3C4;border-radius:999px;background:#fff;color:#5E594E;font-size:13px;letter-spacing:.02em;cursor:pointer}
+.gw-tab{flex:1 1 auto;white-space:nowrap;padding:10px 6px;border:1px solid #D9D3C4;border-radius:999px;background:#fff;color:#5E594E;font-size:13px;letter-spacing:.02em;cursor:pointer}
 .gw-tab.on{background:#2B2A26;color:#F4F1EA;border-color:#2B2A26}
 .gw-pane{display:none;padding:0 18px}
 .gw-pane.on{display:block}
@@ -2536,10 +2536,12 @@ button.cf-r-tap{background:none;border:1px solid var(--ink-12);border-radius:7px
     <button class="gw-tab on" data-tab="week" type="button">This week</button>
     <button class="gw-tab" data-tab="orders" type="button">Orders</button>
     <button class="gw-tab" data-tab="prices" type="button">Prices</button>
+    <button class="gw-tab" data-tab="history" id="gw-tab-history" type="button" hidden>Price history</button>
   </div>
   <div class="gw-pane on" id="gw-week"></div>
   <div class="gw-pane" id="gw-orders"></div>
   <div class="gw-pane" id="gw-prices"></div>
+  <div class="gw-pane" id="gw-history" style="padding:0"><div class="gw-empty" id="gw-history-err" hidden>Could not load the price history. Reload to try again.</div><div id="gw-history-in"></div></div>
   <div id="gw-saved">Saved</div>
 </div>
 
@@ -79121,6 +79123,65 @@ function fbInit(){try{if(!window.firebase)return;firebase.initializeApp({apiKey:
       });
       pane.innerHTML=h;
     }
+    /* Price history (2026-12-31): a year of mushroom prices. This is only the drawing code. Every name, word and
+       price comes from price_history on her sheet, after sign-in, and is escaped. Shadow root: no style leaks. */
+    var PH_CSS=":host{all:initial;display:block;color-scheme:light;--bg:#fff;--ink:#24170b;--soft:#6b5a49;--rule:#e6ddd2;--hero:#f6b13c;--hink:#2b1606;--hline:#4a2407;--band:#ffffffb0;--bandink:#173f70;--wild:#b85c00;--s1:#2b6cb8;--s2:#d2581a;--s3:#0b8f78;--blue:#e4eef9}*{box-sizing:border-box;min-width:0}:host{background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;}.band{padding:clamp(32px,4.5vw,64px) max(5vw,16px)}.in{max-width:1160px;margin:auto}h1,h2,h3{font-family:\"Familjen Grotesk\",Figtree,sans-serif;line-height:1.08;margin:0;text-wrap:balance}h1{font-size:clamp(33px,5vw,52px);max-width:19ch}h2{font-size:clamp(25px,3vw,34px);max-width:26ch}h3{font-size:17px;line-height:1.2}p{max-width:66ch;margin:12px 0 0}.note{font-size:14px;color:var(--soft)}.hero{background:var(--hero);color:var(--hink)}.hero svg{display:block;width:100%;height:clamp(330px,42vw,470px);margin-top:18px;overflow:visible;touch-action:pan-y}svg text{font:500 13px Figtree,sans-serif;fill:currentColor}svg:focus-visible,summary:focus-visible,.scroll:focus-visible{outline:3px solid var(--s1);outline-offset:3px}.scroll{overflow-x:auto;margin-top:22px}table{border-collapse:separate;border-spacing:2px;width:100%;font-size:14px;font-variant-numeric:tabular-nums}th{text-align:start;font-weight:600;padding:5px 6px}td{padding:7px 4px;text-align:center}.cal{min-width:930px}.cal thead th{text-align:center;color:var(--soft);font-size:13px}.cal .name{position:sticky;inset-inline-start:0;background:var(--bg);width:168px;text-align:start;z-index:1}.cal td{width:62px;height:40px;border-radius:4px;font-size:13px;white-space:nowrap;line-height:1.15}.cal td.no{background:#f7f3ee}.cal td.cu{background:var(--blue);color:var(--bandink);font-weight:600;font-size:14px}.key{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:14px;font-size:14px;color:var(--soft);align-items:center}.key i{display:inline-block;width:22px;height:14px;border-radius:3px;margin-inline-end:6px;vertical-align:-2px}.key svg{width:14px;height:14px;vertical-align:-2px;margin-inline-end:6px}.multi{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,255px),1fr));gap:30px 26px;margin-top:26px}.multi svg{display:block;width:100%;height:132px;margin-top:6px;overflow:visible}.multi p{font-size:14px;margin:3px 0 0;color:var(--soft);line-height:1.4;min-height:2.8em}.cult{background:var(--blue)}.rowv{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 18px;padding:13px 0;border-top:1px solid #c9d9ea}.rowv .d{font-size:14px;color:var(--soft);line-height:1.45;grid-column:2}.trk{position:relative;height:24px}.trk::before{content:\"\";position:absolute;inset:11.5px 0 auto;height:1px;background:#b4c8de}.trk span{position:absolute;top:0;height:24px;min-width:24px;margin-inline-start:-12px;display:grid;place-items:center}.trk svg{width:14px;height:14px;overflow:visible}.trk b{position:absolute;top:10px;height:4px;border-radius:2px;opacity:.55}.ax{position:relative;height:22px;font-size:13px;color:var(--soft)}.ax span{position:absolute;transform:translateX(-50%)}.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px 40px;margin-top:22px}.facts p{margin-top:6px}details{margin-top:26px}summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;gap:8px}summary::before{content:\"+\";font-size:22px}details[open] summary::before{content:\"\\2212\"}.full{min-width:1180px}.full td{white-space:nowrap;border-bottom:1px solid var(--rule)}.full th{font-size:13px;vertical-align:bottom}.full .name{position:sticky;inset-inline-start:0;background:var(--bg);white-space:nowrap}#tip{position:fixed;z-index:9;pointer-events:none;background:#24170b;color:#fff;padding:9px 12px;border-radius:7px;font-size:14px;line-height:1.45;max-width:270px;display:none;font-variant-numeric:tabular-nums}@media(max-width:600px){.rowv{grid-template-columns:1fr}.rowv .d{grid-column:1}.ax{margin-inline:0}.cal .name{width:118px;font-size:13px}.axw>div:first-child{display:none}}";
+    var PH_HTML="<header class=\"band hero\"><div class=\"in\"><h1 data-c=\"0\"></h1><p data-c=\"1\"></p><svg id=\"hero\" tabindex=\"0\" role=\"img\" aria-label=\"Line chart of the year. Every value is in the weekly table near the end.\"></svg></div></header><section class=\"band\"><div class=\"in\"><h2 data-c=\"2\"></h2><p data-c=\"3\"></p><div class=\"key\" id=\"calkey\"></div><div class=\"scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Monthly availability table\"><table class=\"cal\" id=\"cal\"></table></div><p class=\"note\" data-c=\"4\"></p></div></section><section class=\"band\" style=\"padding-top:0\"><div class=\"in\"><h2 data-c=\"5\"></h2><p data-c=\"6\"></p><div class=\"multi\" id=\"multi\"></div></div></section><section class=\"band cult\"><div class=\"in\"><h2 data-c=\"7\"></h2><p data-c=\"8\"></p><div class=\"key\" id=\"cukey\"></div><div id=\"cult\" style=\"margin-top:18px\"></div><p class=\"note\" data-c=\"9\"></p></div></section><section class=\"band\"><div class=\"in\"><h2 data-c=\"10\"></h2><div class=\"facts\"><div><h3 data-c=\"11\"></h3><p data-c=\"12\"></p></div><div><h3 data-c=\"13\"></h3><p data-c=\"14\"></p></div><div><h3 data-c=\"15\"></h3><p data-c=\"16\"></p></div></div></div></section><section class=\"band\" style=\"padding-top:0\"><div class=\"in\"><h2 data-c=\"17\"></h2><div class=\"facts\"><div><h3 data-c=\"18\"></h3><p data-c=\"19\"></p></div><div><h3 data-c=\"20\"></h3><p data-c=\"21\"></p></div><div><h3 data-c=\"22\"></h3><p data-c=\"23\"></p></div></div><p class=\"note\" style=\"margin-top:22px\" data-c=\"24\"></p><details><summary data-c=\"25\"></summary><div class=\"scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Weekly wild prices\"><table class=\"full\" id=\"full\"></table></div><p class=\"note\" data-c=\"26\"></p></details></div></section>";
+    function drawHistory(host,D){
+const root=host.shadowRoot||host.attachShadow({mode:'open'}),grower=document.getElementById('grower'),E=esc,R=D.rows;
+root.innerHTML='<style>'+PH_CSS+'</style>'+PH_HTML+'<div id="tip" role="status"></div>';
+root.querySelectorAll('[data-c]').forEach(e=>{e.textContent=D.c[+e.dataset.c]});
+const N=D.N;
+const K=Object.keys(N),M='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
+const $=i=>root.getElementById(i),f=n=>n.toFixed(2),g=n=>n%1?f(n):''+ +n;
+const day=s=>{const[y,m,d]=s.split('-').map(Number);return(Date.UTC(y,m-1,d)-Date.UTC(2026,0,1))/864e5},lab=s=>M[+s.slice(5,7)-1]+' '+ +s.slice(8);
+const tip=$('tip'),show=(h,x,y)=>{tip.innerHTML=h;tip.style.display='block';const r=tip.getBoundingClientRect();tip.style.left=Math.max(8,Math.min(innerWidth-r.width-8,x+14))+'px';tip.style.top=Math.max(8,y+r.height+20>innerHeight?y-r.height-14:y+16)+'px'},hide=()=>tip.style.display='none';
+const segs=k=>{const o=[];let c=null;for(const[d,i]of R){if(i[k]){if(!c)o.push(c=[]);c.push([d,...i[k]])}else c=null}return o};
+const L=D.L;
+function hero(){const s=$('hero'),W=s.clientWidth,H=s.clientHeight,l=34,r=8,t=14,b=26,x=d=>l+(W-l-r)*d/365,y=v=>t+(H-t-b)*(33-v)/28;let h='';
+ for(const v of[10,20,30])h+=`<line x1="${l}" x2="${W-r}" y1="${y(v)}" y2="${y(v)}" stroke="currentColor" opacity=".22"/><text x="0" y="${y(v)+4}">$${v}</text>`;
+ const B=D.band,z=x(day(B.step)),e0=x(day(B.end));h+=`<path d="M${x(3)} ${y(B.hi)}H${e0}V${y(B.lo2)}H${z}V${y(B.lo1)}H${x(3)}z" fill="var(--band)"/>`;
+ M.forEach((m,i)=>{if(W>620||i%2==0)h+=`<text x="${x(i*30.42+2)}" y="${H-4}">${m}</text>`});
+ for(const k of K){if(k=='tr')continue;for(const c of segs(k)){const p=c.map(q=>[x(day(q[0])),y(q[1])]);h+=p.length>1?`<polyline points="${p.join(' ')}" fill="none" stroke="var(--hline)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="${L[k]?1:.5}"/>`:`<circle cx="${p[0][0]}" cy="${p[0][1]}" r="2.5" fill="var(--hline)"/>`}}
+ for(const k in L){const[n,dx,dy,a,e]=L[k],S=segs(k),c=S[e?S.length-1:0],q=e?c[c.length-1]:c[0];if(W<560&&k[0]=='g')continue;const sm=W<560&&k=='bt';h+=`<text x="${x(day(q[0]))+ +dx}" y="${y(q[1])+(sm?18:+dy)}" text-anchor="${E(a)}" style="font-weight:700;paint-order:stroke;stroke:var(--hero);stroke-width:4px;stroke-linejoin:round">${E(sm?D.short:n)}</text>`}
+ h+=`<text x="${x(50)}" y="${y(11)+5}" style="fill:var(--bandink);font-weight:700">${E(W<560?D.bandl[1]:D.bandl[0])}</text>`;
+ h+=`<line id="cx" y1="${t}" y2="${H-b}" stroke="currentColor" stroke-width="1.5" visibility="hidden"/>`;s.innerHTML=h;s._x=x}
+let hi=-1;const pick=(i,cx,cy)=>{hi=i;const s=$('hero'),[d,it]=R[i],X=s._x(day(d)),c=$('cx');c.setAttribute('x1',X);c.setAttribute('x2',X);c.setAttribute('visibility','visible');const a=Object.entries(it).sort((p,q)=>q[1][0]-p[1][0]);const b=s.getBoundingClientRect();show(`<b>${lab(d)}</b><br>`+(a.map(([k,v])=>`$${f(v[0])} ${E(N[k])}`).join('<br>')||'No fresh wild mushrooms'),cx??b.left+X,cy??b.top+20)};
+const far=e=>{if(e.pointerType!=='touch')off()};const near=e=>{const s=$('hero'),px=e.clientX-s.getBoundingClientRect().left;let b=0,m=1e9;R.forEach((r,i)=>{const q=Math.abs(s._x(day(r[0]))-px);if(q<m)m=q,b=i});pick(b,e.clientX,e.clientY)};$('hero').addEventListener('pointermove',near);$('hero').addEventListener('pointerdown',near);
+const off=()=>{hide();$('cx')?.setAttribute('visibility','hidden')};$('hero').addEventListener('pointerleave',far);let kb=0;$('hero').addEventListener('blur',()=>{if(kb)off();kb=0});
+$('hero').addEventListener('keydown',e=>{const s={ArrowRight:1,ArrowLeft:-1}[e.key];if(s){kb=1;e.preventDefault();pick(Math.max(0,Math.min(R.length-1,hi+s)))}});
+// calendar
+const C=[[10,'light-dark(#fdeccb,#3d2a10)','inherit'],[14,'light-dark(#f9d08a,#62410f)','inherit'],[18,'light-dark(#f2ab45,#8d5a10)','inherit'],[24,'light-dark(#c9690a,#d18620)','light-dark(#fff,#1a0f02)'],[999,'light-dark(#8a3d00,#ffc566)','light-dark(#fff,#1a0f02)']];
+const CL=['Under $10','$10 to $13.99','$14 to $17.99','$18 to $23.99','$24 and up'];
+$('calkey').innerHTML=C.map((c,i)=>`<span><i style="background:${c[1]}"></i>${CL[i]}</span>`).join('')+'<span>Shaded by the month’s highest price</span>';
+$('cal').innerHTML='<thead><tr><th class="name">Wild</th>'+M.map(m=>`<th>${m}</th>`).join('')+'</tr></thead><tbody>'+K.map(k=>`<tr><th class="name" scope="row">${E(N[k])}</th>`+M.map((m,i)=>{const v=R.filter(r=>+r[0].slice(5,7)==i+1&&r[1][k]).map(r=>r[1][k]);if(!v.length)return'<td class="no"></td>';const p=v.map(q=>q[0]),a=Math.min(...p),b=Math.max(...p),c=C.find(c=>b<c[0]);return`<td style="background:${c[1]};color:${c[2]}">${a==b?f(a):f(a)+'<br>to '+f(b)}${v.every(q=>q[2])?' *':''}</td>`}).join('')+'</tr>').join('')+'<tr><th class="name" scope="row">Cultivated</th><td class="cu" colspan="11">'+E(D.cal[0])+'</td><td class="cu">'+E(D.cal[1])+'<br>'+E(D.cal[2])+'</td></tr></tbody>';
+// small multiples
+const T=D.T;
+$('multi').innerHTML=Object.keys(T).sort((a,b)=>K.indexOf(a)-K.indexOf(b)).map(k=>`<div><h3>${E(N[k])}</h3><p>${E(T[k])}</p><svg data-k="${E(k)}" role="img" aria-label="${E(N[k])}, weekly price"></svg></div>`).join('');
+function small(s){const k=s.dataset.k,W=s.clientWidth,H=s.clientHeight,l=28,x=d=>l+(W-l-4)*d/365,y=v=>6+(H-28)*(33-v)/28;let h='';for(const v of[10,20,30])h+=`<line x1="${l}" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule)"/><text x="0" y="${y(v)+4}" style="fill:var(--soft)">$${v}</text>`;[0,3,6,9].forEach(i=>h+=`<text x="${x(i*30.42)}" y="${H-3}" style="fill:var(--soft)">${M[i]}</text>`);const P=[];for(const c of segs(k)){const p=c.map(q=>{const a=[x(day(q[0])),y(q[1])];P.push([...a,q]);return a});h+=`<polyline points="${p.join(' ')}" fill="none" stroke="var(--wild)" stroke-width="2" stroke-linejoin="round"/>`}h+=P.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="${P.length>12?2:3}" fill="var(--wild)"/>`).join('')+'<circle class="o" r="5" fill="var(--wild)" stroke="var(--bg)" stroke-width="2" visibility="hidden"/>';s.innerHTML=h;s.onpointerdown=s.onpointermove=e=>{const px=e.clientX-s.getBoundingClientRect().left,b=P.reduce((a,p)=>Math.abs(p[0]-px)<Math.abs(a[0]-px)?p:a),o=s.querySelector('.o'),q=b[2];o.setAttribute('cx',b[0]);o.setAttribute('cy',b[1]);o.setAttribute('visibility','visible');show(`<b>$${f(q[1])}</b> ${lab(q[0])}${q[2]?`<br>$${f(q[2])} in volume`:''}${q[3]?'<br>Limited':''}`,e.clientX,e.clientY)};s.onpointerleave=e=>{if(e&&e.pointerType==='touch')return;hide();s.querySelector('.o').setAttribute('visibility','hidden')}}
+const Q=D.Q;
+const S=['<svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="var(--s1)"/></svg>','<svg viewBox="0 0 14 14"><path d="M7 0l7 7-7 7-7-7z" fill="var(--s2)"/></svg>','<svg viewBox="0 0 14 14"><rect x="1" y="1" width="12" height="12" rx="2" fill="var(--s3)"/></svg>'];
+$('cukey').innerHTML=['Wild supplier’s sheet','By the pound at a food hub','By the five pound case at a food hub'].map((t,i)=>`<span>${S[i]}${t}</span>`).join('');
+const px=v=>(v-5)/10*100;
+const money=q=>'$'+f(q[1])+(q[2]>q[1]?' to $'+f(q[2]):'');
+$('cult').innerHTML='<div class="rowv axw" style="border:0;padding:0"><div></div><div class="ax">'+[6,8,10,12,14].map(v=>`<span style="left:${px(v)}%">$${v}</span>`).join('')+'</div></div>'+Q.map(([n,q,t])=>`<div class="rowv"><h3>${E(n)}</h3><div class="trk">${q.map(a=>(a[2]>a[1]?`<b style="left:${px(a[1])}%;width:${px(a[2])-px(a[1])}%;background:var(--s${+a[0]+1})"></b><span data-t="${money(a)}|${E(a[3])}" style="left:${px(a[2])}%">${S[a[0]]}</span>`:'')+`<span data-t="${money(a)}|${E(a[3])}" style="left:${px(a[1])}%">${S[a[0]]}</span>`).join('')}</div><div class="d">${q.map(a=>`${E(a[3])}, <b style="color:var(--ink);white-space:nowrap">${money(a)}</b>`).join('. ')}.${t?' '+E(t):''}</div></div>`).join('');
+$('cult').addEventListener('pointerover',e=>{const s=e.target.closest('[data-t]');if(!s)return hide();const[a,b]=s.dataset.t.split('|');show(`<b>${E(a)}</b><br>${E(b)}`,e.clientX,e.clientY)});$('cult').addEventListener('pointerleave',e=>{if(e.pointerType!=='touch')hide()});
+$('full').innerHTML='<thead><tr><th class="name">2026</th>'+K.map(k=>`<th>${E(N[k])}</th>`).join('')+'</tr></thead><tbody>'+R.map(([d,i])=>`<tr><th class="name" scope="row">${lab(d)}</th>`+(Object.keys(i).length?K.map(k=>`<td>${i[k]?g(i[k][0])+(i[k][1]?' / '+g(i[k][1]):'')+(i[k][2]?' *':''):''}</td>`).join(''):`<td colspan="${K.length}" style="text-align:start">No fresh wild mushrooms listed</td>`)+'</tr>').join('')+'</tbody>';
+const draw=()=>{if(!$('hero').clientWidth)return;hero();root.querySelectorAll('.multi svg').forEach(small)};const ro=new ResizeObserver(draw);ro.observe($('hero'));draw();
+
+const dots=s=>root.querySelectorAll('.multi .o').forEach(o=>{if(o.parentNode!==s)o.setAttribute('visibility','hidden')});grower.onscroll=()=>{off();dots()};
+host.onpointerdown=e=>{kb=0;const s=e.composedPath()[0].closest('svg,[data-t]');if(!s)off();dots(s);if(s&&s.id!=='hero')$('cx').setAttribute('visibility','hidden')};
+    }
+    var histShown=null, histLost=false;
+    function renderHistory(){
+      var raw=sheet&&sheet.price_history, tab=$('gw-tab-history'), pane=$('gw-history'); if(!tab||!pane)return;
+      tab.hidden=!raw; if(!raw){ histShown=null; var old=$('gw-history-in').shadowRoot; if(old)old.innerHTML=''; if(pane.classList.contains('on'))document.querySelector('#grower .gw-tab[data-tab=week]').click(); return; }
+      if(histLost||!pane.classList.contains('on')||raw===histShown)return;
+      var bad=false; try{ drawHistory($('gw-history-in'),JSON.parse(raw)); histShown=raw; }
+      catch(e){ try{console.warn('[REMY grower history]',e&&e.message);}catch(_e){} histShown=null; bad=true; }
+      $('gw-history-err').hidden=!bad; $('gw-history-in').style.display=bad?'none':'';
+      if(!$('gw-ph-font')){ var l=document.createElement('link'); l.id='gw-ph-font'; l.rel='stylesheet'; l.href='https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@600;700&family=Figtree:wght@400;500;600;700&display=swap'; document.head.appendChild(l); }
+    }
     function renderOrders(){
       var pane=$('gw-orders'); if(!pane)return;
       if(pressing()){ dirtyOrders=true; return; } dirtyOrders=false;
@@ -79155,7 +79216,7 @@ function fbInit(){try{if(!window.firebase)return;firebase.initializeApp({apiKey:
       try{ var g=$('remy-pass-gate'); if(g&&g.parentNode)g.parentNode.removeChild(g); }catch(e){}
       document.querySelectorAll('#grower .gw-tab').forEach(function(b){ b.addEventListener('click',function(){
         document.querySelectorAll('#grower .gw-tab').forEach(function(x){x.classList.toggle('on',x===b);});
-        var k=b.getAttribute('data-tab'); document.querySelectorAll('#grower .gw-pane').forEach(function(p){p.classList.toggle('on',p.id==='gw-'+k);}); var sc=$('grower'); if(sc)sc.scrollTop=0; }); });
+        var k=b.getAttribute('data-tab'); document.querySelectorAll('#grower .gw-pane').forEach(function(p){p.classList.toggle('on',p.id==='gw-'+k);}); var sc=$('grower'); if(sc)sc.scrollTop=0; if(k==='history')renderHistory(); }); });
       /* A re-render deferred while she was typing is normally released by blur; this timer releases it if the
          blur never comes (keyboard dismissed, focus lost to the OS), so the board never sits stale. */
       pressWatch();
@@ -79164,7 +79225,7 @@ function fbInit(){try{if(!window.firebase)return;firebase.initializeApp({apiKey:
       var ny=$('gw-notyou'); if(ny)ny.addEventListener('click',function(){ try{ firebase.auth().signOut().then(function(){ var u=new URL(location.href); u.searchParams.delete('code'); location.replace(u.toString()); }); }catch(e){} });
       sheetRef().onSnapshot(function(d){ sheet=d.exists?d.data():{items:{},comps:{},tracker:[]};
         var nm=$('gw-name'); if(nm)nm.textContent=sheet.name||gid; var sb=$('gw-sub'); if(sb)sb.textContent=((sheet.who||[]).join(' & ')||'')+(sheet.who&&sheet.who.length?' · ':'')+'Remy grower window';
-        renderWeek(); renderPrices(); }, function(e){ try{console.warn('[REMY grower sheet]',e&&(e.code||e.message));}catch(_e){} var p=$('gw-week'); if(p)p.innerHTML='<div class="gw-empty">Could not load your sheet. Check your connection and reload.</div>'; });
+        histLost=false; renderWeek(); renderPrices(); renderHistory(); }, function(e){ try{console.warn('[REMY grower sheet]',e&&(e.code||e.message));}catch(_e){} var p=$('gw-week'); if(p)p.innerHTML='<div class="gw-empty">Could not load your sheet. Check your connection and reload.</div>'; var he=$('gw-history-err'), hi=$('gw-history-in'); histLost=true; if(he){he.hidden=false; hi.style.display='none'; histShown=null;} });
       orderQuery(FB.db,gid).onSnapshot(function(snap){ orders=snap.docs.map(function(d){return {id:d.id,data:d.data()};}); renderOrders(); },
         function(e){ try{console.warn('[REMY grower orders]',e&&(e.code||e.message));}catch(_e){} dirtyOrders=false; var p=$('gw-orders'); if(p)p.innerHTML='<div class="gw-empty">Orders are not available right now.</div>'; });
     }
@@ -84703,7 +84764,7 @@ try{ var _rg=function(){RemyGate.init();RemyGate.setHeader();}; if(document.read
    id differs from the one baked in below, we tell her and give her one tap. The tap navigates to a
    NEW url (?v=…) rather than calling reload() — a plain reload can legitimately be served from the
    HTTP cache, a URL the browser has never seen cannot. ── */
-window.REMY_BUILD='b1ef3a6cc9f6';
+window.REMY_BUILD='8c2a316c7243';
 (function(){
   var bar=null, busy=false, lastAt=0, shown=false, TTL=900000;
   function buildURL(){ try{ return new URL('build.json',location.href).href+'?cb='+Date.now(); }
